@@ -2,6 +2,11 @@
 
 All notable deployments of the public HaulBoard page. Weekly content refreshes (new prices and deals) happen every Friday and are summarised in the commit message; this log tracks structural and feature changes.
 
+## 2026-11-27 — New logo
+- New HaulBoard logo: the **"Tag H"**. It's an H with a 45° clipped corner and a punched hole (with a marigold ring around it), so the initial reads as a price tag. It's paper-white on the deep-green tile.
+- Updated `icon.svg` and the tab icon (a simpler cut with no hole at 16 px). Added the mark beside the name in the page header. Added PNG home-screen icons, because iPhone ignores SVG touch icons, and listed them in the manifest.
+- Service worker cache bumped to `haulboard-v9`, because the shell changed. Logo masters are in `docs/brand/`.
+
 ## 2026-11-20 — Friday refresh: Meat Grinder chicken $0.99/lb, Prime box back to $29.99, 1210 prices filed
 - Content: Al Aqsa Weekend 3-Day Sale Nov 20–22 (parathas 2 for $13.99/$14.99, young hen $14.99, was $19.99); Papa Mart Weekend Deal Fri–Sun (atta $10.99, basmati $8.99–$10.99) + Premium Offers + Diwali deals still running + Valley Farms halal turkey $1.99/lb; Big Basket Weekly Sale Fri–Mon Nov 20–23 (beet/cabbage $0.49/lb); Prime Bazaar counter re-verified (leg-quarters 40 lb box back to $29.99 as-is; goat/lamb cuts hold $10.99/lb); Al Madina Medjool dates 4 lb $11.99, persimmons $1.49/lb; no new weekend flyer from WFW or Desi Brothers; Hala Market no new posts since Nov 8
 - Meat Grinder video pricing: five reels transcribed and frame-checked — 12 verified prices, incl. chicken thighs and ground chicken $0.99/lb, Malka cake rusk $1.59, Al-Basha molokhia $2.59; the Thanksgiving turkey promo and grinder-machine reels had no prices. New structured file `data/coupons-dg-2026-11-20.json` (4 DG deals); 18-coupon shortlist (DG Saturday $5/$25 only, Sat Nov 21; Kroger turkey $0.48/lb with digital), 38 post-trip events Dec 1–11, sample basket $77.95 over 8/12 items; 1210 prices, 697 canonical items, 23 stores
