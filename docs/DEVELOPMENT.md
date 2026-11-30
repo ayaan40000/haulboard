@@ -14,7 +14,7 @@ House style ("Market Ledger"):
 The PWA files are deliberately tiny and boring:
 
 - `manifest.webmanifest` — name, short name, colors, `display: standalone`, icon entries
-- `icon.svg` — the app icon (also used as the Apple touch icon)
+- `icon.svg` — the app icon, also shown in the page header; `apple-touch-icon.png` (iPhone) and `icon-192.png` / `icon-512.png` / `icon-maskable-512.png` (Android) are its PNG renders. Logo masters live in `docs/brand/`
 - `sw.js` — network-first for navigations (fresh board wins), cache-first for the icon/manifest, cache name versioned (`haulboard-v<major>`); bump the version when the shell **or the page structure** changes so phones drop the old cache. **This sentence is the single home of the cache-bump rule** — the runbook and the checklist below point here instead of restating it
 - `.nojekyll` — empty file; without it GitHub Pages runs Jekyll over the repo for no benefit
 

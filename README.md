@@ -46,7 +46,9 @@ The site is a progressive web app: open the live link in your phone browser and 
 | --- | --- |
 | `index.html` | The board itself — one self-contained file (inline CSS/JS, no external fonts or scripts; the only external images are product photos from the saved, preflighted library — policy in `docs/DEVELOPMENT.md`) |
 | `manifest.webmanifest` | Web app manifest (name, colors, icons) for Add to Home Screen |
-| `icon.svg` | App icon |
+| `icon.svg` | App icon (the "Tag H" mark; also shown in the page header) |
+| `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`, `icon-maskable-512.png` | PNG home-screen icons (iPhone needs a PNG touch icon) |
+| `docs/brand/` | Logo masters and usage notes |
 | `sw.js` | Service worker — offline copy of the current board, network-first refresh |
 | `.nojekyll` | Tells GitHub Pages to serve the files as-is (no Jekyll processing) |
 | `README.md` | This file |
