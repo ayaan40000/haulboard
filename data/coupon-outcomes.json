@@ -1,8 +1,8 @@
 {
  "version": 1,
- "updated": "2026-11-20",
+ "updated": "2026-11-30",
  "purpose": "Register-check log for coupon shortlist deals (Roadmap Phase B2). Each outcome compares a shortlist deal's expected final price with the register total the owner reports after a trip.",
- "scoring": "Per source: score = matched / checks, shown on the board's Source reliability card once checks >= 1. A source with no checks shows no score. Deals published counts the current round's shortlist (data/coupons-2026-11-20.json).",
+ "scoring": "Per source: score = matched / checks, shown on the board's Source reliability card once checks >= 1. A source with no checks shows no score. Deals published counts the current round's shortlist (data/coupons-2026-11-30.json).",
  "outcome_schema": {
   "deal": "shortlist item text",
   "store": "store name",
@@ -15,7 +15,7 @@
  },
  "sources": [
   {
-   "source": "TheFreebieGuy",
+   "source": "MoneySavingMom",
    "deals_published": 4,
    "checks": 0,
    "matched": 0,
@@ -23,7 +23,7 @@
    "score": null
   },
   {
-   "source": "Southern Savers",
+   "source": "Kroger Krazy",
    "deals_published": 3,
    "checks": 0,
    "matched": 0,
@@ -31,15 +31,15 @@
    "score": null
   },
   {
-   "source": "MoneySavingMom / The Krazy Coupon Lady",
-   "deals_published": 2,
-   "checks": 0,
-   "matched": 0,
-   "mismatched": 0,
-   "score": null
-  },
-  {
    "source": "heb.com digital coupon gallery",
+   "deals_published": 3,
+   "checks": 0,
+   "matched": 0,
+   "mismatched": 0,
+   "score": null
+  },
+  {
+   "source": "Crystal's Coupon Corner",
    "deals_published": 2,
    "checks": 0,
    "matched": 0,
@@ -47,7 +47,7 @@
    "score": null
   },
   {
-   "source": "The Krazy Coupon Lady",
+   "source": "Crystal's Coupon Corner / Queen B of Bargains",
    "deals_published": 1,
    "checks": 0,
    "matched": 0,
@@ -55,7 +55,7 @@
    "score": null
   },
   {
-   "source": "Kroger Krazy / Southern Savers",
+   "source": "Liz the Clearance Queen",
    "deals_published": 1,
    "checks": 0,
    "matched": 0,
@@ -63,7 +63,7 @@
    "score": null
   },
   {
-   "source": "Southern Savers / A Pretty Nice Life",
+   "source": "dgsaver.com",
    "deals_published": 1,
    "checks": 0,
    "matched": 0,
@@ -71,7 +71,7 @@
    "score": null
   },
   {
-   "source": "DealSelected",
+   "source": "Penny and Deals With AJ",
    "deals_published": 1,
    "checks": 0,
    "matched": 0,
@@ -79,7 +79,7 @@
    "score": null
   },
   {
-   "source": "FreeStuffFinder",
+   "source": "TheFreebieGuy",
    "deals_published": 1,
    "checks": 0,
    "matched": 0,
@@ -87,15 +87,7 @@
    "score": null
   },
   {
-   "source": "Hip2Save / MoneySavingMom",
-   "deals_published": 1,
-   "checks": 0,
-   "matched": 0,
-   "mismatched": 0,
-   "score": null
-  },
-  {
-   "source": "Hip2Save / FreeStuffFinder",
+   "source": "Target corporate press release",
    "deals_published": 1,
    "checks": 0,
    "matched": 0,

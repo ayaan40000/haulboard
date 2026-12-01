@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-20",
+ "updated": "2026-11-30",
  "purpose": "Track C taxonomy v2 (home essentials tree) mapped to canonical items in the price database. A stock-up price is set only from a real, sourced deal price; where no deal price exists yet it stays null and the board shows 'baseline building' instead of a made-up number.",
  "categories": [
   {
@@ -51,9 +51,9 @@
      "stock_up_price": null,
      "threshold_basis": "Best route is the DG Saturday basket (Gain Plus 75 loads inside the $14.00 basket, Nov 6 shortlist) - a basket price cannot split into a per-item threshold.",
      "best_tracked": {
-      "price": 12.99,
-      "store": "Kroger",
-      "captured_on": "2026-11-06",
+      "price": 10.0,
+      "store": "Dollar General",
+      "captured_on": "2026-11-30",
       "verified": false
      }
     }
@@ -94,26 +94,25 @@
     {
      "item": "Colgate toothpaste",
      "stock_up_price": 0.5,
-     "threshold_basis": "Walgreens deal, 2026-11-20 shortlist: $0.50 each after coupon and rewards (Colgate Total 3.3 oz); CVS Colgate Optic White also $0.50 each this week.",
+     "threshold_basis": "CVS deal, 2026-11-30 shortlist: $0.50 each after digital + ExtraBucks (Colgate Optic White Toothpaste); Walgreens Colgate Optic White Mouthwash also $0.50 each this week.",
      "best_tracked": {
       "price": 0.5,
       "store": "Walgreens",
       "captured_on": "2026-11-06",
       "verified": false
      },
-     "deal_ends": "2026-11-21"
+     "deal_ends": "2026-12-05"
     },
     {
      "item": "Axe body wash",
      "stock_up_price": 0.99,
-     "threshold_basis": "Walgreens deal, 2026-11-20 shortlist: $0.99 each after coupon and rewards.",
+     "threshold_basis": "Walgreens deal, 2026-11-20 shortlist: $0.99 each after coupon and rewards. No Axe deal in the Nov 30 shortlist - threshold stands, no live deal, so no deal_ends is set.",
      "best_tracked": {
       "price": 0.99,
       "store": "Walgreens",
       "captured_on": "2026-11-06",
       "verified": false
-     },
-     "deal_ends": "2026-11-21"
+     }
     },
     {
      "item": "Dove body wash",
@@ -144,10 +143,10 @@
   {
    "store": "Dollar General",
    "cadence": "Penny list every Tuesday; seasonal resets after each holiday",
-   "current_note": "New penny list effective Fri Nov 20: Lawn & Garden, select Camping, Swim/Summer Toys (Pink Square), Yellow Dot Accessories & Shoes, Green Dot Beach Towels, Green Dot Home, Spring Stationery & Party, Summer Party, Swim Diapers, Beautiful Blooms, Dolly Parton Spring Floral/Summer, Strawberry Fields; Club 92 candles reported pennied today. Scan in the DG app first, not guaranteed at every store. Seasonal Clearance Event ended Thu Nov 19 - last week's clearance prices are NOT carried forward.",
-   "verified": "VERIFIED",
-   "source": "TheFreebieGuy penny page + Bargain Hunters DG Penny List & Clearance Deals (FB), read Nov 20, 2026",
-   "updated": "2026-11-20"
+   "current_note": "No readable Dec 1 penny list found this run - the Bargain Hunters DG Penny List FB group posts since Nov 27 were mostly Amazon/home-deal spam plus one 'My Monday pennies' photo too garbled to read. The Nov 20 categories are NOT carried forward. Scan in the DG app first, not guaranteed at every store.",
+   "verified": "UNVERIFIED",
+   "source": "Bargain Hunters DG Penny List & Clearance Deals (FB), read Nov 30, 2026",
+   "updated": "2026-11-30"
   },
   {
    "store": "Kroger",
@@ -155,39 +154,39 @@
    "current_note": "No specific clearance note captured this week. Aggregator-sourced clearance stays UNVERIFIED until checked in the app.",
    "verified": "UNVERIFIED",
    "source": "Standing rule, coupons research Oct 24, 2026",
-   "updated": "2026-11-20"
+   "updated": "2026-11-30"
   },
   {
    "store": "CVS",
    "cadence": "Seasonal clearance after holidays",
    "current_note": "No clearance note captured this week - not checked means not checked, never 'no clearance'.",
    "verified": "UNVERIFIED",
-   "source": "Friday sweep, Nov 20, 2026",
-   "updated": "2026-11-20"
+   "source": "Monday sweep, Nov 30, 2026",
+   "updated": "2026-11-30"
   },
   {
    "store": "Walgreens",
    "cadence": "Seasonal clearance after holidays",
    "current_note": "No clearance note captured this week - not checked means not checked, never 'no clearance'.",
    "verified": "UNVERIFIED",
-   "source": "Friday sweep, Nov 20, 2026",
-   "updated": "2026-11-20"
+   "source": "Monday sweep, Nov 30, 2026",
+   "updated": "2026-11-30"
   },
   {
    "store": "Target",
    "cadence": "Endcap clearance, markdown cadence varies by department",
    "current_note": "No clearance note captured this week - not checked means not checked, never 'no clearance'.",
    "verified": "UNVERIFIED",
-   "source": "Friday sweep, Nov 20, 2026",
-   "updated": "2026-11-20"
+   "source": "Monday sweep, Nov 30, 2026",
+   "updated": "2026-11-30"
   },
   {
    "store": "Walmart",
    "cadence": "Clearance aisles + seasonal resets",
    "current_note": "No clearance note captured this week - not checked means not checked, never 'no clearance'.",
    "verified": "UNVERIFIED",
-   "source": "Friday sweep, Nov 20, 2026",
-   "updated": "2026-11-20"
+   "source": "Monday sweep, Nov 30, 2026",
+   "updated": "2026-11-30"
   }
  ]
 }
