@@ -2,6 +2,10 @@
 
 All notable deployments of the public HaulBoard page. Weekly content refreshes (new prices and deals) happen every Friday and are summarised in the commit message; this log tracks structural and feature changes.
 
+## 2026-12-01 — Fix: Coupons basket cards squashed on phones
+- The "Best per store" basket cards on Coupons were unreadable on phones (broken since the Nov 30 data run, before the app-shell change). A long final price such as "$5 off $25+ / $10 off $40+ (Sat); $10 off $30+ (Sun)" was forced onto one line, which squeezed the deal title and item table into a one-word-wide column.
+- Prices in the side column now wrap (capped at 42% of the row). On phones, basket cards stack: title, details, full-width item table, clip chips, then the price and Add as a receipt total. The scroll fade no longer dims the item tables' Each column. CSS only, in the `POCKET-APP LAYER` block. No content changed. Service worker cache bumped to `haulboard-v12`.
+
 ## 2026-12-01 — Phone app shell: 4 tabs + More, icons, follows the phone's theme
 - Bottom bar on phones went from 8 cramped text tabs to **This Week · Stores · Coupons · My List · More**, each with an icon. More opens a sheet with Compare, Free Food, Events and Essentials. Desktop still shows all 8 pills. The router, ids, hashes and all section markers are unchanged. The new script and sheet sit in their own `SHELL: pocket-app` pair, registered in `docs/UX-REDESIGN.md` §8.2.
 - Fixed sideways scrolling on phones (the Coupons tables, and the header at 360px). Every table now scrolls inside its own box.

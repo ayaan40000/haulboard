@@ -6,7 +6,7 @@ Read the system's `README.md` and `MAINTAINING.md`, then this file.
 marker convention) is law for the Friday run.
 
 - **Live:** GitHub Pages from this repo's root. Installed as a home-screen app.
-- **Stack:** single-file HTML (`index.html`) with inline CSS and JS, no build, no external scripts or fonts. `sw.js` is network-first. **Bump `CACHE` (currently `haulboard-v11`) whenever the shell or page structure changes.**
+- **Stack:** single-file HTML (`index.html`) with inline CSS and JS, no build, no external scripts or fonts. `sw.js` is network-first. **Bump `CACHE` (currently `haulboard-v12`) whenever the shell or page structure changes.**
 - **Identity, "Market Ledger":** cream paper, deep green, a marigold indicator, Georgia display type with system sans body. Light and dark are both designed. The theme follows the phone until the owner taps the toggle (`hb-theme` in localStorage wins).
 
 ## Zones (marker convention: `docs/UX-REDESIGN.md` §8)
@@ -48,6 +48,10 @@ automatically.
 - **A deal or store:** follow `docs/OPERATIONS.md` and the Add-button `data-item` format in `docs/DEVELOPMENT.md`. Copy an existing `.deal-row` or `store-row` whole.
 - **A table:** write it plainly, because the shell wraps every `main table` in a `.tw` scroll box at runtime. Keep the first column short.
 - **A long run note:** a long `<p class="muted">` directly inside This Week clamps to 3 lines with "Show more" automatically.
+
+## Layout rules learned the hard way
+
+- **Final prices can be long sentences** (multi-coupon deals, e.g. "$5 off $25+ / $10 off $40+ (Sat); …"). `.deal-side .price` wraps and the side column is capped at 42%. On phones, basket rows (`.deal-row` with `table.items`) stack vertically. Never set `white-space:nowrap` on a price again. When a run writes a long price, look at Coupons at 390px before pushing (fixed Dec 1, 2026).
 
 ## Checks before push
 

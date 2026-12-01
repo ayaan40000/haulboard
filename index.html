@@ -252,6 +252,18 @@ button,a,[role=tab]{touch-action:manipulation}
 .brand,.week-stamp{min-width:0;overflow:hidden;text-overflow:ellipsis}
 @media(max-width:400px){.theme-toggle{padding:0 12px}.site-header{gap:8px}}
 .badge{font-size:11px}
+/* Long final prices ("$5 off $25+ / $10 off $40+ ...") wrap inside a capped side column
+   instead of squeezing the deal title to one word per line. */
+.deal-side{flex:0 1 auto;max-width:42%}
+.deal-side .price{white-space:normal;text-align:right;overflow-wrap:anywhere}
+.items .upc{white-space:normal;overflow-wrap:anywhere}
+@media (max-width:600px){
+  /* Basket cards (with an item table) stack: full-width table, then price + Add like a receipt total. */
+  .deal-row:has(table.items){flex-direction:column;gap:8px}
+  .deal-row:has(table.items) .deal-side{flex-direction:row;align-items:center;justify-content:space-between;width:100%;max-width:none}
+  .deal-row:has(table.items) .deal-side .price{text-align:left}
+}
+.tw:has(> table.items){mask-image:none;-webkit-mask-image:none}
 /* /POCKET-APP LAYER */
 </style>
 <script>try{var t=localStorage.getItem('hb-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches){t='dark';}if(t){document.documentElement.dataset.theme=t;}var m=document.querySelector('meta[name=theme-color]');if(m&&t==='dark'){m.content='#0d130f';}}catch(e){}</script>
