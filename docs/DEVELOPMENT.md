@@ -8,7 +8,8 @@ House style ("Market Ledger"):
 
 - Colors: deep green `#14532d` / green `#166534`, warm cream `#f6f3ec`, marigold `#d97706`
 - Headings in Georgia serif; body in the system sans stack
-- Mobile-first, single column under 760px, app-style views with a tab bar (fixed bottom bar on mobile, top pill bar at 761px+), 44px+ tap targets
+- Mobile-first, single column under 760px, app-style views with a tab bar (fixed bottom bar on mobile showing 4 tabs + **More**, top pill bar with all 8 at 761px+), 44px+ tap targets
+- **Frontend system:** the shell follows the shared Pocket App System in `docs/frontend-system/` (the same folder in all of the owner's dashboard repos). How HaulBoard applies it, meaning zones, tokens, views and how to add a view, is in `docs/APP-PROFILE.md`. Before pushing a shell change, run `node docs/frontend-system/ui-check.cjs`, which must end `ui-check: all passed`. The latest review is `docs/UI-REVIEW-2026-12.md`.
 - No external fonts, scripts, or trackers — ever. New assets must live in this repo and be referenced relatively. The single exception is product photos, under the policy below
 
 The PWA files are deliberately tiny and boring:
@@ -38,6 +39,7 @@ Most of this checklist is enforced mechanically by `validate.py` in the workspac
 4. **Privacy scan (blocking):** search the full publish set for the owner's personal name, home street patterns, and phone-number patterns. A hit stops the push — no exceptions. Only "Stafford, TX 77477" and public store addresses may appear
 5. File sizes sane: `index.html` should stay well under 1 MB
 6. Service worker cache version bumped if the shell or the page structure changed (rule stated once, under "Working on the page" above)
+7. Shell or structure changes: `node docs/frontend-system/ui-check.cjs` passes (no sideways scroll, tap targets, text size, no JS errors on all 8 views at 360 and 390px, light and dark). Data-only Friday runs may use `--quick`.
 
 ## Coupons view format (standing, owner order 2026-11-05)
 

@@ -2,6 +2,14 @@
 
 All notable deployments of the public HaulBoard page. Weekly content refreshes (new prices and deals) happen every Friday and are summarised in the commit message; this log tracks structural and feature changes.
 
+## 2026-12-01 — Phone app shell: 4 tabs + More, icons, follows the phone's theme
+- Bottom bar on phones went from 8 cramped text tabs to **This Week · Stores · Coupons · My List · More**, each with an icon. More opens a sheet with Compare, Free Food, Events and Essentials. Desktop still shows all 8 pills. The router, ids, hashes and all section markers are unchanged. The new script and sheet sit in their own `SHELL: pocket-app` pair, registered in `docs/UX-REDESIGN.md` §8.2.
+- Fixed sideways scrolling on phones (the Coupons tables, and the header at 360px). Every table now scrolls inside its own box.
+- The long run note on This Week collapses to 3 lines with "Show more", so the headline deal is on the first screen.
+- Theme follows the phone's light or dark setting until you tap the toggle, and the status-bar colour now matches the theme.
+- Coupon chips are 40px tall, and badges are 11px or larger.
+- New shared frontend system (`docs/frontend-system/`), app profile (`docs/APP-PROFILE.md`), UI review (`docs/UI-REVIEW-2026-12.md`), a `ui-check` phone audit and a Claude Code skill. Service worker cache bumped to `haulboard-v11`. No content changed.
+
 ## 2026-11-30 — Shell redesign (Market Ledger, applied after the Monday refresh)
 - Visual redesign of the app shell only (the `<style>` block), built with the frontend-design skills (Anthropic's `frontend-design` + Refactoring UI scales) inside the existing Market Ledger identity: identity colour tokens unchanged, depth from three fixed shadow steps, frosted-paper header and tab bar, the headline deal as a punched ledger ticket with a dashed tear line, tabular figures on all prices and totals so figures align down a list, segmented desktop tab bar, hover/press states on rows and buttons, print stylesheet for the planner.
 - No content changed: all 106 section markers, every deal, price and script are byte-identical to the Nov 30 refresh (verified mechanically by the patch script); My List storage key and theme mechanism untouched.

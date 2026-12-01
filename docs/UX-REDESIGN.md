@@ -157,6 +157,19 @@ Rules that hold for the whole map:
   env(safe-area-inset-bottom) + 24px)` on `.wrap` (or an equivalent spacer) so the fixed
   tab bar never covers content — this replaces the current flat `48px`.
 
+**Amendment 2026-12-01 (Pocket App System, `docs/frontend-system/`):** with 8 views,
+the mobile bar was 8 text-only tabs at 11px with wrapping labels. Under 761px the bar
+now shows **4 tabs + More**: This Week, Stores, Coupons, My List, and **More**
+(`#tabMore`), which opens a bottom sheet listing Compare, Free Food, Events and
+Essentials. All 8 `role="tab"` buttons stay in the DOM with their ids, `data-view` and
+router wiring unchanged. The four behind More carry `data-more` and are hidden by CSS
+under 761px, and the sheet's rows simply `click()` them. More shows the active indicator
+while one of its views is open. Every tab now carries an inline stroke SVG glyph
+(`.tab-ic`, `currentColor`) above a `.tab-label`, and the glyphs are hidden on
+desktop. Desktop (761px and up) still shows all 8 as the pill bar. The header theme
+follows the phone's light or dark setting until the owner taps the toggle (the stored
+`hb-theme` still wins), and `theme-color` follows the theme.
+
 ### 3.3 Deep-link mapping (legacy hashes → views)
 
 Every hash that works on the current page must keep working. On load and on every
@@ -750,6 +763,7 @@ goes through this spec, not the weekly run.
 | `SECTION: free-food-list` | Free Food | Intro card + organisation rows (dates change weekly) |
 | `VIEW: my-list` | `<main>` | **Static shell — no weekly data.** `<ul id="list">` is filled by JS at runtime. The run must not write list items into the HTML. Since v4 this is the "Plan my haul" planner (grouped totals, qty steppers, savings meter); its only weekly input is the `DATA: plan` block |
 | `SHELL: header` / `SHELL: tabbar` / `SHELL: scripts-core` | Body/scripts | Never edited by a weekly run |
+| `SHELL: pocket-app` | After `SHELL: scripts-core`, before `</body>` | Pocket App System layer (2026-12-01): the More sheet `<dialog id="moreSheet">` and its script, theme-colour sync, run-note clamp, table wrap. Never edited by a weekly run |
 
 The current page already ends its body with three separate `<script>` blocks (list,
 service-worker registration, theme). The redesign keeps them as separate blocks in the

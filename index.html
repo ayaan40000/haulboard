@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>HaulBoard — Know before you go</title>
 <meta name="description" content="Weekly grocery and meat deals near Stafford, TX 77477. Verified flyer prices, price compare, coupons, and free food.">
-<meta name="theme-color" content="#14532d">
+<meta name="theme-color" content="#f6f3ec">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="HaulBoard">
@@ -215,8 +215,46 @@ li.plan-item{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 button:active{opacity:.85}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media print{.site-header,#tabbar,.add,.qty-btn,.remove-btn,.back-btn,.theme-toggle{display:none!important}.wrap{padding-bottom:0}}
+
+/* POCKET-APP LAYER (2026-12-01) — part of the frozen shell styles; docs/frontend-system + docs/APP-PROFILE.md.
+   Tab icons; on phones 4 tabs + More (Compare, Free Food, Events, Essentials
+   live in the More sheet); long run notes clamp; wide tables scroll in place. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{-webkit-tap-highlight-color:transparent;overflow-x:hidden}
+button,a,[role=tab]{touch-action:manipulation}
+.tab-ic{width:22px;height:22px;flex:none}
+.tab-more{display:none}
+@media(max-width:760px){
+#tabbar button{flex-direction:column;gap:3px;font-size:11.5px;padding:6px 2px;min-width:0}
+#tabbar button[data-more]{display:none}
+#tabbar .tab-more{display:flex;flex:1;background:none;border:0;color:var(--muted);font:inherit;font-size:11.5px;font-weight:700;min-height:56px;align-items:center;justify-content:center;cursor:pointer;position:relative}
+#tabbar .tab-more.on{color:var(--green);font-weight:800}
+:root[data-theme="dark"] #tabbar .tab-more.on{color:var(--green2)}
+#tabbar .tab-more.on::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:28px;height:3px;border-radius:0 0 999px 999px;background:var(--marigold)}
+.tab-label{max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tab-badge{position:absolute;top:4px;left:calc(50% + 6px)}
+}
+@media(min-width:761px){.tab-ic{display:none}}
+.more-sheet{border:0;padding:0;margin:auto auto 0;width:100%;max-width:560px;border-radius:18px 18px 0 0;background:var(--surface);color:var(--ink);box-shadow:var(--sh-2)}
+.more-sheet::backdrop{background:rgb(0 0 0/.45)}
+.more-sheet .more-in{padding:10px 16px calc(16px + env(safe-area-inset-bottom))}
+.more-sheet .grab{width:40px;height:4px;border-radius:2px;background:var(--line);margin:0 auto 10px}
+.more-sheet h2{font-size:17px;margin:0 0 6px}
+.more-item{display:flex;align-items:center;gap:14px;width:100%;min-height:56px;padding:0 6px;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);font:inherit;font-size:16px;font-weight:650;text-align:left;cursor:pointer}
+.more-item:last-of-type{border-bottom:0}
+.more-item .tab-ic{color:var(--green2)}
+.more-item[aria-current="page"]{color:var(--green2)}
+.more-close{margin-top:8px;width:100%;min-height:48px;border-radius:999px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-weight:700;cursor:pointer}
+.clamp{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.clamp-btn{border:0;background:none;color:var(--green2);font:inherit;font-size:14px;font-weight:700;padding:0;min-height:44px;cursor:pointer;margin:-6px 0 4px}
+.chip{display:inline-flex;align-items:center;min-height:40px}
+.site-header{min-width:0}
+.brand,.week-stamp{min-width:0;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:400px){.theme-toggle{padding:0 12px}.site-header{gap:8px}}
+.badge{font-size:11px}
+/* /POCKET-APP LAYER */
 </style>
-<script>try{var t=localStorage.getItem('hb-theme');if(t){document.documentElement.dataset.theme=t;}}catch(e){}</script>
+<script>try{var t=localStorage.getItem('hb-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches){t='dark';}if(t){document.documentElement.dataset.theme=t;}var m=document.querySelector('meta[name=theme-color]');if(m&&t==='dark'){m.content='#0d130f';}}catch(e){}</script>
 </head>
 <body>
 <div class="wrap">
@@ -234,14 +272,15 @@ As of Nov 30
 </header>
 <nav id="tabbar" aria-label="HaulBoard views" role="tablist">
 <!-- SHELL: tabbar -->
-<button type="button" role="tab" id="tab-this-week" aria-controls="view-this-week" aria-selected="true" data-view="this-week">This Week</button>
-<button type="button" role="tab" id="tab-stores" aria-controls="view-stores" aria-selected="false" tabindex="-1" data-view="stores">Stores</button>
-<button type="button" role="tab" id="tab-compare" aria-controls="price-compare" aria-selected="false" tabindex="-1" data-view="compare">Compare</button>
-<button type="button" role="tab" id="tab-coupons" aria-controls="coupons" aria-selected="false" tabindex="-1" data-view="coupons">Coupons</button>
-<button type="button" role="tab" id="tab-free-food" aria-controls="free-food" aria-selected="false" tabindex="-1" data-view="free-food">Free Food</button>
-<button type="button" role="tab" id="tab-events" aria-controls="view-events" aria-selected="false" tabindex="-1" data-view="events">Events</button>
-<button type="button" role="tab" id="tab-essentials" aria-controls="view-essentials" aria-selected="false" tabindex="-1" data-view="essentials">Essentials</button>
-<button type="button" role="tab" id="tab-my-list" aria-controls="my-list" aria-selected="false" tabindex="-1" data-view="my-list">My List <span class="tab-badge" id="listBadge" hidden>0</span></button>
+<button type="button" role="tab" id="tab-this-week" aria-controls="view-this-week" aria-selected="true" data-view="this-week"><svg class="tab-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span class="tab-label">This Week</span></button>
+<button type="button" role="tab" id="tab-stores" aria-controls="view-stores" aria-selected="false" tabindex="-1" data-view="stores"><svg class="tab-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9l1.5-5h13L20 9M4 9v11h16V9M4 9h16M10 20v-5h4v5"/></svg><span class="tab-label">Stores</span></button>
+<button type="button" role="tab" id="tab-compare" aria-controls="price-compare" aria-selected="false" tabindex="-1" data-view="compare" data-more><svg class="tab-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V11M12 20V4M19 20v-7"/></svg><span class="tab-label">Compare</span></button>
+<button type="button" role="tab" id="tab-coupons" aria-controls="coupons" aria-selected="false" tabindex="-1" data-view="coupons"><svg class="tab-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12V5a1.5 1.5 0 0 1 1.5-1.5h7l8.5 8.5-8.5 8.5z"/><circle cx="8.2" cy="8.2" r="1.4"/></svg><span class="tab-label">Coupons</span></button>
+<button type="button" role="tab" id="tab-free-food" aria-controls="free-food" aria-selected="false" tabindex="-1" data-view="free-food" data-more><svg class="tab-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span class="tab-label">Free Food</span></button>
+<button type="button" role="tab" id="tab-events" aria-controls="view-events" aria-selected="false" tabindex="-1" data-view="events" data-more><svg class="tab-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.4-6.5-10.4a6.5 6.5 0 0 1 13 0C18.5 15.6 12 21 12 21z"/><circle cx="12" cy="10.5" r="2.3"/></svg><span class="tab-label">Events</span></button>
+<button type="button" role="tab" id="tab-essentials" aria-controls="view-essentials" aria-selected="false" tabindex="-1" data-view="essentials" data-more><svg class="tab-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 7.5L12 3l8.5 4.5v9L12 21l-8.5-4.5z"/><path d="M3.5 7.5L12 12l8.5-4.5M12 12v9"/></svg><span class="tab-label">Essentials</span></button>
+<button type="button" role="tab" id="tab-my-list" aria-controls="my-list" aria-selected="false" tabindex="-1" data-view="my-list"><svg class="tab-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 6h10M10 12h10M10 18h10"/><path d="M4 6l1.2 1.2L7.5 5M4 12l1.2 1.2L7.5 11M4 18l1.2 1.2L7.5 17"/></svg><span class="tab-label">My List</span><span class="tab-badge" id="listBadge" hidden>0</span></button>
+<button type="button" class="tab-more" id="tabMore" aria-haspopup="dialog" aria-controls="moreSheet"><svg class="tab-ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="19" cy="12" r="1.7"/></svg><span class="tab-label">More</span></button>
 <!-- /SHELL: tabbar -->
 </nav>
 <main>
@@ -1474,5 +1513,52 @@ if ('serviceWorker' in navigator) { navigator.serviceWorker.register('sw.js').ca
 (function(){var ck='hb-clip-v1';var stamp=(window.HB_PLAN&&window.HB_PLAN.stamp)||'';var state={};try{state=JSON.parse(localStorage.getItem(ck)||'{}')}catch(e){}if(!state||state.stamp!==stamp){state={stamp:stamp,checks:{}};}document.querySelectorAll('input[data-clip]').forEach(function(box){var id=box.getAttribute('data-clip');box.checked=!!state.checks[id];box.closest('.clip-row').classList.toggle('done',box.checked);box.addEventListener('change',function(){state.checks[id]=box.checked;try{localStorage.setItem(ck,JSON.stringify(state));}catch(e){}box.closest('.clip-row').classList.toggle('done',box.checked);});});})();
 </script>
 <!-- /SHELL: scripts-core -->
+<!-- SHELL: pocket-app -->
+<dialog class="more-sheet" id="moreSheet" aria-labelledby="moreTitle"><div class="more-in"><div class="grab" aria-hidden="true"></div><h2 id="moreTitle">More</h2><div id="moreList"></div><button type="button" class="more-close" id="moreClose">Close</button></div></dialog>
+<script>
+/* Pocket App System layer (2026-12-01): More sheet, theme-color sync, run-note clamp, table wrap.
+   Frozen shell — the Friday run never edits this block. See docs/APP-PROFILE.md. */
+(function(){
+ var more=document.getElementById('tabMore'), sheet=document.getElementById('moreSheet'), list=document.getElementById('moreList');
+ var hidden=[].slice.call(document.querySelectorAll('#tabbar [role=tab][data-more]'));
+ hidden.forEach(function(t){
+  var b=document.createElement('button'); b.type='button'; b.className='more-item'; b.dataset.target=t.id;
+  b.innerHTML=t.querySelector('.tab-ic').outerHTML+'<span>'+t.querySelector('.tab-label').textContent+'</span>';
+  b.addEventListener('click',function(){ sheet.close(); t.click(); });
+  list.appendChild(b);
+ });
+ function syncMore(){
+  var on=hidden.some(function(t){return t.getAttribute('aria-selected')==='true'});
+  more.classList.toggle('on',on);
+  [].forEach.call(list.children,function(b){var t=document.getElementById(b.dataset.target); if(t.getAttribute('aria-selected')==='true')b.setAttribute('aria-current','page'); else b.removeAttribute('aria-current');});
+ }
+ new MutationObserver(syncMore).observe(document.getElementById('tabbar'),{attributes:true,subtree:true,attributeFilter:['aria-selected']});
+ syncMore();
+ more.addEventListener('click',function(){ if(sheet.showModal) sheet.showModal(); });
+ document.getElementById('moreClose').addEventListener('click',function(){ sheet.close(); });
+ sheet.addEventListener('click',function(e){ if(e.target===sheet) sheet.close(); });
+ sheet.addEventListener('close',function(){ more.focus({preventScroll:true}); });
+ // Status-bar colour follows the theme (light paper / dark ink).
+ var meta=document.querySelector('meta[name=theme-color]');
+ function syncTheme(){ if(meta) meta.content=document.documentElement.dataset.theme==='dark'?'#0d130f':'#f6f3ec'; }
+ new MutationObserver(syncTheme).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+ syncTheme();
+ // Long run notes in the This Week lede clamp to 3 lines with "Show more".
+ document.querySelectorAll('#view-this-week > p.muted').forEach(function(p,i){
+  if(p.textContent.length<260) return;
+  p.id=p.id||('lede-note-'+i); p.classList.add('clamp');
+  var b=document.createElement('button'); b.type='button'; b.className='clamp-btn'; b.textContent='Show more'; b.setAttribute('aria-controls',p.id); b.setAttribute('aria-expanded','false');
+  b.addEventListener('click',function(){ var open=p.classList.toggle('clamp')===false; b.textContent=open?'Show less':'Show more'; b.setAttribute('aria-expanded',String(open)); });
+  p.after(b);
+ });
+ // Wide tables scroll inside their own box (the existing .tw pattern), never the page.
+ document.querySelectorAll('main table').forEach(function(t){
+  if(t.closest('.tw')) return;
+  var w=document.createElement('div'); w.className='tw'; w.setAttribute('role','region'); w.setAttribute('tabindex','0'); w.setAttribute('aria-label','Table — scroll sideways');
+  t.parentNode.insertBefore(w,t); w.appendChild(t);
+ });
+})();
+</script>
+<!-- /SHELL: pocket-app -->
 </body>
 </html>

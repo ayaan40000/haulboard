@@ -1,0 +1,15 @@
+{
+  "serve": ".",
+  "base": "/",
+  "views": [
+    { "name": "this-week", "click": "#tab-this-week" },
+    { "name": "stores", "click": "#tab-stores" },
+    { "name": "coupons", "click": "#tab-coupons" },
+    { "name": "my-list", "click": "#tab-my-list" },
+    { "name": "more-sheet", "click": "#tabMore" },
+    { "name": "compare", "click": ["#moreList .more-item >> nth=0"] },
+    { "name": "free-food", "click": ["#tabMore", "#moreList .more-item >> nth=1"] },
+    { "name": "events", "click": ["#tabMore", "#moreList .more-item >> nth=2"] },
+    { "name": "essentials", "click": ["#tabMore", "#moreList .more-item >> nth=3"] }
+  ]
+}

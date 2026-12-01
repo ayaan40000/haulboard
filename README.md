@@ -76,3 +76,7 @@ This repo is public because free GitHub Pages requires it. Therefore:
 ## Status
 
 Live since 2026-10-24. See [ROADMAP.md](ROADMAP.md) for what is next and [CHANGELOG.md](CHANGELOG.md) for deployment history.
+
+## Frontend system
+
+HaulBoard is a phone home-screen app built on the shared **Pocket App System** (`docs/frontend-system/`). Agents maintaining the page start at `docs/APP-PROFILE.md` (zones, views, how to add a view or deal, checks), and the latest UI review is `docs/UI-REVIEW-2026-12.md`. Claude Code loads the system automatically via `.claude/skills/pocket-app-ui/`.
