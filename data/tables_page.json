@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-01",
+ "as_of": "2026-11-30",
  "stores": [
   "Al Aqsa Bangla Bazaar",
   "Al Madina Supermarket",
@@ -1840,6 +1840,46 @@
     "n": 2
    },
    {
+    "item": "mexican squash",
+    "basis": "lb",
+    "stores": {
+     "Hala Market": {
+      "ppu": 1.99,
+      "pack": "Weekend Sale, no end date printed",
+      "bulk": []
+     },
+     "World Food Warehouse": {
+      "ppu": 0.99,
+      "pack": "Black Weekend Produce Specials",
+      "bulk": []
+     }
+    },
+    "best": 0.99,
+    "worst": 1.99,
+    "save": 1.0,
+    "n": 2
+   },
+   {
+    "item": "persian cucumber",
+    "basis": "lb",
+    "stores": {
+     "Hala Market": {
+      "ppu": 1.89,
+      "pack": "Weekend Sale, no end date printed",
+      "bulk": []
+     },
+     "World Food Warehouse": {
+      "ppu": 0.89,
+      "pack": "Black Weekend Produce Specials",
+      "bulk": []
+     }
+    },
+    "best": 0.89,
+    "worst": 1.89,
+    "save": 1.0,
+    "n": 2
+   },
+   {
     "item": "carrots, baby, 16 oz",
     "basis": "each",
     "stores": {
@@ -1858,6 +1898,86 @@
     "worst": 1.47,
     "save": 0.48,
     "n": 2
+   },
+   {
+    "item": "cilantro",
+    "basis": "each",
+    "stores": {
+     "World Food Warehouse": {
+      "ppu": 0.25,
+      "pack": "Black Weekend Produce Specials",
+      "bulk": []
+     },
+     "Big Basket Stafford": {
+      "ppu": 0.25,
+      "pack": "Weekly Sale, 4 for $1.00",
+      "bulk": []
+     }
+    },
+    "best": 0.25,
+    "worst": 0.25,
+    "save": 0.0,
+    "n": 2
+   },
+   {
+    "item": "Italian eggplant",
+    "basis": "lb",
+    "stores": {
+     "World Food Warehouse": {
+      "ppu": 1.49,
+      "pack": "Black Weekend Produce Specials",
+      "bulk": []
+     }
+    },
+    "best": 1.49,
+    "worst": 1.49,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "beet",
+    "basis": "lb",
+    "stores": {
+     "Big Basket Stafford": {
+      "ppu": 0.49,
+      "pack": "Weekly Sale",
+      "bulk": []
+     }
+    },
+    "best": 0.49,
+    "worst": 0.49,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "carrot bags, 1 lb",
+    "basis": "each",
+    "stores": {
+     "Big Basket Stafford": {
+      "ppu": 0.5,
+      "pack": "Weekly Sale, 2 for $1.00, 1 lb bags",
+      "bulk": []
+     }
+    },
+    "best": 0.5,
+    "worst": 0.5,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "carrots, jumbo",
+    "basis": "lb",
+    "stores": {
+     "World Food Warehouse": {
+      "ppu": 0.49,
+      "pack": "Black Weekend Produce Specials",
+      "bulk": []
+     }
+    },
+    "best": 0.49,
+    "worst": 0.49,
+    "save": 0.0,
+    "n": 1
    },
    {
     "item": "catfish fillets",
@@ -1886,6 +2006,21 @@
     },
     "best": 0.99,
     "worst": 0.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "dudhi, regular",
+    "basis": "lb",
+    "stores": {
+     "Big Basket Stafford": {
+      "ppu": 0.89,
+      "pack": "Weekly Sale",
+      "bulk": []
+     }
+    },
+    "best": 0.89,
+    "worst": 0.89,
     "save": 0.0,
     "n": 1
    },
@@ -1935,6 +2070,21 @@
     "n": 1
    },
    {
+    "item": "long opo squash",
+    "basis": "lb",
+    "stores": {
+     "World Food Warehouse": {
+      "ppu": 0.79,
+      "pack": "Black Weekend Produce Specials",
+      "bulk": []
+     }
+    },
+    "best": 0.79,
+    "worst": 0.79,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "mandarins",
     "basis": "lb",
     "stores": {
@@ -1965,32 +2115,32 @@
     "n": 1
    },
    {
-    "item": "mexican squash",
+    "item": "okra",
     "basis": "lb",
     "stores": {
-     "Hala Market": {
-      "ppu": 1.99,
-      "pack": "Weekend Sale, no end date printed",
+     "Big Basket Stafford": {
+      "ppu": 1.49,
+      "pack": "Weekly Sale",
       "bulk": []
      }
     },
-    "best": 1.99,
-    "worst": 1.99,
+    "best": 1.49,
+    "worst": 1.49,
     "save": 0.0,
     "n": 1
    },
    {
-    "item": "persian cucumber",
+    "item": "plum tomatoes",
     "basis": "lb",
     "stores": {
-     "Hala Market": {
-      "ppu": 1.89,
-      "pack": "Weekend Sale, no end date printed",
+     "Big Basket Stafford": {
+      "ppu": 1.49,
+      "pack": "Weekly Sale",
       "bulk": []
      }
     },
-    "best": 1.89,
-    "worst": 1.89,
+    "best": 1.49,
+    "worst": 1.49,
     "save": 0.0,
     "n": 1
    },
@@ -2006,6 +2156,36 @@
     },
     "best": 0.99,
     "worst": 0.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "red onion",
+    "basis": "lb",
+    "stores": {
+     "World Food Warehouse": {
+      "ppu": 0.59,
+      "pack": "Black Weekend Produce Specials",
+      "bulk": []
+     }
+    },
+    "best": 0.59,
+    "worst": 0.59,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "small green chillies",
+    "basis": "lb",
+    "stores": {
+     "Big Basket Stafford": {
+      "ppu": 1.49,
+      "pack": "Weekly Sale",
+      "bulk": []
+     }
+    },
+    "best": 1.49,
+    "worst": 1.49,
     "save": 0.0,
     "n": 1
    },
@@ -2111,6 +2291,21 @@
     },
     "best": 0.49,
     "worst": 0.49,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "white potato",
+    "basis": "lb",
+    "stores": {
+     "World Food Warehouse": {
+      "ppu": 0.79,
+      "pack": "Black Weekend Produce Specials",
+      "bulk": []
+     }
+    },
+    "best": 0.79,
+    "worst": 0.79,
     "save": 0.0,
     "n": 1
    },
@@ -3023,6 +3218,26 @@
     "n": 2
    },
    {
+    "item": "bananas",
+    "basis": "lb",
+    "stores": {
+     "World Food Warehouse": {
+      "ppu": 0.49,
+      "pack": "Black Weekend Produce Specials",
+      "bulk": []
+     },
+     "Walmart": {
+      "ppu": 0.5,
+      "pack": "APNL local-Walmart regular price, NOT the Sugar Land Hwy 6 store",
+      "bulk": []
+     }
+    },
+    "best": 0.49,
+    "worst": 0.5,
+    "save": 0.01,
+    "n": 2
+   },
+   {
     "item": "Campbell's soup",
     "basis": "each",
     "stores": {
@@ -3069,6 +3284,21 @@
     },
     "best": 0.94,
     "worst": 0.94,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "Fuyu persimmon",
+    "basis": "each",
+    "stores": {
+     "World Food Warehouse": {
+      "ppu": 0.49,
+      "pack": "Black Weekend Produce Specials",
+      "bulk": []
+     }
+    },
+    "best": 0.49,
+    "worst": 0.49,
     "save": 0.0,
     "n": 1
    },
@@ -3208,6 +3438,21 @@
     "n": 1
    },
    {
+    "item": "baby taro",
+    "basis": "lb",
+    "stores": {
+     "World Food Warehouse": {
+      "ppu": 0.99,
+      "pack": "Black Weekend Produce Specials",
+      "bulk": []
+     }
+    },
+    "best": 0.99,
+    "worst": 0.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "bacon, 12-16 oz",
     "basis": "each",
     "stores": {
@@ -3234,21 +3479,6 @@
     },
     "best": 8.99,
     "worst": 8.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "bananas",
-    "basis": "lb",
-    "stores": {
-     "Walmart": {
-      "ppu": 0.5,
-      "pack": "APNL local-Walmart regular price, NOT the Sugar Land Hwy 6 store",
-      "bulk": []
-     }
-    },
-    "best": 0.5,
-    "worst": 0.5,
     "save": 0.0,
     "n": 1
    },
@@ -3388,6 +3618,21 @@
     "n": 1
    },
    {
+    "item": "cabbage",
+    "basis": "lb",
+    "stores": {
+     "Big Basket Stafford": {
+      "ppu": 0.69,
+      "pack": "Weekly Sale",
+      "bulk": []
+     }
+    },
+    "best": 0.69,
+    "worst": 0.69,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "cake rusk, Malka 300 g",
     "basis": "each",
     "stores": {
@@ -3478,6 +3723,36 @@
     "n": 1
    },
    {
+    "item": "dill",
+    "basis": "each",
+    "stores": {
+     "World Food Warehouse": {
+      "ppu": 0.59,
+      "pack": "Black Weekend Produce Specials, per bunch",
+      "bulk": []
+     }
+    },
+    "best": 0.59,
+    "worst": 0.59,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "edo",
+    "basis": "lb",
+    "stores": {
+     "Big Basket Stafford": {
+      "ppu": 1.49,
+      "pack": "Weekly Sale",
+      "bulk": []
+     }
+    },
+    "best": 1.49,
+    "worst": 1.49,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "fava beans, plain, California Garden 450 g",
     "basis": "each",
     "stores": {
@@ -3489,6 +3764,21 @@
     },
     "best": 0.79,
     "worst": 0.79,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "flat valor",
+    "basis": "lb",
+    "stores": {
+     "Big Basket Stafford": {
+      "ppu": 1.99,
+      "pack": "Weekly Sale",
+      "bulk": []
+     }
+    },
+    "best": 1.99,
+    "worst": 1.99,
     "save": 0.0,
     "n": 1
    },
@@ -3579,6 +3869,36 @@
     },
     "best": 2.99,
     "worst": 2.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "green cabbage",
+    "basis": "lb",
+    "stores": {
+     "World Food Warehouse": {
+      "ppu": 0.49,
+      "pack": "Black Weekend Produce Specials",
+      "bulk": []
+     }
+    },
+    "best": 0.49,
+    "worst": 0.49,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "green zucchini",
+    "basis": "lb",
+    "stores": {
+     "World Food Warehouse": {
+      "ppu": 0.89,
+      "pack": "Black Weekend Produce Specials",
+      "bulk": []
+     }
+    },
+    "best": 0.89,
+    "worst": 0.89,
     "save": 0.0,
     "n": 1
    },
@@ -3763,6 +4083,21 @@
     "n": 1
    },
    {
+    "item": "mint",
+    "basis": "each",
+    "stores": {
+     "World Food Warehouse": {
+      "ppu": 0.49,
+      "pack": "Black Weekend Produce Specials, per bunch",
+      "bulk": []
+     }
+    },
+    "best": 0.49,
+    "worst": 0.49,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "mixed nuts, Krikita Prime 16 oz",
     "basis": "each",
     "stores": {
@@ -3789,6 +4124,51 @@
     },
     "best": 4.99,
     "worst": 4.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "mooli with leaves",
+    "basis": "lb",
+    "stores": {
+     "Big Basket Stafford": {
+      "ppu": 0.99,
+      "pack": "Weekly Sale",
+      "bulk": []
+     }
+    },
+    "best": 0.99,
+    "worst": 0.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "oranges, navel",
+    "basis": "lb",
+    "stores": {
+     "World Food Warehouse": {
+      "ppu": 0.79,
+      "pack": "Black Weekend Produce Specials",
+      "bulk": []
+     }
+    },
+    "best": 0.79,
+    "worst": 0.79,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "parsley",
+    "basis": "each",
+    "stores": {
+     "World Food Warehouse": {
+      "ppu": 0.49,
+      "pack": "Black Weekend Produce Specials, Italian or curly",
+      "bulk": []
+     }
+    },
+    "best": 0.49,
+    "worst": 0.49,
     "save": 0.0,
     "n": 1
    },
@@ -3879,6 +4259,21 @@
     },
     "best": 1.49,
     "worst": 1.49,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "pomelo",
+    "basis": "lb",
+    "stores": {
+     "World Food Warehouse": {
+      "ppu": 0.99,
+      "pack": "Black Weekend Produce Specials",
+      "bulk": []
+     }
+    },
+    "best": 0.99,
+    "worst": 0.99,
     "save": 0.0,
     "n": 1
    },
@@ -4318,6 +4713,21 @@
     "n": 1
    },
    {
+    "item": "turia",
+    "basis": "lb",
+    "stores": {
+     "Big Basket Stafford": {
+      "ppu": 0.99,
+      "pack": "Weekly Sale",
+      "bulk": []
+     }
+    },
+    "best": 0.99,
+    "worst": 0.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "turkish delight, Alreef 500 g",
     "basis": "each",
     "stores": {
@@ -4394,6 +4804,26 @@
    }
   ],
   "Spices & masalas": [
+   {
+    "item": "methi leaves",
+    "basis": "each",
+    "stores": {
+     "World Food Warehouse": {
+      "ppu": 1.49,
+      "pack": "Black Weekend Produce Specials, per bunch",
+      "bulk": []
+     },
+     "Big Basket Stafford": {
+      "ppu": 0.99,
+      "pack": "Weekly Sale, per bunch",
+      "bulk": []
+     }
+    },
+    "best": 0.99,
+    "worst": 1.49,
+    "save": 0.5,
+    "n": 2
+   },
    {
     "item": "Colgate toothpaste",
     "basis": "each",
@@ -4737,6 +5167,14 @@
    "stores": {
     "Aldi": 13.25
    }
+  },
+  {
+   "item": "white potato",
+   "basis": "lb",
+   "qty": 5,
+   "stores": {
+    "World Food Warehouse": 3.95
+   }
   }
  ],
  "basket_per_store": {
@@ -4749,8 +5187,8 @@
    "n": 4
   },
   "World Food Warehouse": {
-   "total": 35.01,
-   "n": 2
+   "total": 38.96,
+   "n": 3
   },
   "H-E-B": {
    "total": 4.64,
@@ -4769,5 +5207,5 @@
    "n": 1
   }
  },
- "basket_split_total": 88.21
+ "basket_split_total": 92.16
 }
