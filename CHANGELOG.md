@@ -2,6 +2,11 @@
 
 All notable deployments of the public HaulBoard page. Weekly content refreshes (new prices and deals) happen every Friday and are summarised in the commit message; this log tracks structural and feature changes.
 
+## 2026-12-01 — At home card gains a camera/photo scan button
+- The "At home — from your scans" card now has a **"Take or pick a photo"** button (`capture="environment"`, so phones open the camera) for receipts, pantry, fridge — or any other photo of the house, not just food. Picked photos appear as thumbnails in a "waiting" strip stored on the device only (`haulboard-scans-v1`, max 12, 480px thumbnails); the board uploads nothing. A Share button hands the photos to Muse via the system share sheet where supported; otherwise the owner sends them in chat. Muse reads the photos and the parsed items land in `data/inventory.json` for the next render, exactly like chat-sent photos.
+- The scan block is fixed markup inside the `home-inventory` section — the weekly generator re-emits it unchanged (rule recorded in the runbook and `docs/FEATURES-2026-12.md`).
+- Service worker cache bumped to `haulboard-v14` (page structure changed). Validation: PASS — 59 marker pairs, 262 Add buttons.
+
 ## 2026-12-01 — December features: wishlist, home inventory, compare/events filters, route plan, budgets
 - Built on top of the Pocket App shell below (merged, not overwritten — the 4-tabs + More layout, tab icons and table fixes are all preserved). Spec: `docs/FEATURES-2026-12.md`.
 - **Wishlist (My List):** on-device wishlist of product types (never brands), stored under `haulboard-wishlist-v1`; the board live-matches each type against this week's deals and shows the cheapest match with an Add button, plus a Copy wishlist button (the sync path to the Friday run). New generated card "Wishlist hits this week" (`SECTION: wishlist-hits`) from the run's database match — first week: cucumber pickles (Mideast 650 g) $0.99 at World Food Warehouse for "okra pickles"; hummus has no current price and is honestly shown as still watching.

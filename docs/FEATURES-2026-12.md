@@ -37,8 +37,18 @@ list.
 ## 2. Scan receipts / pantry / fridge → home inventory
 
 Owner sends photos in chat: a receipt, the pantry, the fridge, other household
-items. Muse reads the images and logs what the house has.
+items. Muse reads the images and logs what the house has. Any photo of the
+house counts, not just food (owner, Dec 1, 2026): bathroom shelf, cleaning
+cupboard, laundry, garage.
 
+- In-board button (owner follow-up, Dec 1, 2026): the At home card carries a
+  "Take or pick a photo" button (`accept="image/*" capture="environment"`, so
+  phones open the camera). Picked photos are thumbnailed on-device only
+  (local storage `haulboard-scans-v1`, max 12 at 480px) as a waiting strip,
+  with a Share button (Web Share with files where supported). The board
+  uploads nothing — the owner sends the photos to Muse in chat (or via
+  Share) and Muse parses them. The scan block is FIXED markup inside the
+  `home-inventory` section: the generator re-emits it unchanged.
 - Working DB: `~/workspace/grocery-deals/inventory.json` —
   `{"items":[{"name","qty","unit","place":"pantry|fridge|freezer|household","seen_on","source":"receipt|pantry photo|fridge photo|household photo"}], "spend":[{"date","store","total","kind":"food|household"}]}`.
   A receipt also logs store + total into `spend` (feeds §6 budgets).

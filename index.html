@@ -217,6 +217,15 @@ button:active{opacity:.85}
 @media print{.site-header,#tabbar,.add,.qty-btn,.remove-btn,.back-btn,.theme-toggle{display:none!important}.wrap{padding-bottom:0}}
 
 /* Feature update 2026-12 — filter bars, wishlist, My List cards */
+.scan-box{margin-top:12px;border-top:1px solid var(--line);padding-top:12px}
+.scan-btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--green);color:#fff;font-weight:700;cursor:pointer}
+.scan-btn:active{transform:scale(.97)}
+.scan-strip{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.scan-strip figure{margin:0;width:76px}
+.scan-strip img{width:76px;height:76px;object-fit:cover;border-radius:10px;border:1px solid var(--line);display:block}
+.scan-strip figcaption{font-size:11px;color:var(--muted);margin-top:2px}
+.scan-rm{font:inherit;font-size:12px;font-weight:700;min-height:32px;padding:0 10px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+#scanShare{font:inherit;font-weight:700;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--green);background:var(--surface);color:var(--green2);cursor:pointer;margin-top:10px}
 .filter-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
 .fchip{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:0 14px;min-height:44px;cursor:pointer;transition:background .12s ease,border-color .12s ease,color .12s ease,transform .1s ease}
 .fchip:hover{border-color:var(--green2);color:var(--green2)}
@@ -1549,8 +1558,15 @@ As of Dec 1
 <!-- SECTION: home-inventory -->
 <div class="card">
 <h2>At home — from your scans</h2>
-<p>Nothing scanned yet. Send a photo of a receipt, the pantry or the fridge in chat, and the items will be logged here.</p>
+<p>Nothing scanned yet. Take a photo below, or send one in chat, and the items will be logged here.</p>
 <p class="smallprint">Scans also feed recipe ideas and the suggested basket, so the board stops suggesting things you already have.</p>
+<div class="scan-box">
+<label class="scan-btn" for="scanInput">Take or pick a photo</label>
+<input type="file" id="scanInput" accept="image/*" capture="environment" multiple hidden>
+<p class="smallprint">Any photo of the house counts — receipts, pantry, fridge, bathroom shelf, cleaning cupboard, not just food. Photos stay on this device; nothing is uploaded by the board itself. Send them to Muse in chat (or tap Share after picking) and Muse reads them and adds what is in them here.</p>
+<div class="scan-strip" id="scanStrip"></div>
+<button type="button" id="scanShare" hidden>Share photos with Muse</button>
+</div>
 </div>
 <!-- /SECTION: home-inventory -->
 <!-- SECTION: budget-status -->
@@ -1907,6 +1923,82 @@ if(wishInput){
   });
   renderWish();
 }
+})();
+/* ---------- Scan photos for the home inventory ----------
+   Photos are picked on-device only (thumbnails in local storage under
+   haulboard-scans-v1). The board uploads nothing: the owner sends the
+   photos to Muse in chat (or via Share), Muse reads them and the items
+   land in data/inventory.json, which the weekly run renders above. */
+(function(){
+  var input=document.getElementById('scanInput');
+  if(!input)return;
+  var strip=document.getElementById('scanStrip');
+  var shareBtn=document.getElementById('scanShare');
+  var KEY='haulboard-scans-v1';
+  var sessionFiles=[];
+  function load(){try{return JSON.parse(localStorage.getItem(KEY))||[];}catch(e){return[];}}
+  function save(list){try{localStorage.setItem(KEY,JSON.stringify(list));}catch(e){}}
+  function render(){
+    var list=load();
+    strip.innerHTML='';
+    list.forEach(function(item,idx){
+      var fig=document.createElement('figure');
+      var img=document.createElement('img');
+      img.src=item.thumb;
+      img.alt='Photo waiting to send to Muse';
+      var cap=document.createElement('figcaption');
+      cap.textContent=item.when;
+      var rm=document.createElement('button');
+      rm.type='button';
+      rm.className='scan-rm';
+      rm.textContent='Remove';
+      rm.setAttribute('aria-label','Remove this photo');
+      rm.addEventListener('click',function(){var l=load();l.splice(idx,1);save(l);render();});
+      fig.appendChild(img);
+      fig.appendChild(cap);
+      fig.appendChild(rm);
+      strip.appendChild(fig);
+    });
+    if(shareBtn)shareBtn.hidden=list.length===0;
+  }
+  input.addEventListener('change',function(){
+    var files=Array.prototype.slice.call(input.files||[]);
+    if(!files.length)return;
+    sessionFiles=sessionFiles.concat(files);
+    var list=load();
+    var remaining=files.length;
+    files.forEach(function(file){
+      var reader=new FileReader();
+      reader.onload=function(){
+        var img=new Image();
+        img.onload=function(){
+          var max=480;
+          var scale=Math.min(1,max/Math.max(img.width,img.height));
+          var c=document.createElement('canvas');
+          c.width=Math.max(1,Math.round(img.width*scale));
+          c.height=Math.max(1,Math.round(img.height*scale));
+          c.getContext('2d').drawImage(img,0,0,c.width,c.height);
+          list.push({thumb:c.toDataURL('image/jpeg',0.72),when:new Date().toLocaleDateString('en-US',{month:'short',day:'numeric'})});
+          if(list.length>12)list=list.slice(list.length-12);
+          save(list);
+          remaining--;
+          if(remaining===0){render();input.value='';}
+        };
+        img.src=reader.result;
+      };
+      reader.readAsDataURL(file);
+    });
+  });
+  if(shareBtn)shareBtn.addEventListener('click',function(){
+    if(sessionFiles.length&&navigator.canShare&&navigator.canShare({files:sessionFiles})){
+      navigator.share({files:sessionFiles,title:'HaulBoard scans',text:'Photos for the home inventory — please read them and add what is in them.'}).catch(function(){});
+    }else if(navigator.share){
+      navigator.share({title:'HaulBoard scans',text:'I have home-inventory photos to add — attaching them in chat.'}).catch(function(){});
+    }else{
+      alert('Open the Muse chat and attach the photos from your gallery — Muse will read them and update At home.');
+    }
+  });
+  render();
 })();
 </script>
 <!-- SHELL: pocket-app -->
