@@ -216,6 +216,23 @@ button:active{opacity:.85}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media print{.site-header,#tabbar,.add,.qty-btn,.remove-btn,.back-btn,.theme-toggle{display:none!important}.wrap{padding-bottom:0}}
 
+/* Feature update 2026-12 — filter bars, wishlist, My List cards */
+.filter-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
+.fchip{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:0 14px;min-height:44px;cursor:pointer;transition:background .12s ease,border-color .12s ease,color .12s ease,transform .1s ease}
+.fchip:hover{border-color:var(--green2);color:var(--green2)}
+.fchip:active{transform:scale(.97)}
+.fchip[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.fchip[aria-pressed="true"]:hover{color:#fff}
+.filter-count{font-size:13px;color:var(--muted);margin:4px 0 12px}
+.wish-form{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.wish-input{flex:1;min-width:180px;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:12px;background:var(--surface2);color:var(--ink);font:inherit;font-size:15px}
+#wishList{list-style:none;margin:8px 0;padding:0}
+#wishList li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:16px;margin:0}
+#wishList li:last-child{border-bottom:0}
+.wish-match{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.wish-match:last-child{border-bottom:0}
+.org-meta a{color:var(--green2);font-weight:600}
+
 /* POCKET-APP LAYER (2026-12-01) — part of the frozen shell styles; docs/frontend-system + docs/APP-PROFILE.md.
    Tab icons; on phones 4 tabs + More (Compare, Free Food, Events, Essentials
    live in the More sheet); long run notes clamp; wide tables scroll in place. */
@@ -279,7 +296,7 @@ button,a,[role=tab]{touch-action:manipulation}
 <span class="week-stamp">
 <!-- DATA: week-stamp -->
 
-As of Nov 30
+As of Dec 1
 <!-- /DATA: week-stamp -->
 </span>
 <button class="theme-toggle" id="themeToggle" type="button">Dark mode</button>
@@ -302,7 +319,7 @@ As of Nov 30
 <section class="view" id="view-this-week" role="tabpanel" aria-labelledby="tab-this-week">
 <!-- VIEW: this-week -->
 <!-- SECTION: lede -->
-<p class="eyebrow">Stafford, TX 77477 · Weekly · As of 2026-11-30</p>
+<p class="eyebrow">Stafford, TX 77477 · Weekly · As of 2026-12-01</p>
 <h1 tabindex="-1">HaulBoard — <em>Know before you go.</em></h1>
 <p class="lede">Verified grocery and meat deals for the weekend haul, decided at home — not in the aisle.</p>
 <p><span class="pill">1532 prices filed</span><span class="pill">Halal meat tracked</span><span class="pill">Live board — updated every Friday</span></p>
@@ -786,6 +803,21 @@ As of Nov 30
 <section class="view" id="price-compare" role="tabpanel" aria-labelledby="tab-compare" hidden>
 <!-- VIEW: compare -->
 <h2 class="view-title" tabindex="-1">Price compare</h2>
+<div class="filter-bar" id="cmpFilters" role="group" aria-label="Filter compare by type">
+<button type="button" class="fchip" data-cmp-filter="all" aria-pressed="true">All</button>
+<button type="button" class="fchip" data-cmp-filter="beef" aria-pressed="false">Beef</button>
+<button type="button" class="fchip" data-cmp-filter="goat" aria-pressed="false">Goat</button>
+<button type="button" class="fchip" data-cmp-filter="poultry" aria-pressed="false">Poultry</button>
+<button type="button" class="fchip" data-cmp-filter="lamb" aria-pressed="false">Lamb</button>
+<button type="button" class="fchip" data-cmp-filter="seafood" aria-pressed="false">Seafood</button>
+<button type="button" class="fchip" data-cmp-filter="leafy" aria-pressed="false">Leafy greens</button>
+<button type="button" class="fchip" data-cmp-filter="fruit" aria-pressed="false">Fruit</button>
+<button type="button" class="fchip" data-cmp-filter="fresh" aria-pressed="false">Fresh produce</button>
+<button type="button" class="fchip" data-cmp-filter="canned" aria-pressed="false">Canned produce</button>
+<button type="button" class="fchip" id="cmpSortBtn" aria-pressed="false">Sort by best price</button>
+<button type="button" class="fchip" id="cmpResetBtn">Reset</button>
+</div>
+<p class="filter-count" id="cmpCount"></p>
 <!-- SECTION: price-compare-intro -->
 <p class="view-intro">Best price per item across stores, from the price database (1532 prices filed, as of 2026-11-30). Tables include standing prices with no end date from earlier runs alongside this week's prices; check the flyer before you go. Full category tables follow.</p>
 <!-- /SECTION: price-compare-intro -->
@@ -1304,14 +1336,14 @@ As of Nov 30
 <!-- SECTION: free-food-list -->
 <div class="card" style="margin-top:0">
 <p class="muted" style="margin-top:0">Re-verified Nov 30 on each organisation's own page where stated — schedules and requirements move. No phone numbers are listed on this public board.</p>
-<div class="org-row"><span class="org-name">East Fort Bend Human Needs Ministry</span><span class="org-meta">435 Stafford Run, Stafford — Tue Dec 1, Thu Dec 3, Fri Dec 4, 10:00 AM–12:30 PM · plus evening Wed Dec 2, 6–8 PM · No appointment, first-come order of arrival · Photo ID + proof of address required · One food order per week for qualified residents (~3–4 days of food) · VERIFIED</span></div>
-<div class="org-row"><span class="org-name">CCSC Emergency Aid — Southwest</span><span class="org-meta">6856 Bellaire Blvd, Houston — Tue Dec 1, Wed Dec 2, Thu Dec 3, Fri Dec 4, Sat Dec 5, Mon Dec 7 · 5-day packages, first-come first-served, daily limit · Serves only 29 listed ZIP codes and 77477 is NOT among them — a Stafford resident may be turned away; call 211 for the nearest pantry that serves 77477 · VERIFIED (hours), ZIP caveat re-verified this run</span></div>
-<div class="org-row"><span class="org-name">Mamie George Community Center</span><span class="org-meta">1111 Collins Rd, Richmond — drive-through Tue Dec 1, 4:30–6:30 PM and Thu Dec 3, 8:30–11:30 AM · Monthly Community Food Fair is Sat Dec 19 (not Dec 12 — corrected this run) · VERIFIED</span></div>
-<div class="org-row"><span class="org-name">My Brother&#x27;s Keeper Outreach Center</span><span class="org-meta">12621 Bissonnet St, Houston — NEW this run · Mon/Wed/Fri 10 AM–1:30 PM (Dec 2, 4, 7 in the window) · Address conflict noted: some listings show 12713 — verify before going · VERIFIED</span></div>
-<div class="org-row"><span class="org-name">Houston Food Bank</span><span class="org-meta">Share Your Holidays phone bank Tue Dec 1 · Partner pantry locator on the Food Bank&#x27;s own site · VERIFIED</span></div>
-<div class="org-row"><span class="org-name">India House</span><span class="org-meta">8888 W Bellfort — Wed Dec 9, 10:30–11:30 AM, first 250 families (arrive early) · Just outside the 7-day window · VERIFIED</span></div>
-<div class="org-row"><span class="org-name">ICNA Relief Halal Food Pantry</span><span class="org-meta">5645 Hillcroft Ave, Suite 405, Houston — registration/by appointment only · Hours could NOT be re-confirmed this run — call first · UNVERIFIED on hours</span></div>
-<div class="org-row"><span class="org-name">Second Mile Mission Center</span><span class="org-meta">1135 Highway 90A, Missouri City — Choice Food Pantry by appointment (~once every 2 weeks) · Pickup schedule not published; call first · UNVERIFIED on hours</span></div>
+<div class="org-row"><span class="org-name">East Fort Bend Human Needs Ministry</span><span class="org-meta">435 Stafford Run, Stafford — Tue Dec 1, Thu Dec 3, Fri Dec 4, 10:00 AM–12:30 PM · plus evening Wed Dec 2, 6–8 PM · No appointment, first-come order of arrival · Photo ID + proof of address required · One food order per week for qualified residents (~3–4 days of food) · VERIFIED · <a href="https://www.humanneeds.org/services-offered" target="_blank" rel="noopener">Details on the org's page ↗</a></span></div>
+<div class="org-row"><span class="org-name">CCSC Emergency Aid — Southwest</span><span class="org-meta">6856 Bellaire Blvd, Houston — Tue Dec 1, Wed Dec 2, Thu Dec 3, Fri Dec 4, Sat Dec 5, Mon Dec 7 · 5-day packages, first-come first-served, daily limit · Serves only 29 listed ZIP codes and 77477 is NOT among them — a Stafford resident may be turned away; call 211 for the nearest pantry that serves 77477 · VERIFIED (hours), ZIP caveat re-verified this run · <a href="https://ccschouston.org/services/food-pantry-clothing/" target="_blank" rel="noopener">Details on the org's page ↗</a></span></div>
+<div class="org-row"><span class="org-name">Mamie George Community Center</span><span class="org-meta">1111 Collins Rd, Richmond — drive-through Tue Dec 1, 4:30–6:30 PM and Thu Dec 3, 8:30–11:30 AM · Monthly Community Food Fair is Sat Dec 19 (not Dec 12 — corrected this run) · VERIFIED · <a href="https://catholiccharities.org/Food" target="_blank" rel="noopener">Details on the org's page ↗</a></span></div>
+<div class="org-row"><span class="org-name">My Brother&#x27;s Keeper Outreach Center</span><span class="org-meta">12621 Bissonnet St, Houston — NEW this run · Mon/Wed/Fri 10 AM–1:30 PM (Dec 2, 4, 7 in the window) · Address conflict noted: some listings show 12713 — verify before going · VERIFIED · <a href="https://www.mybkoutreach.org/programs-and-services" target="_blank" rel="noopener">Details on the org's page ↗</a></span></div>
+<div class="org-row"><span class="org-name">Houston Food Bank</span><span class="org-meta">Share Your Holidays phone bank Tue Dec 1 · Partner pantry locator on the Food Bank&#x27;s own site · VERIFIED · <a href="https://www.houstonfoodbank.org/events/annual-events/share-your-holidays/" target="_blank" rel="noopener">Details on the org's page ↗</a></span></div>
+<div class="org-row"><span class="org-name">India House</span><span class="org-meta">8888 W Bellfort — Wed Dec 9, 10:30–11:30 AM, first 250 families (arrive early) · Just outside the 7-day window · VERIFIED · <a href="https://www.indiahouseinc.org/community-support/food-distribution/" target="_blank" rel="noopener">Details on the org's page ↗</a></span></div>
+<div class="org-row"><span class="org-name">ICNA Relief Halal Food Pantry</span><span class="org-meta">5645 Hillcroft Ave, Suite 405, Houston — registration/by appointment only · Hours could NOT be re-confirmed this run — call first · UNVERIFIED on hours · <a href="https://icnarelief.org/houston/" target="_blank" rel="noopener">Details on the org's page ↗</a></span></div>
+<div class="org-row"><span class="org-name">Second Mile Mission Center</span><span class="org-meta">1135 Highway 90A, Missouri City — Choice Food Pantry by appointment (~once every 2 weeks) · Pickup schedule not published; call first · UNVERIFIED on hours · <a href="https://secondmile.org/" target="_blank" rel="noopener">Details on the org's page ↗</a></span></div>
 </div>
 <!-- /SECTION: free-food-list -->
 <!-- /VIEW: free-food -->
@@ -1320,6 +1352,25 @@ As of Nov 30
 <!-- VIEW: events -->
 <h2 class="view-title" tabindex="-1">Events</h2>
 <p class="view-intro">Family picks within ~30 minutes of Stafford, for two adults and a 4-year-old. Verified on the organiser's own page unless marked UNVERIFIED. Researched Nov 4, 2026, including a full Facebook Events and event-platform sweep that evening; refreshed every Friday with a rolling 21-day lookahead.</p>
+<div class="filter-bar" id="evFilters" role="group" aria-label="Filter events">
+<button type="button" class="fchip" data-ev-filter="all" aria-pressed="true">All</button>
+<button type="button" class="fchip" data-ev-filter="free" aria-pressed="false">Free</button>
+<button type="button" class="fchip" data-ev-filter="weekend" aria-pressed="false">Weekend</button>
+<button type="button" class="fchip" data-ev-filter="week" aria-pressed="false">This week</button>
+<button type="button" class="fchip" data-ev-filter="near" aria-pressed="false">≤15 min drive</button>
+<button type="button" class="fchip" id="evSortBtn" aria-pressed="false">Sort: date</button>
+</div>
+<p class="filter-count" id="evCount"></p>
+<!-- SECTION: events-top5 -->
+<div class="card" id="eventsTop5Card">
+<h2>Do not miss — top 5 for your family</h2>
+<div class="org-row"><span class="org-name">Merry Makers — University Branch Library</span><span class="org-meta">Sat Dec 5 · 10:30 AM-2:15 PM · University Branch Library · Free · ~12 min drive · Preschool to middle grades · Why: verified, free, weekend, only ~12 min drive, good fit for a 4-year-old · VERIFIED</span></div>
+<div class="org-row"><span class="org-name">Game Day — Missouri City Branch Library</span><span class="org-meta">Wed Dec 2 · 4:00-4:45 PM · Missouri City Branch Library · Free · ~10 min drive · Preschool to middle grades · Why: verified, free, only ~10 min drive, good fit for a 4-year-old · VERIFIED</span></div>
+<div class="org-row"><span class="org-name">Preschool Story Time: Family — University Branch Library</span><span class="org-meta">Thu Dec 3 · 10:30-11:15 AM · University Branch Library · Free · ~12 min drive · Ages 3-6 · Why: verified, free, only ~12 min drive, good fit for a 4-year-old · VERIFIED</span></div>
+<div class="org-row"><span class="org-name">Pajama Night Story Time: Nocturnal Animals — Missouri City Branch Library</span><span class="org-meta">Mon Dec 7 · 6:00-6:30 PM · Missouri City Branch Library · Free · ~10 min drive · Infant, Preschool, Elementary · Why: verified, free, only ~10 min drive, good fit for a 4-year-old · VERIFIED</span></div>
+<div class="org-row"><span class="org-name">SNOWFEST 2026 — Missouri City City Hall Complex</span><span class="org-meta">Sat Dec 5 · 9:00 AM parade; 3:00-8:00 PM festival · Missouri City City Hall Complex · Free (food and drinks for purchase) · ~10 min drive · All ages · Why: verified, free, weekend, only ~10 min drive · VERIFIED</span></div>
+</div>
+<!-- /SECTION: events-top5 -->
 <!-- SECTION: events-list -->
 <div class="card" style="margin-top:0">
 <p class="plan-store" style="margin-top:0">Dec 1–21 · 81 events within ~30 min of Stafford (2 adults + a 4-year-old)</p>
@@ -1460,6 +1511,8 @@ As of Nov 30
 <div class="row"><span>Fewest stops</span><span id="planOneStop">—</span></div>
 <div class="row"><span>Coupons this week</span><span id="planCoupons">See the Coupons tab</span></div>
 <div class="row"><span>Free-food stops ($0)</span><span id="planFreeFood">See the Free Food tab</span></div>
+<div class="row"><span>Route</span><span id="planRoute">—</span></div>
+<div class="row"><span>Food budget</span><strong id="planBudget">—</strong></div>
 </div>
 <ul id="list"></ul>
 <div class="plan-actions">
@@ -1467,6 +1520,45 @@ As of Nov 30
 <button class="add" id="printList" type="button" style="padding:0 16px">Print</button>
 <button class="add" id="clear" type="button" style="padding:0 16px">Clear list</button>
 </div>
+<div class="card">
+<h2>Wishlist</h2>
+<p class="view-intro">Product types you want. When one goes on sale or shows in a coupon deal, it is flagged here and in the Friday summary.</p>
+<div class="wish-form">
+<input class="wish-input" id="wishInput" type="text" placeholder="e.g. okra pickles" aria-label="Wishlist product type">
+<button class="add" id="wishAdd" type="button">Add to wishlist</button>
+</div>
+<ul id="wishList"></ul>
+<div id="wishMatches"></div>
+<div class="plan-actions"><button class="add" id="wishCopy" type="button">Copy wishlist</button></div>
+</div>
+<!-- SECTION: wishlist-hits -->
+<div class="card">
+<h2>Wishlist hits this week</h2>
+<ul class="rows">
+<li class="deal-row"><div class="deal-main"><span class="deal-name">cucumber pickles, Mideast 650 g</span><span class="deal-meta">World Food Warehouse · Wishlist match for okra pickles</span></div><div class="deal-side"><span class="price">$0.99<span class="unit">/each</span></span><button class="add" type="button" data-item="cucumber pickles, Mideast 650 g — World Food Warehouse — $0.99/each" aria-label="Add cucumber pickles, Mideast 650 g to my list">Add</button></div></li>
+<li class="deal-row"><div class="deal-main"><span class="deal-name">hummus — no sale found this week; still watching.</span></div></li>
+</ul>
+</div>
+<!-- /SECTION: wishlist-hits -->
+<!-- SECTION: suggested-basket -->
+<div class="card">
+<h2>Suggested basket</h2>
+<p>Once your wishlist and home scans are in, the Friday run builds a suggested basket here — best deals for what you want, minus what you already have at home.</p>
+</div>
+<!-- /SECTION: suggested-basket -->
+<!-- SECTION: home-inventory -->
+<div class="card">
+<h2>At home — from your scans</h2>
+<p>Nothing scanned yet. Send a photo of a receipt, the pantry or the fridge in chat, and the items will be logged here.</p>
+<p class="smallprint">Scans also feed recipe ideas and the suggested basket, so the board stops suggesting things you already have.</p>
+</div>
+<!-- /SECTION: home-inventory -->
+<!-- SECTION: budget-status -->
+<div class="card">
+<h2>Monthly budget</h2>
+<p>December 2026 — Food target $250 for the month · Household (non-food) target $100 for the month. No receipts scanned yet this month, so logged spending is $0. Send receipt photos in chat and this card tracks the real totals.</p>
+</div>
+<!-- /SECTION: budget-status -->
 <p class="smallprint">Use Add on any deal to put it here before the trip. Savings compare each item with the next-best listed price for the same item this week — a guide, not a promise.</p>
 <!-- /VIEW: my-list -->
 </section>
@@ -1474,7 +1566,7 @@ As of Nov 30
 </div>
 <!-- DATA: plan -->
 
-<script>window.HB_PLAN={"stamp":"2026-11-30","alt":{"goat meat, mix tray with bone":[[5.99,"Al Aqsa Bangla Bazaar"],[6.99,"Al Aqsa Bangla Bazaar"]],"chicken drumsticks":[[0.79,"World Food Warehouse"],[0.99,"H-E-B"],[3.49,"Prime Bazaar"]],"chicken wings":[[0.99,"World Food Warehouse"],[1.99,"World Food Warehouse"],[2.29,"Kroger"],[3.49,"Prime Bazaar"]],"chicken tenders":[[1.25,"World Food Warehouse"],[1.99,"World Food Warehouse"],[5.99,"Prime Bazaar"]],"chicken leg quarters, 40 lb box":[[0.84,"Prime Bazaar"],[24.99,"World Food Warehouse"],[29.99,"World Food Warehouse"]],"whole chicken":[[0.89,"World Food Warehouse"],[1.69,"World Food Warehouse"],[2.5,"Prime Bazaar"]],"green thai chili":[[0.99,"World Food Warehouse"],[1.49,"Desi Brothers"]],"goat leg":[[10.99,"Prime Bazaar"],[12.49,"Prime Bazaar"]],"lamb leg":[[8.99,"Hala Market"],[10.99,"Prime Bazaar"],[12.49,"Prime Bazaar"]],"goat boneless":[[11.99,"Prime Bazaar"],[14.99,"Prime Bazaar"]],"lamb boneless":[[11.99,"Prime Bazaar"],[14.99,"Prime Bazaar"]],"beef stew":[[6.99,"Prime Bazaar"],[7.99,"Prime Bazaar"]],"ground beef":[[3.49,"World Food Warehouse"],[5.99,"Prime Bazaar"]],"chicken breast":[[1.99,"World Food Warehouse"],[5.99,"Prime Bazaar"]],"ground lamb":[[10.99,"Prime Bazaar"],[12.49,"Prime Bazaar"]],"ground goat":[[10.99,"Prime Bazaar"],[12.49,"Prime Bazaar"]],"lamb shoulder":[[8.99,"Hala Market"],[10.99,"Prime Bazaar"]],"mexican squash":[[0.99,"World Food Warehouse"],[1.99,"Hala Market"]],"persian cucumber":[[0.89,"World Food Warehouse"],[0.99,"World Food Warehouse"],[1.29,"Desi Brothers"],[1.49,"Big Basket"],[1.89,"Hala Market"]],"walnuts, ariana inshell chandler, 7 lb bag":[[2.43,"Al Madina Supermarket"],[16.99,"Al Madina Supermarket"]],"walnuts, ariana inshell chandler, 22 lb bag":[[2.27,"Al Madina Supermarket"],[49.99,"Al Madina Supermarket"]],"persimmons":[[1.29,"Al Madina Supermarket"],[1.49,"Al Madina Supermarket"]],"atta, swarna chakki fresh 20 lb":[[10.99,"Papa Mart"],[12.99,"Papa Mart"]],"turkey, frozen whole":[[0.97,"Walmart"],[1.98,"H-E-B"]],"whole turkey, halal":[[1.99,"Papa Mart"],[2.09,"World Food Warehouse"]],"turkey, whole frozen":[[0.48,"Kroger"],[0.77,"H-E-B"],[0.84,"Walmart"],[0.97,"H-E-B"],[0.97,"Walmart"],[1.98,"H-E-B"]],"paratha, plain, family bag 30 pc":[[7.0,"Al Aqsa Bangla Bazaar"],[7.5,"Al Aqsa Bangla Bazaar"]],"bananas":[[0.49,"World Food Warehouse"],[0.5,"Walmart"]],"ginger":[[0.99,"World Food Warehouse"],[1.09,"Desi Brothers"]],"eggplant":[[0.89,"World Food Warehouse"],[1.29,"Desi Brothers"]],"okra":[[0.99,"Big Basket"],[0.99,"Desi Brothers"],[1.49,"Big Basket Stafford"],[1.49,"World Food Warehouse"]],"onion, yellow":[[0.39,"World Food Warehouse"],[0.49,"Desi Brothers"]],"cilantro":[[0.25,"Big Basket Stafford"],[0.25,"World Food Warehouse"],[0.29,"Desi Brothers"],[0.33,"Big Basket"],[0.39,"Desi Brothers"]],"cabbage":[[0.49,"Big Basket"],[0.49,"Desi Brothers"],[0.69,"Big Basket Stafford"]],"red onion":[[0.59,"Desi Brothers"],[0.59,"World Food Warehouse"],[0.69,"Desi Brothers"],[0.79,"Desi Brothers"],[1.29,"Desi Brothers"]],"methi":[[0.99,"Big Basket"],[1.29,"Desi Brothers"]],"turia":[[0.99,"Big Basket Stafford"],[0.99,"Desi Brothers"],[1.19,"Desi Brothers"],[1.29,"Desi Brothers"]],"tomato, roma":[[1.49,"Big Basket"],[1.99,"Desi Brothers"]],"flat valor":[[1.49,"Big Basket"],[1.99,"Big Basket Stafford"]],"dudhi, regular":[[0.69,"Big Basket"],[0.89,"Big Basket Stafford"]],"cake rusk, malka 300 g":[[1.59,"Meat Grinder Market"],[2.99,"Meat Grinder Market"]],"ham, spiral sliced, bone-in":[[1.99,"Kroger"],[2.19,"Aldi"],[2.48,"H-E-B"],[2.99,"H-E-B"]],"boston butt pork roast":[[1.47,"H-E-B"],[2.69,"H-E-B"]],"sweet potatoes":[[0.12,"H-E-B"],[0.49,"Kroger"],[0.65,"Aldi"]],"turkey, butterball whole":[[0.79,"Aldi"],[0.88,"Kroger"],[0.97,"H-E-B"]],"turkey, butterball whole, fresh":[[1.49,"Kroger"],[1.99,"Aldi"]],"ground beef, 80/20":[[4.98,"H-E-B"],[4.99,"Kroger"],[5.99,"Prime Bazaar"]],"eggs, large, 12 ct":[[1.49,"Kroger"],[1.67,"H-E-B"],[1.67,"Walmart"],[1.85,"Aldi"]],"milk, whole, gallon":[[2.49,"Kroger"],[3.3,"Walmart"],[3.95,"Aldi"],[4.18,"H-E-B"]],"canned pumpkin, 15 oz":[[0.99,"Aldi"],[1.0,"Walmart"],[1.25,"Kroger"]],"sugar, granulated, 4 lb":[[2.49,"Kroger"],[2.97,"Walmart"]],"cranberries, 12 oz":[[0.75,"Aldi"],[2.5,"Kroger"]],"pork belly":[[1.99,"Aldi"],[5.49,"H-E-B"]],"butter, 16 oz":[[1.99,"Aldi"],[2.19,"Aldi"],[3.06,"Walmart"],[3.58,"H-E-B"]],"milk, evaporated":[[0.95,"Aldi"],[1.0,"Walmart"]],"potatoes, russet, 10 lb bag":[[3.49,"Aldi"],[4.39,"Aldi"],[6.67,"Walmart"]],"ground beef, 73%":[[4.29,"Aldi"],[4.99,"Walmart"]],"carrots, baby, 16 oz":[[0.89,"Aldi"],[0.99,"Aldi"],[1.47,"H-E-B"]],"corn, canned, 15.25 oz":[[0.5,"Aldi"],[0.5,"Walmart"],[0.55,"Aldi"]],"green beans, canned, 14.5 oz":[[0.5,"Aldi"],[0.5,"Walmart"],[0.55,"Aldi"]],"flour, all-purpose, 5 lb":[[1.97,"Walmart"],[2.15,"Aldi"]],"methi leaves":[[0.99,"Big Basket Stafford"],[1.09,"Desi Brothers"],[1.19,"Desi Brothers"],[1.29,"Desi Brothers"],[1.49,"World Food Warehouse"]],"carrots, jumbo":[[0.39,"Desi Brothers"],[0.49,"Desi Brothers"],[0.49,"World Food Warehouse"]],"basmati rice":[[9.49,"Papa Mart"],[10.49,"Papa Mart"]],"chakki atta":[[11.99,"Papa Mart"],[13.99,"Desi Brothers"]],"ginger garlic paste":[[3.99,"Papa Mart"],[4.99,"Desi Brothers"]],"yellow onion":[[0.39,"Desi Brothers"],[0.59,"Desi Brothers"],[0.79,"Desi Brothers"]],"american long squash":[[0.59,"Desi Brothers"],[0.79,"Desi Brothers"]],"lime":[[0.2,"Desi Brothers"],[0.25,"Desi Brothers"]],"chinese ginger":[[1.09,"Desi Brothers"],[1.19,"Desi Brothers"]],"thai chilli":[[1.49,"Desi Brothers"],[1.99,"Desi Brothers"]],"roma tomato":[[1.49,"Desi Brothers"],[1.79,"Desi Brothers"],[1.99,"Desi Brothers"]],"karela":[[0.99,"Desi Brothers"],[1.39,"Desi Brothers"],[1.79,"Desi Brothers"]],"beef chuck roast":[[7.49,"H-E-B"],[7.99,"H-E-B"]],"chicken breast, boneless":[[2.29,"Kroger"],[4.69,"H-E-B"]],"navel oranges, 4 lb bag":[[2.69,"Aldi"],[2.99,"Kroger"]]},"coupons":18,"freeFood":8};</script>
+<script>window.HB_PLAN={"stamp":"2026-12-01","alt":{"goat meat, mix tray with bone":[[5.99,"Al Aqsa Bangla Bazaar"],[6.99,"Al Aqsa Bangla Bazaar"]],"chicken drumsticks":[[0.79,"World Food Warehouse"],[0.99,"H-E-B"],[3.49,"Prime Bazaar"]],"chicken wings":[[0.99,"World Food Warehouse"],[1.99,"World Food Warehouse"],[2.29,"Kroger"],[3.49,"Prime Bazaar"]],"chicken tenders":[[1.25,"World Food Warehouse"],[1.99,"World Food Warehouse"],[5.99,"Prime Bazaar"]],"chicken leg quarters, 40 lb box":[[0.84,"Prime Bazaar"],[24.99,"World Food Warehouse"],[29.99,"World Food Warehouse"]],"whole chicken":[[0.89,"World Food Warehouse"],[1.69,"World Food Warehouse"],[2.5,"Prime Bazaar"]],"green thai chili":[[0.99,"World Food Warehouse"],[1.49,"Desi Brothers"]],"goat leg":[[10.99,"Prime Bazaar"],[12.49,"Prime Bazaar"]],"lamb leg":[[8.99,"Hala Market"],[10.99,"Prime Bazaar"],[12.49,"Prime Bazaar"]],"goat boneless":[[11.99,"Prime Bazaar"],[14.99,"Prime Bazaar"]],"lamb boneless":[[11.99,"Prime Bazaar"],[14.99,"Prime Bazaar"]],"beef stew":[[6.99,"Prime Bazaar"],[7.99,"Prime Bazaar"]],"ground beef":[[3.49,"World Food Warehouse"],[5.99,"Prime Bazaar"]],"chicken breast":[[1.99,"World Food Warehouse"],[5.99,"Prime Bazaar"]],"ground lamb":[[10.99,"Prime Bazaar"],[12.49,"Prime Bazaar"]],"ground goat":[[10.99,"Prime Bazaar"],[12.49,"Prime Bazaar"]],"lamb shoulder":[[8.99,"Hala Market"],[10.99,"Prime Bazaar"]],"mexican squash":[[0.99,"World Food Warehouse"],[1.99,"Hala Market"]],"persian cucumber":[[0.89,"World Food Warehouse"],[0.99,"World Food Warehouse"],[1.29,"Desi Brothers"],[1.49,"Big Basket"],[1.89,"Hala Market"]],"walnuts, ariana inshell chandler, 7 lb bag":[[2.43,"Al Madina Supermarket"],[16.99,"Al Madina Supermarket"]],"walnuts, ariana inshell chandler, 22 lb bag":[[2.27,"Al Madina Supermarket"],[49.99,"Al Madina Supermarket"]],"persimmons":[[1.29,"Al Madina Supermarket"],[1.49,"Al Madina Supermarket"]],"atta, swarna chakki fresh 20 lb":[[10.99,"Papa Mart"],[12.99,"Papa Mart"]],"turkey, frozen whole":[[0.97,"Walmart"],[1.98,"H-E-B"]],"whole turkey, halal":[[1.99,"Papa Mart"],[2.09,"World Food Warehouse"]],"turkey, whole frozen":[[0.48,"Kroger"],[0.77,"H-E-B"],[0.84,"Walmart"],[0.97,"H-E-B"],[0.97,"Walmart"],[1.98,"H-E-B"]],"paratha, plain, family bag 30 pc":[[7.0,"Al Aqsa Bangla Bazaar"],[7.5,"Al Aqsa Bangla Bazaar"]],"bananas":[[0.49,"World Food Warehouse"],[0.5,"Walmart"]],"ginger":[[0.99,"World Food Warehouse"],[1.09,"Desi Brothers"]],"eggplant":[[0.89,"World Food Warehouse"],[1.29,"Desi Brothers"]],"okra":[[0.99,"Big Basket"],[0.99,"Desi Brothers"],[1.49,"Big Basket Stafford"],[1.49,"World Food Warehouse"]],"onion, yellow":[[0.39,"World Food Warehouse"],[0.49,"Desi Brothers"]],"cilantro":[[0.25,"Big Basket Stafford"],[0.25,"World Food Warehouse"],[0.29,"Desi Brothers"],[0.33,"Big Basket"],[0.39,"Desi Brothers"]],"cabbage":[[0.49,"Big Basket"],[0.49,"Desi Brothers"],[0.69,"Big Basket Stafford"]],"red onion":[[0.59,"Desi Brothers"],[0.59,"World Food Warehouse"],[0.69,"Desi Brothers"],[0.79,"Desi Brothers"],[1.29,"Desi Brothers"]],"methi":[[0.99,"Big Basket"],[1.29,"Desi Brothers"]],"turia":[[0.99,"Big Basket Stafford"],[0.99,"Desi Brothers"],[1.19,"Desi Brothers"],[1.29,"Desi Brothers"]],"tomato, roma":[[1.49,"Big Basket"],[1.99,"Desi Brothers"]],"flat valor":[[1.49,"Big Basket"],[1.99,"Big Basket Stafford"]],"dudhi, regular":[[0.69,"Big Basket"],[0.89,"Big Basket Stafford"]],"cake rusk, malka 300 g":[[1.59,"Meat Grinder Market"],[2.99,"Meat Grinder Market"]],"ham, spiral sliced, bone-in":[[1.99,"Kroger"],[2.19,"Aldi"],[2.48,"H-E-B"],[2.99,"H-E-B"]],"boston butt pork roast":[[1.47,"H-E-B"],[2.69,"H-E-B"]],"sweet potatoes":[[0.12,"H-E-B"],[0.49,"Kroger"],[0.65,"Aldi"]],"turkey, butterball whole":[[0.79,"Aldi"],[0.88,"Kroger"],[0.97,"H-E-B"]],"turkey, butterball whole, fresh":[[1.49,"Kroger"],[1.99,"Aldi"]],"ground beef, 80/20":[[4.98,"H-E-B"],[4.99,"Kroger"],[5.99,"Prime Bazaar"]],"eggs, large, 12 ct":[[1.49,"Kroger"],[1.67,"H-E-B"],[1.67,"Walmart"],[1.85,"Aldi"]],"milk, whole, gallon":[[2.49,"Kroger"],[3.3,"Walmart"],[3.95,"Aldi"],[4.18,"H-E-B"]],"canned pumpkin, 15 oz":[[0.99,"Aldi"],[1.0,"Walmart"],[1.25,"Kroger"]],"sugar, granulated, 4 lb":[[2.49,"Kroger"],[2.97,"Walmart"]],"cranberries, 12 oz":[[0.75,"Aldi"],[2.5,"Kroger"]],"pork belly":[[1.99,"Aldi"],[5.49,"H-E-B"]],"butter, 16 oz":[[1.99,"Aldi"],[2.19,"Aldi"],[3.06,"Walmart"],[3.58,"H-E-B"]],"milk, evaporated":[[0.95,"Aldi"],[1.0,"Walmart"]],"potatoes, russet, 10 lb bag":[[3.49,"Aldi"],[4.39,"Aldi"],[6.67,"Walmart"]],"ground beef, 73%":[[4.29,"Aldi"],[4.99,"Walmart"]],"carrots, baby, 16 oz":[[0.89,"Aldi"],[0.99,"Aldi"],[1.47,"H-E-B"]],"corn, canned, 15.25 oz":[[0.5,"Aldi"],[0.5,"Walmart"],[0.55,"Aldi"]],"green beans, canned, 14.5 oz":[[0.5,"Aldi"],[0.5,"Walmart"],[0.55,"Aldi"]],"flour, all-purpose, 5 lb":[[1.97,"Walmart"],[2.15,"Aldi"]],"methi leaves":[[0.99,"Big Basket Stafford"],[1.09,"Desi Brothers"],[1.19,"Desi Brothers"],[1.29,"Desi Brothers"],[1.49,"World Food Warehouse"]],"carrots, jumbo":[[0.39,"Desi Brothers"],[0.49,"Desi Brothers"],[0.49,"World Food Warehouse"]],"basmati rice":[[9.49,"Papa Mart"],[10.49,"Papa Mart"]],"chakki atta":[[11.99,"Papa Mart"],[13.99,"Desi Brothers"]],"ginger garlic paste":[[3.99,"Papa Mart"],[4.99,"Desi Brothers"]],"yellow onion":[[0.39,"Desi Brothers"],[0.59,"Desi Brothers"],[0.79,"Desi Brothers"]],"american long squash":[[0.59,"Desi Brothers"],[0.79,"Desi Brothers"]],"lime":[[0.2,"Desi Brothers"],[0.25,"Desi Brothers"]],"chinese ginger":[[1.09,"Desi Brothers"],[1.19,"Desi Brothers"]],"thai chilli":[[1.49,"Desi Brothers"],[1.99,"Desi Brothers"]],"roma tomato":[[1.49,"Desi Brothers"],[1.79,"Desi Brothers"],[1.99,"Desi Brothers"]],"karela":[[0.99,"Desi Brothers"],[1.39,"Desi Brothers"],[1.79,"Desi Brothers"]],"beef chuck roast":[[7.49,"H-E-B"],[7.99,"H-E-B"]],"chicken breast, boneless":[[2.29,"Kroger"],[4.69,"H-E-B"]],"navel oranges, 4 lb bag":[[2.69,"Aldi"],[2.99,"Kroger"]]},"coupons":18,"freeFood":8};</script>
 <!-- /DATA: plan -->
 <!-- SHELL: scripts-core -->
 <script>
@@ -1483,14 +1575,14 @@ function hbParseEntry(text){var parts=String(text).split(' \u2014 ');var pricePa
 function hbNorm(s){return String(s).toLowerCase().replace(/[^a-z0-9 ]+/g,' ').replace(/\s+/g,' ').trim();}
 function hbTokens(s){return hbNorm(s).split(' ').filter(Boolean);}
 function hbAltFor(name,alt){if(!alt)return null;var key=hbNorm(name);if(alt[key])return alt[key];var t=hbTokens(name);var best=null,bestScore=0;Object.keys(alt).forEach(function(k){var kt=hbTokens(k);var shorter=kt.length<=t.length?kt:t;var longer=kt.length<=t.length?t:kt;var ok=shorter.every(function(w){return longer.indexOf(w)!==-1;});if(ok&&shorter.length>bestScore){bestScore=shorter.length;best=alt[k];}});return best;}
-function hbComputePlan(items,qtyMap,plan){var alt=(plan&&plan.alt)||{};var groups=[];var byStore={};var total=0,savings=0;var storeItemCounts={};items.forEach(function(text,idx){var e=hbParseEntry(text);var q=Math.max(1,(qtyMap&&qtyMap[text])||1);var g=byStore[e.store];if(!g){g={store:e.store,rows:[],subtotal:0};byStore[e.store]=g;groups.push(g);}var line=e.price===null?null:Math.round(e.price*q*100)/100;var save=0;if(e.price!==null){var alts=hbAltFor(e.name,alt);if(alts){var higher=alts.map(function(a){return a[0];}).filter(function(p){return p>e.price+0.001;});if(higher.length){save=Math.round((Math.min.apply(null,higher)-e.price)*q*100)/100;}}}if(line!==null){g.subtotal=Math.round((g.subtotal+line)*100)/100;total=Math.round((total+line)*100)/100;}savings=Math.round((savings+save)*100)/100;storeItemCounts[e.store]=storeItemCounts[e.store]||{};storeItemCounts[e.store][hbNorm(e.name)]=1;g.rows.push({idx:idx,text:text,name:e.name,price:e.price,unit:e.unit,qty:q,line:line,save:save});});var oneStop=null;Object.keys(storeItemCounts).forEach(function(s){var c=Object.keys(storeItemCounts[s]).length;if(!oneStop||c>oneStop.count){oneStop={store:s,count:c};}});return{groups:groups,total:total,savings:savings,oneStop:oneStop,itemCount:items.length};}
+function hbComputePlan(items,qtyMap,plan){var alt=(plan&&plan.alt)||{};var groups=[];var byStore={};var total=0,savings=0;var storeItemCounts={};items.forEach(function(text,idx){var e=hbParseEntry(text);var q=Math.max(1,(qtyMap&&qtyMap[text])||1);var g=byStore[e.store];if(!g){g={store:e.store,rows:[],subtotal:0};byStore[e.store]=g;groups.push(g);}var line=e.price===null?null:Math.round(e.price*q*100)/100;var save=0;if(e.price!==null){var alts=hbAltFor(e.name,alt);if(alts){var higher=alts.map(function(a){return a[0];}).filter(function(p){return p>e.price+0.001;});if(higher.length){save=Math.round((Math.min.apply(null,higher)-e.price)*q*100)/100;}}}if(line!==null){g.subtotal=Math.round((g.subtotal+line)*100)/100;total=Math.round((total+line)*100)/100;}savings=Math.round((savings+save)*100)/100;storeItemCounts[e.store]=storeItemCounts[e.store]||{};storeItemCounts[e.store][hbNorm(e.name)]=1;g.rows.push({idx:idx,text:text,name:e.name,price:e.price,unit:e.unit,qty:q,line:line,save:save});});var oneStop=null;Object.keys(storeItemCounts).forEach(function(s){var c=Object.keys(storeItemCounts[s]).length;if(!oneStop||c>oneStop.count){oneStop={store:s,count:c};}});var HB_ROUTE=['hala','walmart','aldi','kroger','h-e-b','big basket','desi','al madina','al aqsa','world food','papa mart','jerusalem','zaina','prime bazaar','meat grinder'];function hbRouteRank(s){var n=String(s||'').toLowerCase();for(var i=0;i<HB_ROUTE.length;i++){if(n.indexOf(HB_ROUTE[i])!==-1)return i;}return HB_ROUTE.length;}groups.sort(function(a,b){var d=hbRouteRank(a.store)-hbRouteRank(b.store);if(d)return d;return String(a.store).localeCompare(String(b.store));});return{groups:groups,total:total,savings:savings,oneStop:oneStop,itemCount:items.length};}
 /* HB-PLANNER-CORE-END */
 const key='haulboard-list-v1'; const qtyKey='haulboard-list-qty-v1'; const ul=document.getElementById('list');
 function getItems(){let items=[]; try{items=JSON.parse(localStorage.getItem(key)||'[]')}catch(e){} if(!Array.isArray(items)){items=[];} return items;}
 function getQty(){let q={}; try{q=JSON.parse(localStorage.getItem(qtyKey)||'{}')}catch(e){} if(!q||typeof q!=='object'||Array.isArray(q)){q={};} return q;}
 function setQty(q){try{localStorage.setItem(qtyKey,JSON.stringify(q));}catch(e){}}
 function money(n){return '$'+n.toFixed(2);}
-function render(){const items=getItems(); const qty=getQty(); const plan=hbComputePlan(items,qty,window.HB_PLAN||{}); ul.innerHTML=''; if(!items.length){const li=document.createElement('li'); li.className='muted'; li.textContent='Nothing added yet.'; ul.appendChild(li);} plan.groups.forEach(function(g){const h=document.createElement('li'); h.className='plan-store'; h.textContent=g.store?g.store+' \u2014 '+money(g.subtotal):'Other \u2014 '+money(g.subtotal); ul.appendChild(h); g.rows.forEach(function(r){const li=document.createElement('li'); li.className='plan-item'; const span=document.createElement('span'); span.textContent=r.name+(r.price===null?'':' \u2014 '+money(r.price)+(r.unit?'/'+r.unit:''))+(r.line!==null&&r.qty>1?' \u00d7 '+r.qty+' = '+money(r.line):'')+(r.save>0?' (saves '+money(r.save)+')':''); li.appendChild(span); const minus=document.createElement('button'); minus.type='button'; minus.className='qty-btn'; minus.textContent='\u2212'; minus.setAttribute('aria-label','Decrease quantity of '+r.name); minus.addEventListener('click',function(){const q=getQty(); const cur=Math.max(1,q[r.text]||1); if(cur<=1){delete q[r.text];}else{q[r.text]=cur-1;} setQty(q); render();}); li.appendChild(minus); const qn=document.createElement('span'); qn.className='qty-n'; qn.textContent=r.qty; li.appendChild(qn); const plus=document.createElement('button'); plus.type='button'; plus.className='qty-btn'; plus.textContent='+'; plus.setAttribute('aria-label','Increase quantity of '+r.name); plus.addEventListener('click',function(){const q=getQty(); q[r.text]=Math.min(99,(q[r.text]||1)+1); setQty(q); render();}); li.appendChild(plus); const btn=document.createElement('button'); btn.type='button'; btn.className='remove-btn'; btn.textContent='Remove'; btn.setAttribute('aria-label','Remove '+r.text); btn.addEventListener('click',function(){const cur=getItems(); cur.splice(r.idx,1); try{localStorage.setItem(key,JSON.stringify(cur));}catch(e){} render();}); li.appendChild(btn); ul.appendChild(li);});}); const badge=document.getElementById('listBadge'); if(badge){badge.textContent=items.length; badge.hidden=items.length===0;} const count=document.getElementById('listCount'); if(count){count.hidden=items.length===0; count.textContent=items.length+' items';} const sum=document.getElementById('planSummary'); if(sum){sum.hidden=items.length===0; if(items.length){document.getElementById('planTotal').textContent=money(plan.total); document.getElementById('planSavings').textContent=money(plan.savings); document.getElementById('planOneStop').textContent=plan.oneStop?(plan.oneStop.store+' covers '+plan.oneStop.count+' of your items'):'\u2014'; const P=window.HB_PLAN||{}; document.getElementById('planCoupons').textContent=P.coupons?(P.coupons+' deals in the Coupons tab'):'See the Coupons tab'; document.getElementById('planFreeFood').textContent=P.freeFood?(P.freeFood+' listed in the Free Food tab'):'See the Free Food tab';}}}
+function render(){const items=getItems(); const qty=getQty(); const plan=hbComputePlan(items,qty,window.HB_PLAN||{}); ul.innerHTML=''; if(!items.length){const li=document.createElement('li'); li.className='muted'; li.textContent='Nothing added yet.'; ul.appendChild(li);} plan.groups.forEach(function(g){const h=document.createElement('li'); h.className='plan-store'; h.textContent=g.store?g.store+' \u2014 '+money(g.subtotal):'Other \u2014 '+money(g.subtotal); ul.appendChild(h); g.rows.forEach(function(r){const li=document.createElement('li'); li.className='plan-item'; const span=document.createElement('span'); span.textContent=r.name+(r.price===null?'':' \u2014 '+money(r.price)+(r.unit?'/'+r.unit:''))+(r.line!==null&&r.qty>1?' \u00d7 '+r.qty+' = '+money(r.line):'')+(r.save>0?' (saves '+money(r.save)+')':''); li.appendChild(span); const minus=document.createElement('button'); minus.type='button'; minus.className='qty-btn'; minus.textContent='\u2212'; minus.setAttribute('aria-label','Decrease quantity of '+r.name); minus.addEventListener('click',function(){const q=getQty(); const cur=Math.max(1,q[r.text]||1); if(cur<=1){delete q[r.text];}else{q[r.text]=cur-1;} setQty(q); render();}); li.appendChild(minus); const qn=document.createElement('span'); qn.className='qty-n'; qn.textContent=r.qty; li.appendChild(qn); const plus=document.createElement('button'); plus.type='button'; plus.className='qty-btn'; plus.textContent='+'; plus.setAttribute('aria-label','Increase quantity of '+r.name); plus.addEventListener('click',function(){const q=getQty(); q[r.text]=Math.min(99,(q[r.text]||1)+1); setQty(q); render();}); li.appendChild(plus); const btn=document.createElement('button'); btn.type='button'; btn.className='remove-btn'; btn.textContent='Remove'; btn.setAttribute('aria-label','Remove '+r.text); btn.addEventListener('click',function(){const cur=getItems(); cur.splice(r.idx,1); try{localStorage.setItem(key,JSON.stringify(cur));}catch(e){} render();}); li.appendChild(btn); ul.appendChild(li);});}); const badge=document.getElementById('listBadge'); if(badge){badge.textContent=items.length; badge.hidden=items.length===0;} const count=document.getElementById('listCount'); if(count){count.hidden=items.length===0; count.textContent=items.length+' items';} const sum=document.getElementById('planSummary'); if(sum){sum.hidden=items.length===0; if(items.length){document.getElementById('planTotal').textContent=money(plan.total); document.getElementById('planSavings').textContent=money(plan.savings); document.getElementById('planOneStop').textContent=plan.oneStop?(plan.oneStop.store+' covers '+plan.oneStop.count+' of your items'):'\u2014'; const P=window.HB_PLAN||{}; document.getElementById('planCoupons').textContent=P.coupons?(P.coupons+' deals in the Coupons tab'):'See the Coupons tab'; document.getElementById('planFreeFood').textContent=P.freeFood?(P.freeFood+' listed in the Free Food tab'):'See the Free Food tab'; var rt=document.getElementById('planRoute'); if(rt){rt.textContent=plan.groups.length?plan.groups.map(function(g){return g.store||'Other';}).join(' \u2192 ')+' \u00b7 '+plan.groups.length+(plan.groups.length===1?' stop':' stops'):'\u2014';} var pb=document.getElementById('planBudget'); if(pb){pb.textContent=money(plan.total)+' of ~$58 weekly food guide';}}}}
 document.querySelectorAll('.add[data-item]').forEach(b=>b.addEventListener('click',()=>{let items=[]; try{items=JSON.parse(localStorage.getItem(key)||'[]')}catch(e){} if(!Array.isArray(items)){items=[];} items.push(b.dataset.item); try{localStorage.setItem(key,JSON.stringify(items));}catch(e){} render(); if(!b.dataset.label){b.dataset.label=b.textContent;} b.textContent='Added'; if(b._addedTimer){clearTimeout(b._addedTimer);} b._addedTimer=setTimeout(function(){b.textContent=b.dataset.label;},1200);}));
 document.getElementById('clear').addEventListener('click',()=>{localStorage.removeItem(key); localStorage.removeItem(qtyKey); render();});
 document.getElementById('copyList').addEventListener('click',function(){const plan=hbComputePlan(getItems(),getQty(),window.HB_PLAN||{}); const lines=['My HaulBoard list']; plan.groups.forEach(function(g){lines.push(''); lines.push(g.store+' \u2014 '+money(g.subtotal)); g.rows.forEach(function(r){lines.push('- '+r.name+(r.qty>1?' x'+r.qty:'')+(r.line!==null?' \u2014 '+money(r.line):''));});}); lines.push(''); lines.push('Trip total: '+money(plan.total)+' \u00b7 You save: '+money(plan.savings)); const txt=lines.join('\n'); function done(){const b=document.getElementById('copyList'); const old=b.textContent; b.textContent='Copied'; setTimeout(function(){b.textContent=old;},1200);} if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done).catch(function(){done();});}else{const ta=document.createElement('textarea'); ta.value=txt; document.body.appendChild(ta); ta.select(); try{document.execCommand('copy');}catch(e){} ta.remove(); done();}});
@@ -1528,6 +1620,295 @@ if ('serviceWorker' in navigator) { navigator.serviceWorker.register('sw.js').ca
 (function(){var ck='hb-clip-v1';var stamp=(window.HB_PLAN&&window.HB_PLAN.stamp)||'';var state={};try{state=JSON.parse(localStorage.getItem(ck)||'{}')}catch(e){}if(!state||state.stamp!==stamp){state={stamp:stamp,checks:{}};}document.querySelectorAll('input[data-clip]').forEach(function(box){var id=box.getAttribute('data-clip');box.checked=!!state.checks[id];box.closest('.clip-row').classList.toggle('done',box.checked);box.addEventListener('change',function(){state.checks[id]=box.checked;try{localStorage.setItem(ck,JSON.stringify(state));}catch(e){}box.closest('.clip-row').classList.toggle('done',box.checked);});});})();
 </script>
 <!-- /SHELL: scripts-core -->
+<script>
+/* Feature update 2026-12 — Compare filter/sort, Events filter/sort, Wishlist.
+   Shell JS only: no changes to weekly data or to the planner core math. */
+(function(){
+"use strict";
+/* ---------- Compare: filter by type, sort by best price ---------- */
+var cmpView=document.getElementById('price-compare');
+if(cmpView){
+  var BEEF=['beef','chuck','brisket','steak'];
+  var POULTRY=['chicken','turkey','drumstick','wing','tenders','leg quarters'];
+  var SEAFOOD=['fish','shrimp','prawn','rohu','hilsa','pomfret','salmon','tilapia','catfish','crab'];
+  var LEAFY=['spinach','methi','cilantro','coriander leaves','curry leaves','mint','kale','lettuce','amaranth'];
+  var FRUIT=['banana','apple','orange','mandarin','mango','grapes','grape','strawberry','blueberry','raspberry','peach','pear','plum','melon','watermelon','pineapple','papaya','guava','persimmon','cranberries','cranberry','lemon','lime','avocado','kiwi','cherry','cherries','fig','dates'];
+  function hasAny(name,words){return words.some(function(w){return name.indexOf(w)!==-1;});}
+  var tables=Array.prototype.slice.call(cmpView.querySelectorAll('table'));
+  var allRows=[];
+  tables.forEach(function(table){
+    var wrap=table.closest('.tw')||table;
+    var prev=wrap.previousElementSibling;
+    var heading=(prev&&prev.tagName==='H3')?prev:null;
+    var isProduceTable=heading&&heading.textContent.trim().toLowerCase()==='produce';
+    var tbody=table.querySelector('tbody');
+    var rows=tbody?Array.prototype.slice.call(tbody.querySelectorAll('tr')):[];
+    rows.forEach(function(row){
+      var cells=row.querySelectorAll('td');
+      var name=(cells[0]?cells[0].textContent:'').toLowerCase();
+      var isProduce=isProduceTable||(cells[1]&&cells[1].textContent.trim().toLowerCase()==='produce');
+      var cats={};
+      if(hasAny(name,BEEF))cats.beef=true;
+      if(name.indexOf('goat')!==-1)cats.goat=true;
+      if(hasAny(name,POULTRY))cats.poultry=true;
+      if(name.indexOf('lamb')!==-1)cats.lamb=true;
+      if(hasAny(name,SEAFOOD))cats.seafood=true;
+      if(hasAny(name,LEAFY))cats.leafy=true;
+      if(name.indexOf('canned')!==-1||name.indexOf('tin')!==-1)cats.canned=true;
+      if(hasAny(name,FRUIT))cats.fruit=true;
+      if(isProduce&&!cats.leafy&&!cats.fruit&&!cats.canned)cats.fresh=true;
+      var bestCell=row.querySelector('td.best')||cells[1];
+      var pm=/\$([0-9]+(?:\.[0-9]+)?)/.exec(bestCell?bestCell.textContent:'');
+      row._hbCats=cats;
+      row._hbPrice=pm?parseFloat(pm[1]):Infinity;
+      allRows.push(row);
+    });
+    table._hbRows=rows;
+    table._hbWrap=wrap;
+    table._hbHeading=heading;
+  });
+  var cmpFilter='all';
+  var cmpSorted=false;
+  var cmpCount=document.getElementById('cmpCount');
+  function applyCmp(){
+    var visible=0;
+    tables.forEach(function(table){
+      var inTable=0;
+      table._hbRows.forEach(function(row){
+        var show=cmpFilter==='all'||!!row._hbCats[cmpFilter];
+        row.hidden=!show;
+        if(show){visible++;inTable++;}
+      });
+      table._hbWrap.hidden=inTable===0;
+      if(table._hbHeading)table._hbHeading.hidden=inTable===0;
+    });
+    if(cmpCount)cmpCount.textContent='Showing '+visible+' of '+allRows.length+' items';
+  }
+  function setCmpOrder(){
+    tables.forEach(function(table){
+      var tbody=table.querySelector('tbody');
+      if(!tbody)return;
+      var rows=table._hbRows.slice();
+      if(cmpSorted)rows.sort(function(a,b){return a._hbPrice-b._hbPrice;});
+      rows.forEach(function(row){tbody.appendChild(row);});
+    });
+  }
+  var cmpChips=Array.prototype.slice.call(document.querySelectorAll('[data-cmp-filter]'));
+  cmpChips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      cmpFilter=chip.getAttribute('data-cmp-filter');
+      cmpChips.forEach(function(c){c.setAttribute('aria-pressed',c===chip?'true':'false');});
+      applyCmp();
+    });
+  });
+  var cmpSortBtn=document.getElementById('cmpSortBtn');
+  if(cmpSortBtn)cmpSortBtn.addEventListener('click',function(){
+    cmpSorted=!cmpSorted;
+    cmpSortBtn.setAttribute('aria-pressed',cmpSorted?'true':'false');
+    setCmpOrder();
+  });
+  var cmpResetBtn=document.getElementById('cmpResetBtn');
+  if(cmpResetBtn)cmpResetBtn.addEventListener('click',function(){
+    cmpFilter='all';cmpSorted=false;
+    cmpChips.forEach(function(c){c.setAttribute('aria-pressed',c.getAttribute('data-cmp-filter')==='all'?'true':'false');});
+    if(cmpSortBtn)cmpSortBtn.setAttribute('aria-pressed','false');
+    setCmpOrder();
+    applyCmp();
+  });
+  applyCmp();
+}
+/* ---------- Events: filter, sort, count ---------- */
+var evView=document.getElementById('view-events');
+if(evView){
+  var topCard=document.getElementById('eventsTop5Card');
+  var evRows=Array.prototype.slice.call(evView.querySelectorAll('.org-row')).filter(function(r){return !topCard||!topCard.contains(r);});
+  var MONTHS={Jan:0,Feb:1,Mar:2,Apr:3,May:4,Jun:5,Jul:6,Aug:7,Sep:8,Oct:9,Nov:10,Dec:11};
+  var boardDate=new Date(2026,11,1);
+  var bm=/As of (\d{4})-(\d{2})-(\d{2})/.exec(document.body?document.body.textContent:'');
+  if(bm)boardDate=new Date(parseInt(bm[1],10),parseInt(bm[2],10)-1,parseInt(bm[3],10));
+  evRows.forEach(function(row){
+    var metaEl=row.querySelector('.org-meta');
+    var meta=metaEl?metaEl.textContent:'';
+    var dm=/^([A-Z][a-z]{2}) ([A-Z][a-z]{2}) (\d{1,2})/.exec(meta.trim());
+    var date=null;
+    if(dm&&MONTHS[dm[2]]!==undefined){
+      var mi=MONTHS[dm[2]],yr=boardDate.getFullYear();
+      if(mi<boardDate.getMonth())yr++;
+      date=new Date(yr,mi,parseInt(dm[3],10));
+    }
+    var drv=/~(\d+) min drive/.exec(meta);
+    row._hbDate=date;
+    row._hbWeekday=dm?dm[1]:'';
+    row._hbFree=/· Free(·| |$)|Free admission/.test(meta);
+    row._hbDrive=drv?parseInt(drv[1],10):null;
+    row._hbParent=row.parentNode;
+  });
+  var evFilter='all';
+  var evSortMode='date';
+  var evCount=document.getElementById('evCount');
+  function evShow(row){
+    if(evFilter==='all')return true;
+    if(evFilter==='free')return row._hbFree;
+    if(evFilter==='weekend')return row._hbWeekday==='Sat'||row._hbWeekday==='Sun';
+    if(evFilter==='week'){
+      if(!row._hbDate)return false;
+      var diff=Math.round((row._hbDate-boardDate)/86400000);
+      return diff>=0&&diff<=7;
+    }
+    if(evFilter==='near')return row._hbDrive!==null&&row._hbDrive<=15;
+    return true;
+  }
+  function applyEv(){
+    var visible=0;
+    evRows.forEach(function(row){
+      var show=evShow(row);
+      row.hidden=!show;
+      if(show)visible++;
+    });
+    if(evCount)evCount.textContent='Showing '+visible+' of '+evRows.length+' events';
+  }
+  function setEvOrder(){
+    var rows=evRows.slice();
+    if(evSortMode==='drive'){
+      rows.sort(function(a,b){
+        var da=a._hbDrive===null?9999:a._hbDrive,db=b._hbDrive===null?9999:b._hbDrive;
+        if(da!==db)return da-db;
+        var ta=a._hbDate?a._hbDate.getTime():0,tb=b._hbDate?b._hbDate.getTime():0;
+        return ta-tb;
+      });
+    }else{
+      rows.sort(function(a,b){
+        var ta=a._hbDate?a._hbDate.getTime():0,tb=b._hbDate?b._hbDate.getTime():0;
+        return ta-tb;
+      });
+    }
+    rows.forEach(function(row){if(row._hbParent)row._hbParent.appendChild(row);});
+  }
+  var evChips=Array.prototype.slice.call(document.querySelectorAll('[data-ev-filter]'));
+  evChips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      evFilter=chip.getAttribute('data-ev-filter');
+      evChips.forEach(function(c){c.setAttribute('aria-pressed',c===chip?'true':'false');});
+      applyEv();
+    });
+  });
+  var evSortBtn=document.getElementById('evSortBtn');
+  if(evSortBtn)evSortBtn.addEventListener('click',function(){
+    evSortMode=evSortMode==='date'?'drive':'date';
+    evSortBtn.textContent=evSortMode==='date'?'Sort: date':'Sort: shortest drive';
+    evSortBtn.setAttribute('aria-pressed',evSortMode==='drive'?'true':'false');
+    setEvOrder();
+  });
+  applyEv();
+}
+/* ---------- Wishlist: on-device terms, on-page sale matching ---------- */
+var wishInput=document.getElementById('wishInput');
+if(wishInput){
+  var WKEY='haulboard-wishlist-v1';
+  var LKEY='haulboard-list-v1';
+  function getWish(){try{var v=JSON.parse(localStorage.getItem(WKEY)||'[]');return Array.isArray(v)?v:[];}catch(e){return[];}}
+  function saveWish(v){try{localStorage.setItem(WKEY,JSON.stringify(v));}catch(e){}}
+  function wishPrice(s){var m=/\$([0-9]+(?:\.[0-9]{1,2})?)/.exec(s||'');return m?parseFloat(m[1]):Infinity;}
+  function wishCandidates(){
+    var out=[];
+    document.querySelectorAll('[data-item]').forEach(function(el){
+      var s=el.getAttribute('data-item');
+      var parts=s.split(' — ');
+      out.push({deal:s,name:parts[0]||s,price:wishPrice(parts[2]||s)});
+    });
+    var alt=(window.HB_PLAN&&window.HB_PLAN.alt)||{};
+    Object.keys(alt).forEach(function(k){
+      alt[k].forEach(function(pair){
+        out.push({deal:k+' — '+pair[1]+' — $'+Number(pair[0]).toFixed(2),name:k,price:pair[0]});
+      });
+    });
+    return out;
+  }
+  function wishMatch(term,cands){
+    var t=term.toLowerCase();
+    var best=null;
+    cands.forEach(function(c){
+      var name=c.name.toLowerCase();
+      var headSeg=name.split(',')[0].trim();
+      var words=headSeg.split(/\s+/);
+      var head=words[words.length-1]||'';
+      var hit=name.indexOf(t)!==-1||(head.length>=3&&t.indexOf(head)!==-1);
+      if(hit&&(!best||c.price<best.price))best=c;
+    });
+    return best;
+  }
+  function renderWish(){
+    var terms=getWish();
+    var ul=document.getElementById('wishList');
+    if(ul){
+      ul.innerHTML='';
+      terms.forEach(function(term,i){
+        var li=document.createElement('li');
+        var span=document.createElement('span');span.textContent=term;li.appendChild(span);
+        var btn=document.createElement('button');btn.type='button';btn.className='remove-btn';btn.textContent='Remove';
+        btn.setAttribute('aria-label','Remove '+term+' from wishlist');
+        btn.addEventListener('click',function(){var v=getWish();v.splice(i,1);saveWish(v);renderWish();});
+        li.appendChild(btn);ul.appendChild(li);
+      });
+    }
+    var box=document.getElementById('wishMatches');
+    if(box){
+      box.innerHTML='';
+      var cands=wishCandidates();
+      terms.forEach(function(term){
+        var hit=wishMatch(term,cands);
+        var div=document.createElement('div');div.className='wish-match';
+        var main=document.createElement('div');main.className='deal-main';
+        if(hit){
+          var name=document.createElement('span');name.className='deal-name';name.textContent='On sale this week: '+hit.deal;main.appendChild(name);
+          div.appendChild(main);
+          var side=document.createElement('div');side.className='deal-side';
+          var btn=document.createElement('button');btn.type='button';btn.className='add';btn.textContent='Add';
+          btn.setAttribute('aria-label','Add '+hit.deal+' to my list');
+          (function(deal,btnEl){
+            btnEl.addEventListener('click',function(){
+              var items=[];try{items=JSON.parse(localStorage.getItem(LKEY)||'[]');}catch(e){}
+              if(!Array.isArray(items))items=[];
+              items.push(deal);
+              try{localStorage.setItem(LKEY,JSON.stringify(items));}catch(e){}
+              if(typeof render==='function')render();
+              btnEl.textContent='Added';
+              setTimeout(function(){btnEl.textContent='Add';},1200);
+            });
+          })(hit.deal,btn);
+          side.appendChild(btn);div.appendChild(side);
+        }else{
+          var name2=document.createElement('span');name2.className='deal-name';name2.textContent=term;main.appendChild(name2);
+          var meta=document.createElement('span');meta.className='deal-meta';meta.textContent='No sale this week — still watching.';main.appendChild(meta);
+          div.appendChild(main);
+        }
+        box.appendChild(div);
+      });
+    }
+  }
+  var wishAdd=document.getElementById('wishAdd');
+  function addWish(){
+    var v=(wishInput.value||'').trim();
+    if(!v)return;
+    var terms=getWish();
+    var dup=terms.some(function(t){return t.toLowerCase()===v.toLowerCase();});
+    if(!dup){terms.push(v);saveWish(terms);}
+    wishInput.value='';
+    renderWish();
+  }
+  if(wishAdd)wishAdd.addEventListener('click',addWish);
+  wishInput.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();addWish();}});
+  var wishCopy=document.getElementById('wishCopy');
+  if(wishCopy)wishCopy.addEventListener('click',function(){
+    var txt=getWish().join('\n');
+    function done(){var old=wishCopy.textContent;wishCopy.textContent='Copied';setTimeout(function(){wishCopy.textContent=old;},1200);}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done).catch(function(){done();});}
+    else{var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}ta.remove();done();}
+  });
+  renderWish();
+}
+})();
+</script>
 <!-- SHELL: pocket-app -->
 <dialog class="more-sheet" id="moreSheet" aria-labelledby="moreTitle"><div class="more-in"><div class="grab" aria-hidden="true"></div><h2 id="moreTitle">More</h2><div id="moreList"></div><button type="button" class="more-close" id="moreClose">Close</button></div></dialog>
 <script>

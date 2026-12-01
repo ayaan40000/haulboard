@@ -6,7 +6,7 @@ Read the system's `README.md` and `MAINTAINING.md`, then this file.
 marker convention) is law for the Friday run.
 
 - **Live:** GitHub Pages from this repo's root. Installed as a home-screen app.
-- **Stack:** single-file HTML (`index.html`) with inline CSS and JS, no build, no external scripts or fonts. `sw.js` is network-first. **Bump `CACHE` (currently `haulboard-v12`) whenever the shell or page structure changes.**
+- **Stack:** single-file HTML (`index.html`) with inline CSS and JS, no build, no external scripts or fonts. `sw.js` is network-first. **Bump `CACHE` (currently `haulboard-v13`) whenever the shell or page structure changes.**
 - **Identity, "Market Ledger":** cream paper, deep green, a marigold indicator, Georgia display type with system sans body. Light and dark are both designed. The theme follows the phone until the owner taps the toggle (`hb-theme` in localStorage wins).
 
 ## Zones (marker convention: `docs/UX-REDESIGN.md` §8)
