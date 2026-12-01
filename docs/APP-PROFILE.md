@@ -51,7 +51,7 @@ automatically.
 
 ## Layout rules learned the hard way
 
-- **Final prices can be long sentences** (multi-coupon deals, e.g. "$5 off $25+ / $10 off $40+ (Sat); …"). `.deal-side .price` wraps and the side column is capped at 42%. On phones, basket rows (`.deal-row` with `table.items`) stack vertically. Never set `white-space:nowrap` on a price again. When a run writes a long price, look at Coupons at 390px before pushing (fixed Dec 1, 2026).
+- **Final prices can be long sentences** (multi-coupon deals, e.g. "$5 off $25+ / $10 off $40+ (Sat); …"). `.deal-side .price` wraps and the side column is capped at 42%. On phones, basket rows (`.deal-row` with `table.items`) stack vertically. Never set `white-space:nowrap` on a price again, and never use `overflow-wrap:anywhere` (it lets tables shrink a column to one letter; use `break-word`). Table text columns keep `min-width` 8em (the first column 9.5em). When a run writes a long price, look at Coupons at 390px before pushing (fixed Dec 1, 2026).
 
 ## Checks before push
 
