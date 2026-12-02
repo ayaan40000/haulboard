@@ -1,1 +1,156 @@
-{"updated": null, "items": [], "spend": []}
+{
+ "items": [
+  {
+   "name": "Mushrooms",
+   "qty": 1,
+   "unit": "pack",
+   "place": "fridge",
+   "seen_on": "2026-12-02",
+   "source": "receipt"
+  },
+  {
+   "name": "Gala apples",
+   "qty": 1.78,
+   "unit": "lb",
+   "place": "fridge",
+   "seen_on": "2026-12-02",
+   "source": "receipt"
+  },
+  {
+   "name": "Limes",
+   "qty": 2,
+   "unit": "ct",
+   "place": "fridge",
+   "seen_on": "2026-12-02",
+   "source": "receipt"
+  },
+  {
+   "name": "Roma tomatoes",
+   "qty": 2.01,
+   "unit": "lb",
+   "place": "pantry",
+   "seen_on": "2026-12-02",
+   "source": "receipt"
+  },
+  {
+   "name": "Cucumbers",
+   "qty": 2,
+   "unit": "ct",
+   "place": "fridge",
+   "seen_on": "2026-12-02",
+   "source": "receipt"
+  },
+  {
+   "name": "Cilantro",
+   "qty": 1,
+   "unit": "bunch",
+   "place": "fridge",
+   "seen_on": "2026-12-02",
+   "source": "receipt"
+  },
+  {
+   "name": "Baby carrots",
+   "qty": 1,
+   "unit": "bag",
+   "place": "fridge",
+   "seen_on": "2026-12-02",
+   "source": "receipt"
+  },
+  {
+   "name": "Bell peppers",
+   "qty": 2,
+   "unit": "ct",
+   "place": "fridge",
+   "seen_on": "2026-12-02",
+   "source": "receipt"
+  },
+  {
+   "name": "Ginger root",
+   "qty": 0.14,
+   "unit": "lb",
+   "place": "pantry",
+   "seen_on": "2026-12-02",
+   "source": "receipt"
+  },
+  {
+   "name": "Pineapple",
+   "qty": 1,
+   "unit": "ct",
+   "place": "pantry",
+   "seen_on": "2026-12-02",
+   "source": "receipt"
+  },
+  {
+   "name": "Pomegranates",
+   "qty": 1,
+   "unit": "ct",
+   "place": "fridge",
+   "seen_on": "2026-12-02",
+   "source": "receipt"
+  },
+  {
+   "name": "Spinach",
+   "qty": 1,
+   "unit": "pack",
+   "place": "fridge",
+   "seen_on": "2026-12-02",
+   "source": "receipt"
+  },
+  {
+   "name": "Organic potatoes",
+   "qty": 1,
+   "unit": "bag",
+   "place": "pantry",
+   "seen_on": "2026-12-02",
+   "source": "receipt"
+  },
+  {
+   "name": "Eggs",
+   "qty": 18,
+   "unit": "ct",
+   "place": "fridge",
+   "seen_on": "2026-12-02",
+   "source": "receipt"
+  },
+  {
+   "name": "Whole milk",
+   "qty": 1,
+   "unit": "gal",
+   "place": "fridge",
+   "seen_on": "2026-12-02",
+   "source": "receipt"
+  },
+  {
+   "name": "Red onions",
+   "qty": 1,
+   "unit": "bag (3 lb)",
+   "place": "pantry",
+   "seen_on": "2026-12-02",
+   "source": "receipt"
+  },
+  {
+   "name": "Ketchup",
+   "qty": 1,
+   "unit": "bottle (32 oz)",
+   "place": "pantry",
+   "seen_on": "2026-12-02",
+   "source": "receipt"
+  },
+  {
+   "name": "Bananas",
+   "qty": 2.62,
+   "unit": "lb",
+   "place": "pantry",
+   "seen_on": "2026-12-02",
+   "source": "receipt"
+  }
+ ],
+ "spend": [
+  {
+   "date": "2026-12-02",
+   "store": "Walmart",
+   "total": 34.38,
+   "kind": "food"
+  }
+ ]
+}
