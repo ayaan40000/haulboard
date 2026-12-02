@@ -2,6 +2,11 @@
 
 All notable deployments of the public HaulBoard page. Weekly content refreshes (new prices and deals) happen every Friday and are summarised in the commit message; this log tracks structural and feature changes.
 
+## 2026-12-01 — Coupons fixes from the screenshot verification
+- Twelve Dollar General manufacturer coupons carried generic labels ("$4 manufacturer coupon") that made Clip first rows indistinguishable; each now names its product ("$4 off Purex (manufacturer)" etc.) in the data file, Clip first and the deal cards.
+- Desktop only: the sticky controls bar offset raised (112px → 132px) so it clears the stacked header + tab bar without slicing cards while scrolling. Phone layout was already correct (bottom tab bar, 56px header) and is unchanged.
+- Service worker cache bumped to `haulboard-v17`. Validation: PASS — 56 marker pairs, 296 Add buttons.
+
 ## 2026-12-01 — Coupons view FINAL redesign: one list, one deal once (expert spec)
 - Rebuilt to the extreme-couponer spec in `docs/COUPONS-REDESIGN-SPEC.md` after a screenshot review found the page unreadable: the same deals appeared 2–3 times across blocks and run bookkeeping sat on a shopping page. The view is now four blocks: a sticky controls bar, "Clip first", one deal list, and a closing line. Six sections retired (clip-checklist, expiring-alerts, coupons-shortlist, source-reliability, coupons-notes, couponer-deals); source-reliability outcomes stay in `data/coupon-outcomes.json` as bookkeeping, never rendered; the 11 standing notes are archived in the workspace RUNBOOK, with at most 3 one-line tips per store group header surviving on the page.
 - **One source:** `data/coupons-deals-2026-12-01.json` — 51 deals (35 couponer + 18 shortlist − 2 duplicates merged, couponer version winning with the other source credited). Dollar General 21, Target 11, CVS 9, Walgreens 3, Kroger 3, H-E-B 3, Walmart 1. CVS Colgate and the H-E-B baby basket each appear exactly once.
