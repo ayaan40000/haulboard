@@ -39,23 +39,132 @@ Most of this checklist is enforced mechanically by `validate.py` in the workspac
 5. File sizes sane: `index.html` should stay well under 1 MB
 6. Service worker cache version bumped if the shell or the page structure changed (rule stated once, under "Working on the page" above)
 
-## Coupons view format (standing, owner order 2026-11-05)
+## Coupons view format (FINAL redesign, 2026-12-01 — spec: workspace `COUPONS-REDESIGN-SPEC.md`)
 
-Every "Best per store" row in the Coupons view is built the same way:
+The Coupons view has exactly four blocks: (1) a static **controls bar**
+(filter / sort / group — shell markup + shell JS, never regenerated),
+(2) `SECTION: clip-first` (generated), (3) `SECTION: deal-list`
+(generated), (4) one static closing line. The retired sections
+(`couponer-deals`, `clip-checklist`, `expiring-alerts`, `coupons-shortlist`,
+`source-reliability`, `coupons-notes`) do not exist any more — do not
+recreate them. `data/coupon-outcomes.json` stays in the repo as run
+bookkeeping and is never rendered.
 
-- Row title is the basket/deal name only — never the run-on item sentence.
-- Under the deal meta, an item table (`<table class="items">`, styles in a `<style>` block at the top of `SECTION: clip-checklist`): one row per item — Qty ×, item name, shelf price each where known. Each item cell also carries the exact app search query as a link, text `Search: <item> ↗`, built from the store's search template below (URL-encoded query). On the owner's phone these HTTPS links open the store app, so the basket cart can be built item by item. Penny-list rows show the item's UPC in the cell.
-- Under the table, the deal's coupons as chips (`<a class="chip">`) in a `.clip-line` labelled "Clip in the <store> app:", each chip linking to the store's coupon gallery below.
-- Each `SECTION: clip-checklist` row is wrapped in `.clip-item` and followed by an "Open in <store> app ↗" link to the same gallery (the combined CVS/Walgreens row carries both links).
-- Photo strips, prices, poster math, and the Add button's `data-item` string are unchanged by this layout.
-- Expiry treatment (2026-11-17): after the shortlist is built, the run applies `coupon_expiry.py` — any row (Top 5 or Best per store) whose structured `valid_to` in the week's `data/coupons-<date>.json` is before the board date gets the `ended` class (greyed) and an "Ended <date>" tag. Rows still swap out fully on the next Friday run; `validate.py` fails the push if an expired row lacks the treatment.
+### Regeneration contract — one JSON, one list
 
-### Couponer deals section (`SECTION: couponer-deals`, 2026-12-01)
+The Friday run writes **one** file, `data/coupons-deals-<board-date>.json`,
+and renders both generated sections from it. It supersedes
+`data/couponer-deals-<date>.json` and the shortlist split inside
+`data/coupons-<date>.json` as the page's source (the run may keep working
+files; the page reads only this one). Shape:
 
-- Leads the Coupons view: the marker pair sits immediately after the view title, before `SECTION: clip-checklist`. One card, "From the couponers this week", with deals grouped by store under `group-title` subheads (CVS, Dollar General, Target, Walgreens, then any other store a couponer posts).
-- Rebuilt on every Friday run from that week's structured file `data/couponer-deals-<date>.json` (fields: store, source, source_url, deal, items with qty/name/price_each, coupons, pay, get_back, net, valid; `null` where the poster did not state a value — never invent a price, quantity or final total).
-- Each deal uses the same card format as above: deal title only, a meta line naming the couponer with a link to their Facebook page or group, the item table with `Search:` links, coupon chips in a `.clip-line`, and a math line carrying only the parts the poster stated (Pay / Get back / Net). Poster math verbatim.
-- Sources are the couponer pages and groups listed in the workspace RUNBOOK, read from their **image posts only — never parse deals from videos/reels** (owner rule, 2026-12-01); a video is a lead at most. Store-wide poster tips (e.g. DG stacking warnings) go once under the store subhead, not on every deal.
+```json
+{ "week": {"from": "YYYY-MM-DD", "to": "YYYY-MM-DD", "board_date": "YYYY-MM-DD"},
+  "store_tips": {"<Store>": ["…", "…"]},
+  "deals": [ {…} ] }
+```
+
+Each deal: `id` (stable slug), `dedupe_key` (store + sorted normalized
+item names, lowercased — the run merges duplicates on this key before
+writing; the couponer's version wins and the dropped source is credited
+in `also_posted_by`), `title` (basket name only, never a run-on item
+sentence), `store`, `creator` (or `"Friday run"`), `creator_url` (null
+for Friday run), `also_posted_by` (array), `items` (`{qty, name,
+price_each, upc}` — null where the poster did not state a value; never
+invent a price, quantity or total), `coupons` (`{id, label, type:
+threshold|store|manufacturer|rebate, clip_before}` — `id` is the shared
+`data-clip` tick id: the same coupon in several deals carries the same
+id; gallery links are NOT stored, they are derived from the store via
+the templates below), `shelf_total` (null when any item price is null),
+`pay`, `get_back`, `get_back_label` (the reward's name — REQUIRED
+whenever `get_back` is set), `net` (net after rewards; negative =
+moneymaker; equals `pay` when there is no reward), `valid_from` /
+`valid_to` (ISO dates — the old free-text `valid` string is abolished),
+`scenario` (`{name, warning}` or null), `verified` (boolean), `rank`
+(1–5 or null, set by the run), `conditions` (one line or null).
+`store_tips`: max 3 one-line shopper instructions per store, sourced
+from the standing notes; source commentary and run metadata never
+appear on the board.
+
+### The deal card
+
+One deal = one collapsible card, collapsed by default. Collapsed, exactly
+three lines: (1) store pill + deal name; (2) the money line — `Net $X`
+large, then `· pay $Y` and `· $Z back in <RewardName>` for the parts the
+deal has (the reward is always named, never a bare "get back");
+(3) `Buy N items · Clip M coupons` + badges + chevron. Badges derive
+only from the JSON fields, in this priority, max 3: `FREE` (net = 0),
+`+$X moneymaker` (net < 0), `Ends <weekday>` (valid_to within 48h of the
+board date), `Top deal` (rank set AND verified — an unverified deal
+never carries it), `UNVERIFIED`. A deal whose `valid_to` is before the
+board date gets the `ended` treatment (greyed) or is dropped by the run,
+never shown as live — expiry is this badge, not a separate table
+(`coupon_expiry.py` is retired for this view; `validate.py` checks the
+cards' `data-valid-to` instead).
+
+Expanded, in fixed order:
+
+1. **What to buy** — item table (`<table class="items">`; the `.items` /
+   `.chip` / `.clip-line` styles live in the shell stylesheet now, not
+   in a section `<style>` block): Qty ×, item name, price each, line
+   total. Each item cell carries the exact app search query as a link,
+   text `Search: <item> ↗`, built from the store's search template below
+   (URL-encoded) — on the owner's phone these HTTPS links open the store
+   app, so the cart can be built item by item. Penny-list rows show the
+   item's UPC in the cell. A priced item carries its Add button (the
+   existing `data-item` contract). An unpriced row shows "price not
+   posted" in the Each cell — never a blank or a dash price. Last row:
+   **Basket shelf total**, only when every item is priced.
+2. **What to clip** — the deal's coupons in clip order (threshold/store
+   first, then manufacturer, rebates last): a checkbox row (the coupon's
+   shared `data-clip` id), the label exactly as posted, and a `Clip ↗`
+   chip to the store's coupon gallery. A `scenario.warning`, when
+   present, renders as a marigold note BEFORE the coupons. No coupons →
+   one line: "No coupon — shelf deal."
+3. **The math** — always four labelled lines in order: Shelf total /
+   You pay at the register / You get back $X <RewardName> — for a future
+   trip / Net after rewards. Lines with no value are omitted (You pay
+   shows whenever the poster stated it). When any item price is missing
+   the block is headed "Poster math". There is no single merged "final
+   price" anywhere — rewards are future-trip money, never netted into a
+   checkout price.
+4. **Fine print** — one muted line: validity, "Posted by <creator> ↗"
+   (plus "also posted by …" when merged), VERIFIED / UNVERIFIED, and
+   the `conditions` text.
+
+### Clip first (`SECTION: clip-first`)
+
+Generated from the coupons of **all** deals in the list, deduped by
+coupon `id` (a shared coupon appears once, with a "Used in N deals
+below" note). Grouped by store app (header = "<Store> app" + `Open in
+app ↗` gallery link); within a store, `clip_before: true` coupons come
+first under "Clip before you go", the rest under "Clip anytime before
+checkout". Checkbox state is the existing on-device `hb-clip-v1`
+mechanism and is **shared with the deal cards** — one coupon, one tick,
+everywhere (the core clip script syncs every input carrying the id).
+A store group collapses to "<Store> — all clipped ✓" when fully ticked;
+the block collapses to "All clipped ✓" when every coupon is ticked.
+Filtering the deal list never changes Clip first.
+
+### Controls bar (static shell)
+
+Store filter chips (All + the stores present, built by JS from the
+rendered cards), a full-width creator `<select>` (All creators + each
+creator + Friday run), a sort segmented control (`Best net` default /
+`Ends soon` / `Pay least` — applied within groups), a group segmented
+control (`By store` default / `By creator`), and a `Freebies` toggle
+(net ≤ $0.50). Above the list, a live count line ("N deals · M stores ·
+K free or moneymaker") and a "No deals match — Clear filters" line.
+Groups are collapsible (first group open by default; by store, groups
+order by their cheapest net deal; by creator, by deal count). Filter /
+sort / group / freebies persist on-device under `haulboard-coupons-ui-v1`;
+collapse state does not persist.
+
+Deal sources are the couponer pages and groups listed in the workspace
+RUNBOOK, read from their **image posts only — never parse deals from
+videos/reels** (owner rule, 2026-12-01); a video is a lead at most.
+Store-wide poster tips go in `store_tips`, once per store group, not on
+every deal.
 
 Store link templates (`{q}` = URL-encoded query):
 
@@ -86,12 +195,11 @@ Note: each connector push may surface an approval card to the owner. If a Friday
 
 ## Weekly content generation
 
-Friday content is generated by the automated run (see OPERATIONS.md) from that week's captured data and the regenerated category tables. The run swaps content **only between the paired markers** — it does not rebuild the page from a template — so structural changes (new views, features) are made in `index.html` and the docs first (in a development change, never mid-run) and then simply persist through the weekly swaps. Before the push, the run sets both header dates from one value (`set_board_date.py`), applies the coupon-expiry treatment (`coupon_expiry.py`), and gates the push on `validate.py`.
+Friday content is generated by the automated run (see OPERATIONS.md) from that week's captured data and the regenerated category tables. The run swaps content **only between the paired markers** — it does not rebuild the page from a template — so structural changes (new views, features) are made in `index.html` and the docs first (in a development change, never mid-run) and then simply persist through the weekly swaps. Before the push, the run sets both header dates from one value (`set_board_date.py`), renders the Coupons sections from `data/coupons-deals-<date>.json` (expiry is derived from each deal's `valid_to` at render time — `coupon_expiry.py` is retired), and gates the push on `validate.py`.
 
-Page structure (app-style since 2026-10-26, spec: `docs/UX-REDESIGN.md`): eight views — This Week, Stores (with per-store detail sub-views and the watchlist group), Compare, Coupons, Free Food, Events (added 2026-11-04: family events within ~30 min of Stafford, rolling 21-day lookahead, rows between `SECTION: events-list` markers, structured data in `data/events-<date>.json`; rules in the workspace RUNBOOK's standing push rules), Essentials (added 2026-11-07: Track C — stock-up table between `SECTION: essentials-stockup` markers and the clearance tracker between `SECTION: clearance-tracker` markers, data in `data/essentials.json`; the Coupons view also carries two generated blocks, `SECTION: expiring-alerts` from the current `data/coupons-<date>.json` validity dates and `SECTION: source-reliability` from `data/coupon-outcomes.json`, both rebuilt on the Friday push), My List — one visible at a time via the hash router and tab bar. Weekly data is swapped only between the paired HTML comment markers (`VIEW` / `SECTION` / `STORE` / `DATA`, alone on their own line; full registry in the spec §8.2); the shell inside `SHELL` markers (header, tab bar, core scripts, styles) is frozen for weekly runs. Deal rows carry one priced item each with an Add button (`data-item` = `"<Item> — <Store> — <Price>"`); the My List storage contract (`haulboard-list-v1`) and theme contract (`hb-theme`, `#themeToggle`) must not change, so saved lists and theme choices survive every rebuild. Bump the `sw.js` cache version whenever the shell or the page structure changes (the rule's single home is under "Working on the page" above).
+Page structure (app-style since 2026-10-26, spec: `docs/UX-REDESIGN.md`): eight views — This Week, Stores (with per-store detail sub-views and the watchlist group), Compare, Coupons, Free Food, Events (added 2026-11-04: family events within ~30 min of Stafford, rolling 21-day lookahead, rows between `SECTION: events-list` markers, structured data in `data/events-<date>.json`; rules in the workspace RUNBOOK's standing push rules), Essentials (added 2026-11-07: Track C — stock-up table between `SECTION: essentials-stockup` markers and the clearance tracker between `SECTION: clearance-tracker` markers, data in `data/essentials.json`; the Coupons view also carries two generated blocks, `SECTION: clip-first` and `SECTION: deal-list`, both rendered on the Friday push from the single source `data/coupons-deals-<date>.json` — see "Coupons view format" above), My List — one visible at a time via the hash router and tab bar. Weekly data is swapped only between the paired HTML comment markers (`VIEW` / `SECTION` / `STORE` / `DATA`, alone on their own line; full registry in the spec §8.2); the shell inside `SHELL` markers (header, tab bar, core scripts, styles) is frozen for weekly runs. Deal rows carry one priced item each with an Add button (`data-item` = `"<Item> — <Store> — <Price>"`); the My List storage contract (`haulboard-list-v1`) and theme contract (`hb-theme`, `#themeToggle`) must not change, so saved lists and theme choices survive every rebuild. Bump the `sw.js` cache version whenever the shell or the page structure changes (the rule's single home is under "Working on the page" above).
 
-## Coupon tracking + Essentials sections (2026-11-07)
+## Coupon tracking + Essentials sections (2026-11-07; Coupons part superseded 2026-12-01)
 
-- `SECTION: expiring-alerts` (Coupons view, after the clip checklist): generated on each Friday push from the current shortlist JSON — every deal whose `valid_to` falls within 48 hours of the push date, with its end date. Never hand-written.
-- `SECTION: source-reliability` (Coupons view, before the standing notes): generated from `data/coupon-outcomes.json` — deals published (current round), register checks, matches, and score = matched / checks per source. A source with no checks shows a dash, never a zero score.
+- Coupon tracking (Track B2) is run bookkeeping only since the FINAL Coupons redesign (2026-12-01): register outcomes are still logged to `data/coupon-outcomes.json` (deal, store, source, expected_final, register_total, matched, date) for the run's own reporting, and the Friday summary still carries the expiring-digital line — but neither the outcomes nor an expiring table is rendered on the board. Expiry on the board is the per-card `Ends <weekday>` badge derived from `valid_to` (see "Coupons view format"). The old `SECTION: expiring-alerts` and `SECTION: source-reliability` are retired; do not recreate them.
 - Essentials view (`#essentials`, element `view-essentials`): `SECTION: essentials-stockup` and `SECTION: clearance-tracker`, both generated from `data/essentials.json` (taxonomy v2). A stock-up price exists only where a sourced deal price set it (`threshold_basis` names the deal and date); items without one render "Baseline building". Clearance rows state VERIFIED/UNVERIFIED and their source; a store with no captured note says "not checked" in words.

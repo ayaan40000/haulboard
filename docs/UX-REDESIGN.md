@@ -157,19 +157,6 @@ Rules that hold for the whole map:
   env(safe-area-inset-bottom) + 24px)` on `.wrap` (or an equivalent spacer) so the fixed
   tab bar never covers content — this replaces the current flat `48px`.
 
-**Amendment 2026-12-01 (Pocket App System, `docs/frontend-system/`):** with 8 views,
-the mobile bar was 8 text-only tabs at 11px with wrapping labels. Under 761px the bar
-now shows **4 tabs + More**: This Week, Stores, Coupons, My List, and **More**
-(`#tabMore`), which opens a bottom sheet listing Compare, Free Food, Events and
-Essentials. All 8 `role="tab"` buttons stay in the DOM with their ids, `data-view` and
-router wiring unchanged. The four behind More carry `data-more` and are hidden by CSS
-under 761px, and the sheet's rows simply `click()` them. More shows the active indicator
-while one of its views is open. Every tab now carries an inline stroke SVG glyph
-(`.tab-ic`, `currentColor`) above a `.tab-label`, and the glyphs are hidden on
-desktop. Desktop (761px and up) still shows all 8 as the pill bar. The header theme
-follows the phone's light or dark setting until the owner taps the toggle (the stored
-`hb-theme` still wins), and `theme-color` follows the theme.
-
 ### 3.3 Deep-link mapping (legacy hashes → views)
 
 Every hash that works on the current page must keep working. On load and on every
@@ -437,25 +424,46 @@ selected. Anatomy, top to bottom:
    view fast to pan.
 6. Closing sample-basket card (§4 row 23), then the trust small print (D7).
 
-### 5.6 Coupons (`#coupons`)
+### 5.6 Coupons (`#coupons`) — FINAL redesign, 2026-12-01 (spec: workspace `COUPONS-REDESIGN-SPEC.md`)
 
-1. View title "Coupons" + intro line (new UI string): "The week's shortlist first, then
-   the standing notes for each store."
-2. **Weekly shortlist slot** (§8 marker `coupons-shortlist`): when the Friday run files
-   a shortlist (OPERATIONS.md step 2 format), it renders here as: an optional "Top 5"
-   group of **coupon rows**, then per-store groups of coupon rows. **Coupon row
-   anatomy:** line 1 — item + size (16px weight 600) and final price right (20px,
-   weight 800, `var(--green)`); line 2 (13px `var(--muted)`) — store · shelf price ·
-   where to clip · validity dates; a `VERIFIED` badge or an `UNVERIFIED` badge
-   (variant class `.badge-warn`, background `var(--marigold)`, text `#fff`) where the
-   data carries that flag; an Add button (§5.8) when the row is a purchasable grocery
-   item with a final price. The posters' deal math is reproduced **as posted, never
-   recomputed** (standing rule from OPERATIONS.md). When no shortlist has been filed
-   yet, the slot renders one muted line: "This week's shortlist lands with the Friday
-   run." — and nothing else; the standing notes below are the view's standing content.
-3. **Standing notes block:** heading `<h3>` "Standing notes", then the five current
-   bullets (§4 row 24) as note rows — store name in weight 700 lead-in, text verbatim,
-   15px, separated by `--line` dividers inside one `.card`. No Add buttons on note rows.
+1. View title "Coupons" + intro line: "Clip first, then every deal of the week in
+   one list — filter by store or creator, sort by best net."
+2. **Controls bar** (static shell, sticky under the header): store filter chips,
+   a creator select, sort segmented control (`Best net` / `Ends soon` / `Pay
+   least`), group segmented control (`By store` / `By creator`), a `Freebies`
+   toggle, and a live count line. Selections persist on-device
+   (`haulboard-coupons-ui-v1`).
+3. **Clip first** (§8 marker `clip-first`): the week's clip checklist, derived
+   from the coupons of every deal in the list — deduped by coupon id, grouped
+   by store app, clip-before coupons first. Checkbox state is on-device
+   (`hb-clip-v1`) and shared with the deal cards: one coupon, one tick,
+   everywhere. A fully ticked store group collapses to "<Store> — all
+   clipped ✓".
+4. **The deal list** (§8 marker `deal-list`): one merged list of the week's
+   deals (couponer posts + the run's shortlist, deduped by `dedupe_key` —
+   one deal appears once), rendered from `data/coupons-deals-<date>.json`.
+   **Deal card anatomy:** collapsed — line 1 store pill + deal name; line 2
+   the money line (`Net $X` large · `pay $Y` · `$Z back in <RewardName>`,
+   the reward always named); line 3 `Buy N items · Clip M coupons` + badges
+   (FREE / moneymaker / `Ends <weekday>` / Top deal / UNVERIFIED, max 3) +
+   chevron. Expanded, in fixed order: **What to buy** (item table with
+   `Search:` links and Add buttons on priced items; "price not posted" for
+   unpriced rows; basket shelf total only when fully priced), **What to
+   clip** (scenario warning first when present, then coupons in clip order,
+   each a shared-state checkbox + a `Clip ↗` gallery chip), **The math**
+   (four labelled lines — shelf total / you pay / you get back, named, "for
+   a future trip" / net after rewards; headed "Poster math" when a price is
+   missing; never one merged "final price"), **fine print** (validity,
+   creator credit + "also posted by …", VERIFIED / UNVERIFIED, conditions).
+   The posters' deal math is reproduced **as posted, never recomputed**
+   (standing rule from OPERATIONS.md). Groups are collapsible, first group
+   open; per-store shopper tips (max 3 one-liners from the JSON
+   `store_tips`) sit inside the store group header.
+5. One closing smallprint line: "Deals as posted by the couponers and the
+   Friday run — poster math is the poster's, not recomputed." Nothing else
+   renders in this view: the old shortlist, expiring table, source
+   reliability and standing-notes blocks are retired (standing notes live
+   in the workspace RUNBOOK; at most 3 per store survive as group tips).
 
 ### 5.7 Free Food (`#free-food`)
 
@@ -756,14 +764,12 @@ goes through this spec, not the weekly run.
 | `SECTION: price-table-<category>` × 8 | Compare | One pair per category, named `price-table-meat-poultry`, `price-table-produce`, `price-table-other-groceries`, `price-table-dairy-frozen-breads`, `price-table-grains-rice-flour`, `price-table-oils-ghee`, `price-table-spices-masalas`, `price-table-dals-beans` |
 | `SECTION: sample-basket` | Compare | Basket total line |
 | `VIEW: coupons` | `<main>` | Structural |
-| `SECTION: clip-checklist` | Coupons (v4) | "Clip before Saturday" rows — digitals behind the week's deals; checkbox state is on-device (`hb-clip-v1`) |
-| `SECTION: coupons-shortlist` | Coupons | Top 5 + per-store coupon rows, or the single "lands with the Friday run" line |
-| `SECTION: coupons-notes` | Coupons | Standing notes (changes rarely; still marker-delimited) |
+| `SECTION: clip-first` | Coupons | The week's clip checklist, derived from the coupons of every deal in `deal-list` (deduped by coupon id, grouped by store app, clip-before coupons first); checkbox state is on-device (`hb-clip-v1`) and shared with the deal cards |
+| `SECTION: deal-list` | Coupons | The week's single merged deal list (couponer posts + run shortlist, deduped by `dedupe_key`), rendered from `data/coupons-deals-<date>.json`; collapsible cards, grouped/sorted/filtered by the static controls bar above it |
 | `VIEW: free-food` | `<main>` | Structural |
 | `SECTION: free-food-list` | Free Food | Intro card + organisation rows (dates change weekly) |
 | `VIEW: my-list` | `<main>` | **Static shell — no weekly data.** `<ul id="list">` is filled by JS at runtime. The run must not write list items into the HTML. Since v4 this is the "Plan my haul" planner (grouped totals, qty steppers, savings meter); its only weekly input is the `DATA: plan` block |
 | `SHELL: header` / `SHELL: tabbar` / `SHELL: scripts-core` | Body/scripts | Never edited by a weekly run |
-| `SHELL: pocket-app` | After `SHELL: scripts-core`, before `</body>` | Pocket App System layer (2026-12-01): the More sheet `<dialog id="moreSheet">` and its script, theme-colour sync, run-note clamp, table wrap. Never edited by a weekly run |
 
 The current page already ends its body with three separate `<script>` blocks (list,
 service-worker registration, theme). The redesign keeps them as separate blocks in the
