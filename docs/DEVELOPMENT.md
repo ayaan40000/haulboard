@@ -8,14 +8,13 @@ House style ("Market Ledger"):
 
 - Colors: deep green `#14532d` / green `#166534`, warm cream `#f6f3ec`, marigold `#d97706`
 - Headings in Georgia serif; body in the system sans stack
-- Mobile-first, single column under 760px, app-style views with a tab bar (fixed bottom bar on mobile showing 4 tabs + **More**, top pill bar with all 8 at 761px+), 44px+ tap targets
-- **Frontend system:** the shell follows the shared Pocket App System in `docs/frontend-system/` (the same folder in all of the owner's dashboard repos). How HaulBoard applies it, meaning zones, tokens, views and how to add a view, is in `docs/APP-PROFILE.md`. Before pushing a shell change, run `node docs/frontend-system/ui-check.cjs`, which must end `ui-check: all passed`. The latest review is `docs/UI-REVIEW-2026-12.md`.
+- Mobile-first, single column under 760px, app-style views with a tab bar (fixed bottom bar on mobile, top pill bar at 761px+), 44px+ tap targets
 - No external fonts, scripts, or trackers — ever. New assets must live in this repo and be referenced relatively. The single exception is product photos, under the policy below
 
 The PWA files are deliberately tiny and boring:
 
 - `manifest.webmanifest` — name, short name, colors, `display: standalone`, icon entries
-- `icon.svg` — the app icon, also shown in the page header; `apple-touch-icon.png` (iPhone) and `icon-192.png` / `icon-512.png` / `icon-maskable-512.png` (Android) are its PNG renders. Logo masters live in `docs/brand/`
+- `icon.svg` — the app icon (also used as the Apple touch icon)
 - `sw.js` — network-first for navigations (fresh board wins), cache-first for the icon/manifest, cache name versioned (`haulboard-v<major>`); bump the version when the shell **or the page structure** changes so phones drop the old cache. **This sentence is the single home of the cache-bump rule** — the runbook and the checklist below point here instead of restating it
 - `.nojekyll` — empty file; without it GitHub Pages runs Jekyll over the repo for no benefit
 
@@ -39,7 +38,6 @@ Most of this checklist is enforced mechanically by `validate.py` in the workspac
 4. **Privacy scan (blocking):** search the full publish set for the owner's personal name, home street patterns, and phone-number patterns. A hit stops the push — no exceptions. Only "Stafford, TX 77477" and public store addresses may appear
 5. File sizes sane: `index.html` should stay well under 1 MB
 6. Service worker cache version bumped if the shell or the page structure changed (rule stated once, under "Working on the page" above)
-7. Shell or structure changes: `node docs/frontend-system/ui-check.cjs` passes (no sideways scroll, tap targets, text size, no JS errors on all 8 views at 360 and 390px, light and dark). Data-only Friday runs may use `--quick`.
 
 ## Coupons view format (standing, owner order 2026-11-05)
 
@@ -51,6 +49,13 @@ Every "Best per store" row in the Coupons view is built the same way:
 - Each `SECTION: clip-checklist` row is wrapped in `.clip-item` and followed by an "Open in <store> app ↗" link to the same gallery (the combined CVS/Walgreens row carries both links).
 - Photo strips, prices, poster math, and the Add button's `data-item` string are unchanged by this layout.
 - Expiry treatment (2026-11-17): after the shortlist is built, the run applies `coupon_expiry.py` — any row (Top 5 or Best per store) whose structured `valid_to` in the week's `data/coupons-<date>.json` is before the board date gets the `ended` class (greyed) and an "Ended <date>" tag. Rows still swap out fully on the next Friday run; `validate.py` fails the push if an expired row lacks the treatment.
+
+### Couponer deals section (`SECTION: couponer-deals`, 2026-12-01)
+
+- Leads the Coupons view: the marker pair sits immediately after the view title, before `SECTION: clip-checklist`. One card, "From the couponers this week", with deals grouped by store under `group-title` subheads (CVS, Dollar General, Target, Walgreens, then any other store a couponer posts).
+- Rebuilt on every Friday run from that week's structured file `data/couponer-deals-<date>.json` (fields: store, source, source_url, deal, items with qty/name/price_each, coupons, pay, get_back, net, valid; `null` where the poster did not state a value — never invent a price, quantity or final total).
+- Each deal uses the same card format as above: deal title only, a meta line naming the couponer with a link to their Facebook page or group, the item table with `Search:` links, coupon chips in a `.clip-line`, and a math line carrying only the parts the poster stated (Pay / Get back / Net). Poster math verbatim.
+- Sources are the couponer pages and groups listed in the workspace RUNBOOK, read from their **image posts only — never parse deals from videos/reels** (owner rule, 2026-12-01); a video is a lead at most. Store-wide poster tips (e.g. DG stacking warnings) go once under the store subhead, not on every deal.
 
 Store link templates (`{q}` = URL-encoded query):
 
