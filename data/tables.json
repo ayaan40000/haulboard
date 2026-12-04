@@ -1,11 +1,12 @@
 {
- "as_of": "2026-11-30",
+ "as_of": "2026-12-04",
  "stores": [
   "Al Aqsa Bangla Bazaar",
   "Al Madina Supermarket",
   "Aldi",
   "Big Basket",
   "Big Basket Stafford",
+  "Buddhist Tzu Chi Foundation",
   "CCSC Emergency Aid Southwest",
   "CVS",
   "Dollar General",
@@ -22,87 +23,14 @@
   "Papa Mart",
   "Prime Bazaar",
   "Second Mile Mission Center",
+  "Streams of Joy Houston",
+  "The Meat Grinder Market",
   "Walgreens",
   "Walmart",
   "World Food Warehouse"
  ],
  "categories": {
   "Meat & poultry": [
-   {
-    "item": "chicken drumsticks",
-    "basis": "lb",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 0.79,
-      "pack": "Mon-Thu meat special",
-      "bulk": []
-     },
-     "Prime Bazaar": {
-      "ppu": 3.49,
-      "pack": "Fresh Zabiha chicken drumstick, per lb",
-      "bulk": []
-     },
-     "H-E-B": {
-      "ppu": 0.99,
-      "pack": "BBQ seasoned drumsticks or leg quarters, value pack; ad Nov 27-Dec 1; ad transcription, not seen on heb.com",
-      "bulk": []
-     }
-    },
-    "best": 0.79,
-    "worst": 3.49,
-    "save": 2.7,
-    "n": 3
-   },
-   {
-    "item": "chicken wings",
-    "basis": "lb",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 1.99,
-      "pack": "Weekend meat specials",
-      "bulk": []
-     },
-     "Prime Bazaar": {
-      "ppu": 3.49,
-      "pack": "Per lb; daily counter price",
-      "bulk": []
-     },
-     "Kroger": {
-      "ppu": 2.29,
-      "pack": "bone-in wings or boneless chicken breast $2.29/lb; ad Nov 27-Dec 1",
-      "bulk": []
-     }
-    },
-    "best": 1.99,
-    "worst": 3.49,
-    "save": 1.5,
-    "n": 3
-   },
-   {
-    "item": "ground beef, 80/20",
-    "basis": "lb",
-    "stores": {
-     "Prime Bazaar": {
-      "ppu": 5.99,
-      "pack": "1 lb; daily counter price",
-      "bulk": []
-     },
-     "H-E-B": {
-      "ppu": 4.98,
-      "pack": "100% Pure Ground Beef Chuck, 80% lean, Texas-size pack avg 4.5 lb ($22.41/pack)",
-      "bulk": []
-     },
-     "Kroger": {
-      "ppu": 4.99,
-      "pack": "80% lean ground beef, 1-lb roll; ad Nov 27-Dec 1",
-      "bulk": []
-     }
-    },
-    "best": 4.98,
-    "worst": 5.99,
-    "save": 1.01,
-    "n": 3
-   },
    {
     "item": "chicken tenders",
     "basis": "lb",
@@ -129,23 +57,43 @@
     "n": 2
    },
    {
-    "item": "chicken breast, boneless",
+    "item": "ground beef",
     "basis": "lb",
     "stores": {
-     "H-E-B": {
-      "ppu": 4.69,
-      "pack": "boneless chicken breasts, value pack avg 4.9 lb ($22.98/pack)",
+     "Prime Bazaar": {
+      "ppu": 5.99,
+      "pack": "Fresh Zabiha Halal ground beef 80/20, 1 lb",
       "bulk": []
      },
-     "Kroger": {
-      "ppu": 2.29,
-      "pack": "boneless chicken breast or bone-in wings $2.29/lb; ad Nov 27-Dec 1",
+     "The Meat Grinder Market": {
+      "ppu": 2.99,
+      "pack": "Was $4.99/lb, limit 2 trays per person; spoken in reel DggN-rsh7Ph [23.5-26.8]",
       "bulk": []
      }
     },
-    "best": 2.29,
-    "worst": 4.69,
-    "save": 2.4,
+    "best": 2.99,
+    "worst": 5.99,
+    "save": 3.0,
+    "n": 2
+   },
+   {
+    "item": "chicken drumsticks",
+    "basis": "lb",
+    "stores": {
+     "World Food Warehouse": {
+      "ppu": 0.79,
+      "pack": "Mon-Thu meat special",
+      "bulk": []
+     },
+     "Prime Bazaar": {
+      "ppu": 3.49,
+      "pack": "Fresh Zabiha chicken drumstick, per lb",
+      "bulk": []
+     }
+    },
+    "best": 0.79,
+    "worst": 3.49,
+    "save": 2.7,
     "n": 2
    },
    {
@@ -189,23 +137,23 @@
     "n": 2
    },
    {
-    "item": "turkey, frozen whole",
+    "item": "chicken wings",
     "basis": "lb",
     "stores": {
-     "Walmart": {
-      "ppu": 0.97,
-      "pack": "Holiday Meal Basket national announcement through Dec 24, NOT a Hwy 6 weekly ad; UNVERIFIED for this store",
+     "World Food Warehouse": {
+      "ppu": 1.99,
+      "pack": "Weekend meat specials",
       "bulk": []
      },
-     "H-E-B": {
-      "ppu": 1.98,
-      "pack": "frozen whole young turkey 20-24 lb; ad ends Dec 1",
+     "Prime Bazaar": {
+      "ppu": 3.49,
+      "pack": "Per lb; daily counter price",
       "bulk": []
      }
     },
-    "best": 0.97,
-    "worst": 1.98,
-    "save": 1.01,
+    "best": 1.99,
+    "worst": 3.49,
+    "save": 1.5,
     "n": 2
    },
    {
@@ -229,43 +177,43 @@
     "n": 2
    },
    {
-    "item": "ground beef, 73%",
+    "item": "ground beef, 80/20, 3 lb roll",
     "basis": "lb",
     "stores": {
-     "Aldi": {
-      "ppu": 4.29,
-      "pack": "5 lb pack, usual price",
+     "Kroger": {
+      "ppu": 5.99,
+      "pack": "Ad Dec 2-8; $5.99/lb",
       "bulk": []
      },
      "Walmart": {
-      "ppu": 4.99,
-      "pack": "wyb a 5 lb roll; APNL local-Walmart regular price, NOT the Sugar Land Hwy 6 store",
+      "ppu": 5.48,
+      "pack": "walmart.com online price Dec 4; $5.48/lb; varies by store, spot-check in app",
       "bulk": []
      }
     },
-    "best": 4.29,
-    "worst": 4.99,
-    "save": 0.7,
+    "best": 5.48,
+    "worst": 5.99,
+    "save": 0.51,
     "n": 2
    },
    {
-    "item": "turkey, Butterball whole",
+    "item": "ground beef, 80/20",
     "basis": "lb",
     "stores": {
-     "H-E-B": {
-      "ppu": 0.97,
-      "pack": "frozen whole young turkey 20-24 lb, sale, limit 1; ad ends Dec 1",
+     "Prime Bazaar": {
+      "ppu": 5.29,
+      "pack": "daily counter price; per lb, 1 lb pack",
       "bulk": []
      },
-     "Aldi": {
-      "ppu": 0.79,
-      "pack": "frozen Butterball turkey; single source \u2014 last week regional prices conflicted ($0.79/$0.99/$1.27)",
+     "H-E-B": {
+      "ppu": 4.98,
+      "pack": "100% Pure Ground Beef Chuck, 80% lean, Texas-size pack avg 4.5 lb ($22.41/pack)",
       "bulk": []
      }
     },
-    "best": 0.79,
-    "worst": 0.97,
-    "save": 0.18,
+    "best": 4.98,
+    "worst": 5.29,
+    "save": 0.31,
     "n": 2
    },
    {
@@ -304,6 +252,21 @@
     "n": 1
    },
    {
+    "item": "beef NY strip steak, 8 oz",
+    "basis": "each",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 11.99,
+      "pack": "daily counter price; 8 oz steak",
+      "bulk": []
+     }
+    },
+    "best": 11.99,
+    "worst": 11.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "beef bacon, 12 oz",
     "basis": "each",
     "stores": {
@@ -315,6 +278,21 @@
     },
     "best": 10.99,
     "worst": 10.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "beef breakfast strips, 5 lb",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 11.2,
+      "pack": "daily counter price; 5 lb pack \u2014 $11.20/lb",
+      "bulk": []
+     }
+    },
+    "best": 11.2,
+    "worst": 11.2,
     "save": 0.0,
     "n": 1
    },
@@ -349,17 +327,32 @@
     "n": 1
    },
    {
+    "item": "beef brisket point, trimmed, USDA Select",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 6.99,
+      "pack": "heb.com sale price Dec 4; avg 2.85 lb",
+      "bulk": []
+     }
+    },
+    "best": 6.99,
+    "worst": 6.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "beef brisket, 10 lb",
     "basis": "lb",
     "stores": {
      "Prime Bazaar": {
-      "ppu": 6.2,
-      "pack": "10 lb pack \u2014 $6.20/lb",
+      "ppu": 6.0,
+      "pack": "daily counter price; 10 lb pack \u2014 $6.00/lb; DOWN from $61.99 on Nov 30",
       "bulk": []
      }
     },
-    "best": 6.2,
-    "worst": 6.2,
+    "best": 6.0,
+    "worst": 6.0,
     "save": 0.0,
     "n": 1
    },
@@ -409,6 +402,21 @@
     "n": 1
    },
    {
+    "item": "beef eye of round roast, USDA Select",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 6.99,
+      "pack": "heb.com sale price Dec 4; avg 2.5 lb",
+      "bulk": []
+     }
+    },
+    "best": 6.99,
+    "worst": 6.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "beef feet, cut up",
     "basis": "lb",
     "stores": {
@@ -424,17 +432,17 @@
     "n": 1
    },
    {
-    "item": "beef franks, Nathan's, 11-12 oz",
+    "item": "beef filet mignon, 8 oz",
     "basis": "each",
     "stores": {
-     "Kroger": {
-      "ppu": 4.99,
-      "pack": "11-12 oz; ad Nov 27-Dec 1",
+     "Prime Bazaar": {
+      "ppu": 12.49,
+      "pack": "daily counter price; 8 oz steak",
       "bulk": []
      }
     },
-    "best": 4.99,
-    "worst": 4.99,
+    "best": 12.49,
+    "worst": 12.49,
     "save": 0.0,
     "n": 1
    },
@@ -469,6 +477,36 @@
     "n": 1
    },
    {
+    "item": "beef peeled knuckle, 10 lb",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 6.0,
+      "pack": "daily counter price; 10 lb pack, as-is \u2014 $6.00/lb",
+      "bulk": []
+     }
+    },
+    "best": 6.0,
+    "worst": 6.0,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "beef pepperoni, 8 oz",
+    "basis": "each",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 7.99,
+      "pack": "daily counter price; 8 oz pack",
+      "bulk": []
+     }
+    },
+    "best": 7.99,
+    "worst": 7.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "beef pepperoni, 8 oz pack",
     "basis": "each",
     "stores": {
@@ -480,6 +518,51 @@
     },
     "best": 7.99,
     "worst": 7.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "beef ribeye, boneless, 10 lb",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 13.0,
+      "pack": "daily counter price; 10 lb pack \u2014 $13.00/lb",
+      "bulk": []
+     }
+    },
+    "best": 13.0,
+    "worst": 13.0,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "beef ribeye, boneless, 16 oz",
+    "basis": "each",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 17.99,
+      "pack": "daily counter price; 16 oz steak",
+      "bulk": []
+     }
+    },
+    "best": 17.99,
+    "worst": 17.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "beef ribeye, boneless, 8 oz",
+    "basis": "each",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 10.99,
+      "pack": "daily counter price; 8 oz steak",
+      "bulk": []
+     }
+    },
+    "best": 10.99,
+    "worst": 10.99,
     "save": 0.0,
     "n": 1
    },
@@ -514,17 +597,77 @@
     "n": 1
    },
    {
-    "item": "beef shaved steak 14 oz",
-    "basis": "each",
+    "item": "beef shank, boneless, 15 lb, as-is",
+    "basis": "lb",
     "stores": {
-     "Kroger": {
-      "ppu": 7.99,
-      "pack": "14 oz; $1 digital coupon brings it to $6.99; ad Nov 27-Dec 1",
+     "Prime Bazaar": {
+      "ppu": 6.33,
+      "pack": "daily counter price; 15 lb, as-is \u2014 $6.33/lb",
       "bulk": []
      }
     },
-    "best": 7.99,
-    "worst": 7.99,
+    "best": 6.33,
+    "worst": 6.33,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "beef shank, boneless, 15 lb, custom cut",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 7.13,
+      "pack": "daily counter price; 15 lb, custom cut \u2014 $7.13/lb",
+      "bulk": []
+     }
+    },
+    "best": 7.13,
+    "worst": 7.13,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "beef shank, with bone",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 6.99,
+      "pack": "daily counter price; per lb, with bone",
+      "bulk": []
+     }
+    },
+    "best": 6.99,
+    "worst": 6.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "beef shoulder roast",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 4.99,
+      "pack": "Ad price Dec 2-8, USDA Select; confirmed on heb.com sale page",
+      "bulk": []
+     }
+    },
+    "best": 4.99,
+    "worst": 4.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "beef shoulder steaks, boneless, thin cut, value pack",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 6.69,
+      "pack": "heb.com sale price Dec 4; USDA Select, avg 1.56 lb",
+      "bulk": []
+     }
+    },
+    "best": 6.69,
+    "worst": 6.69,
     "save": 0.0,
     "n": 1
    },
@@ -570,6 +713,21 @@
     },
     "best": 7.49,
     "worst": 7.49,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "beef stew, 20 lb",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 6.0,
+      "pack": "daily counter price; 20 lb pack \u2014 $6.00/lb",
+      "bulk": []
+     }
+    },
+    "best": 6.0,
+    "worst": 6.0,
     "save": 0.0,
     "n": 1
    },
@@ -664,6 +822,21 @@
     "n": 1
    },
    {
+    "item": "beef, qurbani-style",
+    "basis": "lb",
+    "stores": {
+     "Al Aqsa Bangla Bazaar": {
+      "ppu": 5.49,
+      "pack": "Minimum 10 lb; shoulder, leg & cena meat, liver, heart, tongue, paya; Sat & Sun Dec 5-6",
+      "bulk": []
+     }
+    },
+    "best": 5.49,
+    "worst": 5.49,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "boneless chicken thigh",
     "basis": "lb",
     "stores": {
@@ -739,6 +912,36 @@
     "n": 1
    },
    {
+    "item": "chicken breast cubes, 40 lb box",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 2.82,
+      "pack": "daily counter price; 40 lb box \u2014 $2.82/lb",
+      "bulk": []
+     }
+    },
+    "best": 2.82,
+    "worst": 2.82,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken breast, 10 lb box, custom cut",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 3.0,
+      "pack": "daily counter price; 10 lb box, custom cut \u2014 $3.00/lb",
+      "bulk": []
+     }
+    },
+    "best": 3.0,
+    "worst": 3.0,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "chicken breast, 40 lb box, as-is",
     "basis": "lb",
     "stores": {
@@ -769,17 +972,32 @@
     "n": 1
    },
    {
-    "item": "chicken breast, boneless skinless",
+    "item": "chicken breast, boneless",
     "basis": "lb",
     "stores": {
      "H-E-B": {
-      "ppu": 2.99,
-      "pack": "boneless skinless chicken breasts; ad Nov 27-Dec 1; ad transcription, not seen on heb.com",
+      "ppu": 4.69,
+      "pack": "boneless chicken breasts, value pack avg 4.9 lb ($22.98/pack)",
       "bulk": []
      }
     },
-    "best": 2.99,
-    "worst": 2.99,
+    "best": 4.69,
+    "worst": 4.69,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken breast, boneless, Heritage Farm",
+    "basis": "lb",
+    "stores": {
+     "Kroger": {
+      "ppu": 2.29,
+      "pack": "Ad Dec 2-8; or bone-in wings same price",
+      "bulk": []
+     }
+    },
+    "best": 2.29,
+    "worst": 2.29,
     "save": 0.0,
     "n": 1
    },
@@ -799,17 +1017,62 @@
     "n": 1
    },
    {
-    "item": "chicken breast, family pack",
+    "item": "chicken breasts, boneless skinless, Freshness Guaranteed",
     "basis": "lb",
     "stores": {
-     "Aldi": {
-      "ppu": 1.99,
-      "pack": "family pack; ad Nov 25-Dec 1; single source, regional (not Texas-verified)",
+     "Walmart": {
+      "ppu": 1.89,
+      "pack": "walmart.com online price Dec 4; rollback, was $12.85 tray; avg price; varies by store, spot-check in app",
       "bulk": []
      }
     },
-    "best": 1.99,
-    "worst": 1.99,
+    "best": 1.89,
+    "worst": 1.89,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken breasts, boneless skinless, Great Value, 3 lb frozen",
+    "basis": "lb",
+    "stores": {
+     "Walmart": {
+      "ppu": 3.28,
+      "pack": "walmart.com online price Dec 4; $3.28/lb; varies by store, spot-check in app",
+      "bulk": []
+     }
+    },
+    "best": 3.28,
+    "worst": 3.28,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken breasts, boneless skinless, Hill Country Fare",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 2.99,
+      "pack": "heb.com list price Dec 4; avg 3.15 lb",
+      "bulk": []
+     }
+    },
+    "best": 2.99,
+    "worst": 2.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken breasts, boneless skinless, Tyson",
+    "basis": "lb",
+    "stores": {
+     "Walmart": {
+      "ppu": 3.77,
+      "pack": "walmart.com online price Dec 4; avg price; varies by store, spot-check in app",
+      "bulk": []
+     }
+    },
+    "best": 3.77,
+    "worst": 3.77,
     "save": 0.0,
     "n": 1
    },
@@ -825,6 +1088,111 @@
     },
     "best": 1.77,
     "worst": 1.77,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken drumsticks, Freshness Guaranteed, 5 lb bag",
+    "basis": "lb",
+    "stores": {
+     "Walmart": {
+      "ppu": 1.19,
+      "pack": "walmart.com online price Dec 4; $1.19/lb; varies by store, spot-check in app",
+      "bulk": []
+     }
+    },
+    "best": 1.19,
+    "worst": 1.19,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken drumsticks, Great Value, 4 lb frozen",
+    "basis": "lb",
+    "stores": {
+     "Walmart": {
+      "ppu": 1.21,
+      "pack": "walmart.com online price Dec 4; $1.21/lb; varies by store, spot-check in app",
+      "bulk": []
+     }
+    },
+    "best": 1.21,
+    "worst": 1.21,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken drumsticks, H-E-B Natural",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 2.07,
+      "pack": "heb.com list price Dec 4; avg 1.84 lb",
+      "bulk": []
+     }
+    },
+    "best": 2.07,
+    "worst": 2.07,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken drumsticks, Hill Country Fare, 10 lb bag",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 0.9,
+      "pack": "heb.com list price Dec 4; $0.90/lb",
+      "bulk": []
+     }
+    },
+    "best": 0.9,
+    "worst": 0.9,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken drumsticks, Hill Country Fare, value pack",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 0.99,
+      "pack": "heb.com list price Dec 4, on sale; value pack avg 4.2 lb",
+      "bulk": []
+     }
+    },
+    "best": 0.99,
+    "worst": 0.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken drumsticks, Tyson, 10 lb bag",
+    "basis": "lb",
+    "stores": {
+     "Walmart": {
+      "ppu": 0.98,
+      "pack": "walmart.com online price Dec 4; $0.98/lb; varies by store, spot-check in app",
+      "bulk": []
+     }
+    },
+    "best": 0.98,
+    "worst": 0.98,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken drumsticks, Tyson, family pack",
+    "basis": "lb",
+    "stores": {
+     "Walmart": {
+      "ppu": 1.54,
+      "pack": "walmart.com online price Dec 4; avg price, 3.5-6.0 lb; varies by store, spot-check in app",
+      "bulk": []
+     }
+    },
+    "best": 1.54,
+    "worst": 1.54,
     "save": 0.0,
     "n": 1
    },
@@ -953,12 +1321,57 @@
     "stores": {
      "Prime Bazaar": {
       "ppu": 1.0,
-      "pack": "40 lb box, custom cut \u2014 $1.00/lb; UP from $29.99 on Nov 20",
+      "pack": "daily counter price; 40 lb box, custom cut \u2014 $1.00/lb",
       "bulk": []
      }
     },
     "best": 1.0,
     "worst": 1.0,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken leg quarters, Country Pride, 10 lb bag",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 0.6,
+      "pack": "heb.com list price Dec 4; $0.60/lb",
+      "bulk": []
+     }
+    },
+    "best": 0.6,
+    "worst": 0.6,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken leg quarters, Hill Country Fare",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 1.27,
+      "pack": "heb.com list price Dec 4; avg 3.9 lb",
+      "bulk": []
+     }
+    },
+    "best": 1.27,
+    "worst": 1.27,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken leg quarters, Tyson, 10 lb",
+    "basis": "lb",
+    "stores": {
+     "Walmart": {
+      "ppu": 0.86,
+      "pack": "walmart.com online price Dec 4; $0.86/lb; varies by store, spot-check in app",
+      "bulk": []
+     }
+    },
+    "best": 0.86,
+    "worst": 0.86,
     "save": 0.0,
     "n": 1
    },
@@ -989,21 +1402,6 @@
     },
     "best": 2.69,
     "worst": 2.69,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "chicken leg quarters, seasoned value pack",
-    "basis": "lb",
-    "stores": {
-     "H-E-B": {
-      "ppu": 0.99,
-      "pack": "BBQ seasoned leg quarters or drumsticks, value pack; ad Nov 27-Dec 1; ad transcription, not seen on heb.com",
-      "bulk": []
-     }
-    },
-    "best": 0.99,
-    "worst": 0.99,
     "save": 0.0,
     "n": 1
    },
@@ -1068,12 +1466,57 @@
     "n": 1
    },
    {
+    "item": "chicken tender",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 5.99,
+      "pack": "daily counter price; per lb",
+      "bulk": []
+     }
+    },
+    "best": 5.99,
+    "worst": 5.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken tender, 40 lb box, custom cut",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 2.5,
+      "pack": "daily counter price; 40 lb box, custom cut \u2014 $2.50/lb",
+      "bulk": []
+     }
+    },
+    "best": 2.5,
+    "worst": 2.5,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken tenderloins",
+    "basis": "lb",
+    "stores": {
+     "Aldi": {
+      "ppu": 1.49,
+      "pack": "Ad Dec 2-8; per apretty's store ad, not in national transcription",
+      "bulk": []
+     }
+    },
+    "best": 1.49,
+    "worst": 1.49,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "chicken tenders, 40 lb box",
     "basis": "lb",
     "stores": {
      "Prime Bazaar": {
       "ppu": 1.75,
-      "pack": "40 lb box; $1.75/lb; daily counter price",
+      "pack": "daily counter price; 40 lb box \u2014 $1.75/lb",
       "bulk": []
      }
     },
@@ -1098,6 +1541,111 @@
     "n": 1
    },
    {
+    "item": "chicken thigh, boneless",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 5.99,
+      "pack": "daily counter price; per lb, boneless",
+      "bulk": []
+     }
+    },
+    "best": 5.99,
+    "worst": 5.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken thigh, boneless, 10 lb box, custom cut",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 3.0,
+      "pack": "daily counter price; 10 lb box, custom cut \u2014 $3.00/lb",
+      "bulk": []
+     }
+    },
+    "best": 3.0,
+    "worst": 3.0,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken thigh, boneless, 40 lb box",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 2.0,
+      "pack": "daily counter price; 40 lb box \u2014 $2.00/lb",
+      "bulk": []
+     }
+    },
+    "best": 2.0,
+    "worst": 2.0,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken thigh, boneless, 40 lb box, custom cut",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 2.57,
+      "pack": "daily counter price; 40 lb box, custom cut \u2014 $2.57/lb",
+      "bulk": []
+     }
+    },
+    "best": 2.57,
+    "worst": 2.57,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken thighs, Tyson, family pack",
+    "basis": "lb",
+    "stores": {
+     "Walmart": {
+      "ppu": 1.77,
+      "pack": "walmart.com online price Dec 4; avg price, 3.25-6.75 lb tray; varies by store, spot-check in app",
+      "bulk": []
+     }
+    },
+    "best": 1.77,
+    "worst": 1.77,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken thighs, bone-in skin-on, H-E-B Natural",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 1.99,
+      "pack": "heb.com list price Dec 4; avg 2.15 lb",
+      "bulk": []
+     }
+    },
+    "best": 1.99,
+    "worst": 1.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken thighs, bone-in skin-on, Hill Country Fare, value pack",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 1.77,
+      "pack": "heb.com list price Dec 4; avg 5.18 lb",
+      "bulk": []
+     }
+    },
+    "best": 1.77,
+    "worst": 1.77,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "chicken thighs, boneless",
     "basis": "lb",
     "stores": {
@@ -1113,17 +1661,92 @@
     "n": 1
    },
    {
+    "item": "chicken thighs, boneless skinless, family pack",
+    "basis": "lb",
+    "stores": {
+     "Aldi": {
+      "ppu": 2.29,
+      "pack": "Ad Dec 2-8; antibiotic free, family pack",
+      "bulk": []
+     }
+    },
+    "best": 2.29,
+    "worst": 2.29,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken wings, 40 oz",
+    "basis": "each",
+    "stores": {
+     "Aldi": {
+      "ppu": 4.99,
+      "pack": "Ad Dec 2-8; per passionatepennypincher",
+      "bulk": []
+     }
+    },
+    "best": 4.99,
+    "worst": 4.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken wings, bone-in, Heritage Farm",
+    "basis": "lb",
+    "stores": {
+     "Kroger": {
+      "ppu": 2.29,
+      "pack": "Ad Dec 2-8; or boneless chicken breast same price",
+      "bulk": []
+     }
+    },
+    "best": 2.29,
+    "worst": 2.29,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "chicken wings, party, 40 lb box",
     "basis": "lb",
     "stores": {
      "Prime Bazaar": {
-      "ppu": 2.12,
-      "pack": "40 lb box, party wings; $2.12/lb; daily counter price",
+      "ppu": 1.87,
+      "pack": "daily counter price; 40 lb box \u2014 $1.87/lb; DOWN from $84.99 on Nov 30",
       "bulk": []
      }
     },
-    "best": 2.12,
-    "worst": 2.12,
+    "best": 1.87,
+    "worst": 1.87,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken, Just Bare frozen, 19.2-24 oz",
+    "basis": "each",
+    "stores": {
+     "Kroger": {
+      "ppu": 9.99,
+      "pack": "Ad Dec 2-8, with coupon: $1 Super Saver digital, shelf $10.99",
+      "bulk": []
+     }
+    },
+    "best": 9.99,
+    "worst": 9.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken, deli fried/baked, 8-piece",
+    "basis": "each",
+    "stores": {
+     "Kroger": {
+      "ppu": 8.99,
+      "pack": "Ad Dec 2-8; 2 breasts, 2 thighs, 2 wings, 2 drumsticks",
+      "bulk": []
+     }
+    },
+    "best": 8.99,
+    "worst": 8.99,
     "save": 0.0,
     "n": 1
    },
@@ -1139,6 +1762,111 @@
     },
     "best": 4.99,
     "worst": 4.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken, rotisserie, Freshness Guaranteed, 2.25 lb",
+    "basis": "each",
+    "stores": {
+     "Walmart": {
+      "ppu": 5.97,
+      "pack": "walmart.com online price Dec 4; $2.65/lb; varies by store, spot-check in app",
+      "bulk": []
+     }
+    },
+    "best": 5.97,
+    "worst": 5.97,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken, whole with giblets, Hill Country Fare",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 1.46,
+      "pack": "heb.com list price Dec 4; avg 5.55 lb",
+      "bulk": []
+     }
+    },
+    "best": 1.46,
+    "worst": 1.46,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken, whole with giblets, Perdue",
+    "basis": "lb",
+    "stores": {
+     "Walmart": {
+      "ppu": 1.64,
+      "pack": "walmart.com online price Dec 4; avg price, 3.5-7.6 lb bag; varies by store, spot-check in app",
+      "bulk": []
+     }
+    },
+    "best": 1.64,
+    "worst": 1.64,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken, whole with giblets, Perdue, twin pack",
+    "basis": "lb",
+    "stores": {
+     "Walmart": {
+      "ppu": 1.32,
+      "pack": "walmart.com online price Dec 4; avg price, 7.5-14.4 lb twin pack; varies by store, spot-check in app",
+      "bulk": []
+     }
+    },
+    "best": 1.32,
+    "worst": 1.32,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken, whole, H-E-B Natural",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 1.87,
+      "pack": "heb.com list price Dec 4; avg 5.3 lb",
+      "bulk": []
+     }
+    },
+    "best": 1.87,
+    "worst": 1.87,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken, whole, Heritage Farm, bone-in",
+    "basis": "lb",
+    "stores": {
+     "Kroger": {
+      "ppu": 1.29,
+      "pack": "Ad Dec 2-8",
+      "bulk": []
+     }
+    },
+    "best": 1.29,
+    "worst": 1.29,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken, whole, Tyson",
+    "basis": "lb",
+    "stores": {
+     "Walmart": {
+      "ppu": 1.46,
+      "pack": "walmart.com online price Dec 4; avg price, 3.5-8.5 lb; varies by store, spot-check in app",
+      "bulk": []
+     }
+    },
+    "best": 1.46,
+    "worst": 1.46,
     "save": 0.0,
     "n": 1
    },
@@ -1312,13 +2040,13 @@
     "basis": "lb",
     "stores": {
      "Prime Bazaar": {
-      "ppu": 10.99,
-      "pack": "Skinless, per lb; daily counter price",
+      "ppu": 6.99,
+      "pack": "daily counter price; per lb, skinless trotters; DOWN from $10.99 on Nov 30",
       "bulk": []
      }
     },
-    "best": 10.99,
-    "worst": 10.99,
+    "best": 6.99,
+    "worst": 6.99,
     "save": 0.0,
     "n": 1
    },
@@ -1368,32 +2096,122 @@
     "n": 1
    },
    {
-    "item": "ground beef",
+    "item": "ground beef chuck, 80% lean, H-E-B, Texas-Size Pack",
     "basis": "lb",
     "stores": {
-     "Prime Bazaar": {
-      "ppu": 5.99,
-      "pack": "Fresh Zabiha Halal ground beef 80/20, 1 lb",
+     "H-E-B": {
+      "ppu": 4.69,
+      "pack": "heb.com list price Dec 4; Texas-Size Pack avg 4.5 lb",
       "bulk": []
      }
     },
-    "best": 5.99,
-    "worst": 5.99,
+    "best": 4.69,
+    "worst": 4.69,
     "save": 0.0,
     "n": 1
    },
    {
-    "item": "ground beef patties, 80% lean",
-    "basis": "lb",
+    "item": "ground beef patties, frozen, Kroger, 73% lean, 2 lb",
+    "basis": "each",
     "stores": {
      "Kroger": {
-      "ppu": 6.32,
-      "pack": "80% lean ground beef patties, 8 ct, 1.9-lb pack \u2014 $6.32/lb; ad Nov 27-Dec 1",
+      "ppu": 9.0,
+      "pack": "Ad Dec 2-8; $4.50/lb",
       "bulk": []
      }
     },
-    "best": 6.32,
-    "worst": 6.32,
+    "best": 9.0,
+    "worst": 9.0,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "ground beef, 73%",
+    "basis": "lb",
+    "stores": {
+     "Walmart": {
+      "ppu": 4.99,
+      "pack": "wyb a 5 lb roll; APNL local-Walmart regular price, NOT the Sugar Land Hwy 6 store",
+      "bulk": []
+     }
+    },
+    "best": 4.99,
+    "worst": 4.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "ground beef, 73% lean, Hill Country Fare, 3 lb",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 4.63,
+      "pack": "heb.com price-cut price Dec 4; $4.63/lb",
+      "bulk": []
+     }
+    },
+    "best": 4.63,
+    "worst": 4.63,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "ground beef, 73%, 5 lb chub",
+    "basis": "lb",
+    "stores": {
+     "Aldi": {
+      "ppu": 2.79,
+      "pack": "Ad Dec 2-8; $2.79/lb",
+      "bulk": []
+     }
+    },
+    "best": 2.79,
+    "worst": 2.79,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "ground beef, 73/27, 10 lb roll",
+    "basis": "lb",
+    "stores": {
+     "Walmart": {
+      "ppu": 3.89,
+      "pack": "walmart.com online price Dec 4; $3.89/lb, rollback was $44.44; varies by store, spot-check in app",
+      "bulk": []
+     }
+    },
+    "best": 3.89,
+    "worst": 3.89,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "ground beef, 73/27, 3 lb roll",
+    "basis": "lb",
+    "stores": {
+     "Walmart": {
+      "ppu": 4.81,
+      "pack": "walmart.com online price Dec 4; $4.81/lb; varies by store, spot-check in app",
+      "bulk": []
+     }
+    },
+    "best": 4.81,
+    "worst": 4.81,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "ground beef, 80/20, 1 lb tray",
+    "basis": "lb",
+    "stores": {
+     "Walmart": {
+      "ppu": 6.93,
+      "pack": "walmart.com online price Dec 4; varies by store, spot-check in app",
+      "bulk": []
+     }
+    },
+    "best": 6.93,
+    "worst": 6.93,
     "save": 0.0,
     "n": 1
    },
@@ -1402,13 +2220,43 @@
     "basis": "lb",
     "stores": {
      "Prime Bazaar": {
-      "ppu": 5.4,
-      "pack": "10 lb pack \u2014 $5.40/lb",
+      "ppu": 5.0,
+      "pack": "daily counter price; 10 lb pack \u2014 $5.00/lb; DOWN from $53.99 on Nov 30",
       "bulk": []
      }
     },
-    "best": 5.4,
-    "worst": 5.4,
+    "best": 5.0,
+    "worst": 5.0,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "ground beef, 80/20, 10 lb roll",
+    "basis": "lb",
+    "stores": {
+     "Walmart": {
+      "ppu": 4.94,
+      "pack": "walmart.com online price Dec 4; $4.94/lb, rollback; varies by store, spot-check in app",
+      "bulk": []
+     }
+    },
+    "best": 4.94,
+    "worst": 4.94,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "ground beef, 80/20, 5 lb roll",
+    "basis": "lb",
+    "stores": {
+     "Walmart": {
+      "ppu": 4.99,
+      "pack": "walmart.com online price Dec 4; $4.99/lb, rollback; varies by store, spot-check in app",
+      "bulk": []
+     }
+    },
+    "best": 4.99,
+    "worst": 4.99,
     "save": 0.0,
     "n": 1
    },
@@ -1424,6 +2272,111 @@
     },
     "best": 7.99,
     "worst": 7.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "ground beef, 90/10, 10 lb",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 6.5,
+      "pack": "daily counter price; 10 lb pack \u2014 $6.50/lb",
+      "bulk": []
+     }
+    },
+    "best": 6.5,
+    "worst": 6.5,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "ground beef, 93% lean, 1 lb roll",
+    "basis": "lb",
+    "stores": {
+     "Kroger": {
+      "ppu": 6.99,
+      "pack": "Ad Dec 2-8",
+      "bulk": []
+     }
+    },
+    "best": 6.99,
+    "worst": 6.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "ground beef, 93/7, 1 lb tray",
+    "basis": "lb",
+    "stores": {
+     "Walmart": {
+      "ppu": 7.97,
+      "pack": "walmart.com online price Dec 4; varies by store, spot-check in app",
+      "bulk": []
+     }
+    },
+    "best": 7.97,
+    "worst": 7.97,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "ground chicken breast, 10 lb",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 3.0,
+      "pack": "daily counter price; 10 lb pack \u2014 $3.00/lb",
+      "bulk": []
+     }
+    },
+    "best": 3.0,
+    "worst": 3.0,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "ground chicken breast, 40 lb",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 2.87,
+      "pack": "daily counter price; 40 lb box \u2014 $2.87/lb",
+      "bulk": []
+     }
+    },
+    "best": 2.87,
+    "worst": 2.87,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "ground chicken thigh, 10 lb",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 3.0,
+      "pack": "daily counter price; 10 lb pack \u2014 $3.00/lb",
+      "bulk": []
+     }
+    },
+    "best": 3.0,
+    "worst": 3.0,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "ground chicken thigh, 40 lb box",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 3.0,
+      "pack": "daily counter price; 40 lb box \u2014 $3.00/lb",
+      "bulk": []
+     }
+    },
+    "best": 3.0,
+    "worst": 3.0,
     "save": 0.0,
     "n": 1
    },
@@ -1698,17 +2651,17 @@
     "n": 1
    },
    {
-    "item": "turkey, whole fresh",
+    "item": "turkey, frozen whole",
     "basis": "lb",
     "stores": {
-     "H-E-B": {
-      "ppu": 2.49,
-      "pack": "fresh whole turkey 16+ lb; ad ends Dec 1",
+     "Walmart": {
+      "ppu": 0.97,
+      "pack": "Holiday Meal Basket national announcement through Dec 24, NOT a Hwy 6 weekly ad; UNVERIFIED for this store",
       "bulk": []
      }
     },
-    "best": 2.49,
-    "worst": 2.49,
+    "best": 0.97,
+    "worst": 0.97,
     "save": 0.0,
     "n": 1
    },
@@ -1728,32 +2681,17 @@
     "n": 1
    },
    {
-    "item": "turkey, whole, brined fresh",
-    "basis": "lb",
-    "stores": {
-     "H-E-B": {
-      "ppu": 2.29,
-      "pack": "brined fresh young turkey 10-16 lb; ad ends Dec 1",
-      "bulk": []
-     }
-    },
-    "best": 2.29,
-    "worst": 2.29,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "whole chicken, 10 lb",
+    "item": "whole chicken, 40 lb box, custom cut",
     "basis": "lb",
     "stores": {
      "Prime Bazaar": {
-      "ppu": 2.5,
-      "pack": "10 lb, cut your way \u2014 $2.50/lb",
+      "ppu": 2.07,
+      "pack": "daily counter price; 40 lb box, custom cut \u2014 $2.07/lb",
       "bulk": []
      }
     },
-    "best": 2.5,
-    "worst": 2.5,
+    "best": 2.07,
+    "worst": 2.07,
     "save": 0.0,
     "n": 1
    },
@@ -1823,114 +2761,34 @@
     "item": "potatoes, russet, 10 lb bag",
     "basis": "each",
     "stores": {
-     "Aldi": {
-      "ppu": 4.39,
-      "pack": "ad price; same page lists usual $4.95; ad Nov 25-Dec 1",
-      "bulk": []
-     },
      "Walmart": {
       "ppu": 6.67,
       "pack": "10 lb bag; APNL local-Walmart regular price, NOT Sugar Land",
       "bulk": []
-     }
-    },
-    "best": 4.39,
-    "worst": 6.67,
-    "save": 2.28,
-    "n": 2
-   },
-   {
-    "item": "mexican squash",
-    "basis": "lb",
-    "stores": {
-     "Hala Market": {
-      "ppu": 1.99,
-      "pack": "Weekend Sale, no end date printed",
-      "bulk": []
-     },
-     "World Food Warehouse": {
-      "ppu": 0.99,
-      "pack": "Black Weekend Produce Specials",
-      "bulk": []
-     }
-    },
-    "best": 0.99,
-    "worst": 1.99,
-    "save": 1.0,
-    "n": 2
-   },
-   {
-    "item": "persian cucumber",
-    "basis": "lb",
-    "stores": {
-     "Hala Market": {
-      "ppu": 1.89,
-      "pack": "Weekend Sale, no end date printed",
-      "bulk": []
-     },
-     "World Food Warehouse": {
-      "ppu": 0.89,
-      "pack": "Black Weekend Produce Specials",
-      "bulk": []
-     }
-    },
-    "best": 0.89,
-    "worst": 1.89,
-    "save": 1.0,
-    "n": 2
-   },
-   {
-    "item": "carrots, baby, 16 oz",
-    "basis": "each",
-    "stores": {
-     "H-E-B": {
-      "ppu": 1.47,
-      "pack": "or H-E-B mini seedless cucumbers 16 oz; ad Nov 27-Dec 1; ad transcription",
-      "bulk": []
      },
      "Aldi": {
-      "ppu": 0.99,
-      "pack": "16 oz; ad Nov 25-Dec 1; single source, regional",
+      "ppu": 4.95,
+      "pack": "Usual price per apretty, undated",
       "bulk": []
      }
     },
-    "best": 0.99,
-    "worst": 1.47,
-    "save": 0.48,
+    "best": 4.95,
+    "worst": 6.67,
+    "save": 1.72,
     "n": 2
    },
    {
-    "item": "cilantro",
+    "item": "Park & Pickup food distribution (by appointment)",
     "basis": "each",
     "stores": {
-     "World Food Warehouse": {
-      "ppu": 0.25,
-      "pack": "Black Weekend Produce Specials",
-      "bulk": []
-     },
-     "Big Basket Stafford": {
-      "ppu": 0.25,
-      "pack": "Weekly Sale, 4 for $1.00",
+     "Second Mile Mission Center": {
+      "ppu": 0.0,
+      "pack": "Park & Pickup grocery program at 1135 Highway 90A, Missouri City. Centre open Mon-Fri 10:00am-4:00pm. Pickup is by appointment (directories say every two weeks); no dated session is published on the site, so book through the link on secondmile.org or call first. UNVERIFIED: exact appointment slots in Dec 4-14.",
       "bulk": []
      }
     },
-    "best": 0.25,
-    "worst": 0.25,
-    "save": 0.0,
-    "n": 2
-   },
-   {
-    "item": "Italian eggplant",
-    "basis": "lb",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 1.49,
-      "pack": "Black Weekend Produce Specials",
-      "bulk": []
-     }
-    },
-    "best": 1.49,
-    "worst": 1.49,
+    "best": 0.0,
+    "worst": 0.0,
     "save": 0.0,
     "n": 1
    },
@@ -1938,9 +2796,9 @@
     "item": "beet",
     "basis": "lb",
     "stores": {
-     "Big Basket Stafford": {
+     "Big Basket": {
       "ppu": 0.49,
-      "pack": "Weekly Sale",
+      "pack": "Weekly Sale Dec 3-7",
       "bulk": []
      }
     },
@@ -1953,9 +2811,9 @@
     "item": "carrot bags, 1 lb",
     "basis": "each",
     "stores": {
-     "Big Basket Stafford": {
+     "Big Basket": {
       "ppu": 0.5,
-      "pack": "Weekly Sale, 2 for $1.00, 1 lb bags",
+      "pack": "Weekly Sale Dec 3-7, 2 for $1.00, 1 lb bags",
       "bulk": []
      }
     },
@@ -1965,17 +2823,17 @@
     "n": 1
    },
    {
-    "item": "carrots, jumbo",
-    "basis": "lb",
+    "item": "carrots, baby, organic, 2 lb",
+    "basis": "each",
     "stores": {
-     "World Food Warehouse": {
-      "ppu": 0.49,
-      "pack": "Black Weekend Produce Specials",
+     "H-E-B": {
+      "ppu": 2.97,
+      "pack": "Ad Dec 2-8; H-E-B Organics, Texas-Size Pack",
       "bulk": []
      }
     },
-    "best": 0.49,
-    "worst": 0.49,
+    "best": 2.97,
+    "worst": 2.97,
     "save": 0.0,
     "n": 1
    },
@@ -1985,12 +2843,42 @@
     "stores": {
      "H-E-B": {
       "ppu": 6.97,
-      "pack": "Texas catfish fillets; ad Nov 27-Dec 1; ad transcription, not seen on heb.com",
+      "pack": "Ad Dec 2-8; Texas catfish fillets, responsibly farmed, save up to $1.30/lb",
       "bulk": []
      }
     },
     "best": 6.97,
     "worst": 6.97,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "cilantro",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 0.25,
+      "pack": "Weekly Sale Dec 3-7, 4 for $1.00",
+      "bulk": []
+     }
+    },
+    "best": 0.25,
+    "worst": 0.25,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "client-choice food distribution (appointment, must pre-qualify)",
+    "basis": "each",
+    "stores": {
+     "Mamie George Community Center": {
+      "ppu": 0.0,
+      "pack": "Mon Dec 7, 12:00-2:30pm; Tue Dec 8 and Wed Dec 9, 9:00am-2:30pm. 1111 Collins Road, Richmond. Shop for own groceries by appointment; must pre-qualify. Monthly Community Food Fair is Sat Dec 19, 9:30am-12:00pm \u2014 outside this window, confirmed (NOT Dec 12).",
+      "bulk": []
+     }
+    },
+    "best": 0.0,
+    "worst": 0.0,
     "save": 0.0,
     "n": 1
    },
@@ -2013,14 +2901,44 @@
     "item": "dudhi, regular",
     "basis": "lb",
     "stores": {
-     "Big Basket Stafford": {
-      "ppu": 0.89,
-      "pack": "Weekly Sale",
+     "Big Basket": {
+      "ppu": 0.5,
+      "pack": "Weekly Sale Dec 3-7",
       "bulk": []
      }
     },
-    "best": 0.89,
-    "worst": 0.89,
+    "best": 0.5,
+    "worst": 0.5,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "food pantry distribution (registered clients, by appointment)",
+    "basis": "each",
+    "stores": {
+     "ICNA Relief Halal Food Pantry": {
+      "ppu": 0.0,
+      "pack": "5645 Hillcroft Ave, Suite 405, Houston 77036. Halal pantry, registered clients only, visits by appointment; new visitors may ask about an emergency food basket when resources allow. UNVERIFIED: ICNA Relief's own site showed no Houston pantry hours this run. A third-party directory listing last checked Oct 9, 2026 gave Tue-Fri 4:00-6:00pm and Sat 12:00-2:00pm by appointment \u2014 stale, do not treat as current. Call-first / register first.",
+      "bulk": []
+     }
+    },
+    "best": 0.0,
+    "worst": 0.0,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "ginger, organic",
+    "basis": "lb",
+    "stores": {
+     "Big Basket": {
+      "ppu": 1.49,
+      "pack": "Weekly Sale Dec 3-7, organic ginger",
+      "bulk": []
+     }
+    },
+    "best": 1.49,
+    "worst": 1.49,
     "save": 0.0,
     "n": 1
    },
@@ -2070,17 +2988,17 @@
     "n": 1
    },
    {
-    "item": "long opo squash",
-    "basis": "lb",
+    "item": "maggi sauce, no onion no garlic",
+    "basis": "each",
     "stores": {
-     "World Food Warehouse": {
-      "ppu": 0.79,
-      "pack": "Black Weekend Produce Specials",
+     "Big Basket": {
+      "ppu": 3.99,
+      "pack": "Weekly Sale Dec 3-14, 1 kg",
       "bulk": []
      }
     },
-    "best": 0.79,
-    "worst": 0.79,
+    "best": 3.99,
+    "worst": 3.99,
     "save": 0.0,
     "n": 1
    },
@@ -2100,12 +3018,12 @@
     "n": 1
    },
    {
-    "item": "mandarins, 3 lb bag",
+    "item": "mandarins, California, 3 lb bag",
     "basis": "each",
     "stores": {
      "Aldi": {
       "ppu": 2.69,
-      "pack": "3 lb bag; ad Nov 25-Dec 1; single source, regional",
+      "pack": "Ad Dec 2-8",
       "bulk": []
      }
     },
@@ -2115,12 +3033,87 @@
     "n": 1
    },
    {
-    "item": "okra",
+    "item": "mandarins, seedless, 5 lb bag",
+    "basis": "each",
+    "stores": {
+     "Kroger": {
+      "ppu": 4.99,
+      "pack": "Ad Dec 2-8; Halos per iHeartKroger, Adorbs per Southern Savers",
+      "bulk": []
+     }
+    },
+    "best": 4.99,
+    "worst": 4.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "mexican squash",
     "basis": "lb",
     "stores": {
-     "Big Basket Stafford": {
+     "Hala Market": {
+      "ppu": 1.99,
+      "pack": "Weekend Sale, no end date printed",
+      "bulk": []
+     }
+    },
+    "best": 1.99,
+    "worst": 1.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "naan, garlic",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 5.99,
+      "pack": "Weekly Sale Dec 3-14, Frozen (FP), per pack",
+      "bulk": []
+     }
+    },
+    "best": 5.99,
+    "worst": 5.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "onion, yellow",
+    "basis": "lb",
+    "stores": {
+     "Big Basket": {
+      "ppu": 0.39,
+      "pack": "Weekly Sale Dec 3-7, loose",
+      "bulk": []
+     }
+    },
+    "best": 0.39,
+    "worst": 0.39,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "persian cucumber",
+    "basis": "lb",
+    "stores": {
+     "Hala Market": {
+      "ppu": 1.89,
+      "pack": "Weekend Sale, no end date printed",
+      "bulk": []
+     }
+    },
+    "best": 1.89,
+    "worst": 1.89,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "plum tomatoes",
+    "basis": "lb",
+    "stores": {
+     "Big Basket": {
       "ppu": 1.49,
-      "pack": "Weekly Sale",
+      "pack": "Weekly Sale Dec 3-7, Roma tomato",
       "bulk": []
      }
     },
@@ -2130,17 +3123,17 @@
     "n": 1
    },
    {
-    "item": "plum tomatoes",
-    "basis": "lb",
+    "item": "potatoes, russet, 5 lb bag",
+    "basis": "each",
     "stores": {
-     "Big Basket Stafford": {
-      "ppu": 1.49,
-      "pack": "Weekly Sale",
+     "H-E-B": {
+      "ppu": 1.97,
+      "pack": "Ad Dec 2-8; H-E-B Texas Roots, 5 lb bag, less than 40c/lb",
       "bulk": []
      }
     },
-    "best": 1.49,
-    "worst": 1.49,
+    "best": 1.97,
+    "worst": 1.97,
     "save": 0.0,
     "n": 1
    },
@@ -2163,14 +3156,29 @@
     "item": "red onion",
     "basis": "lb",
     "stores": {
-     "World Food Warehouse": {
-      "ppu": 0.59,
-      "pack": "Black Weekend Produce Specials",
+     "Big Basket": {
+      "ppu": 0.69,
+      "pack": "Weekly Sale Dec 3-7, loose",
       "bulk": []
      }
     },
-    "best": 0.59,
-    "worst": 0.59,
+    "best": 0.69,
+    "worst": 0.69,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "red potato",
+    "basis": "lb",
+    "stores": {
+     "Big Basket": {
+      "ppu": 0.79,
+      "pack": "Weekly Sale Dec 3-7, loose",
+      "bulk": []
+     }
+    },
+    "best": 0.79,
+    "worst": 0.79,
     "save": 0.0,
     "n": 1
    },
@@ -2178,9 +3186,9 @@
     "item": "small green chillies",
     "basis": "lb",
     "stores": {
-     "Big Basket Stafford": {
+     "Big Basket": {
       "ppu": 1.49,
-      "pack": "Weekly Sale",
+      "pack": "Weekly Sale Dec 3-7, small chilli",
       "bulk": []
      }
     },
@@ -2205,17 +3213,17 @@
     "n": 1
    },
    {
-    "item": "sweet potatoes",
+    "item": "squash, butternut or spaghetti",
     "basis": "lb",
     "stores": {
-     "Kroger": {
-      "ppu": 0.49,
-      "pack": "single source this week (Southern Savers); last week a second source listed $0.25/lb",
+     "Aldi": {
+      "ppu": 0.89,
+      "pack": "Ad Dec 2-8",
       "bulk": []
      }
     },
-    "best": 0.49,
-    "worst": 0.49,
+    "best": 0.89,
+    "worst": 0.89,
     "save": 0.0,
     "n": 1
    },
@@ -2265,21 +3273,6 @@
     "n": 1
    },
    {
-    "item": "tomatoes, grape, Cherub, 10 oz",
-    "basis": "each",
-    "stores": {
-     "Aldi": {
-      "ppu": 1.99,
-      "pack": "10 oz; ad Nov 25-Dec 1; single source, regional",
-      "bulk": []
-     }
-    },
-    "best": 1.99,
-    "worst": 1.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "white onion",
     "basis": "lb",
     "stores": {
@@ -2298,29 +3291,14 @@
     "item": "white potato",
     "basis": "lb",
     "stores": {
-     "World Food Warehouse": {
+     "Big Basket": {
       "ppu": 0.79,
-      "pack": "Black Weekend Produce Specials",
+      "pack": "Weekly Sale Dec 3-7, loose",
       "bulk": []
      }
     },
     "best": 0.79,
     "worst": 0.79,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "yellow onions, 3 lb",
-    "basis": "each",
-    "stores": {
-     "Aldi": {
-      "ppu": 2.65,
-      "pack": "3 lb bag; ad Nov 25-Dec 1; single source, regional",
-      "bulk": []
-     }
-    },
-    "best": 2.65,
-    "worst": 2.65,
     "save": 0.0,
     "n": 1
    }
@@ -2357,6 +3335,21 @@
     "n": 1
    },
    {
+    "item": "ghee",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 10.99,
+      "pack": "Weekly Sale Dec 3-14, 1 kg",
+      "bulk": []
+     }
+    },
+    "best": 10.99,
+    "worst": 10.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "ghee, Alghazal 1 kg",
     "basis": "each",
     "stores": {
@@ -2368,6 +3361,66 @@
     },
     "best": 2.5,
     "worst": 2.5,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "mustard oil",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 4.99,
+      "pack": "Weekly Sale Dec 3-14, 1 L",
+      "bulk": []
+     }
+    },
+    "best": 4.99,
+    "worst": 4.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "oil, canola, Kroger, 48 oz",
+    "basis": "each",
+    "stores": {
+     "Kroger": {
+      "ppu": 3.99,
+      "pack": "Ad Dec 2-8",
+      "bulk": []
+     }
+    },
+    "best": 3.99,
+    "worst": 3.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "oil, vegetable, Great Value, 1 gallon",
+    "basis": "each",
+    "stores": {
+     "Walmart": {
+      "ppu": 8.78,
+      "pack": "walmart.com online price Dec 4; varies by store, spot-check in app",
+      "bulk": []
+     }
+    },
+    "best": 8.78,
+    "worst": 8.78,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "oil, vegetable, Hill Country Fare, 48 oz",
+    "basis": "each",
+    "stores": {
+     "H-E-B": {
+      "ppu": 3.2,
+      "pack": "heb.com list price Dec 4; was $3.64",
+      "bulk": []
+     }
+    },
+    "best": 3.2,
+    "worst": 3.2,
     "save": 0.0,
     "n": 1
    },
@@ -2417,6 +3470,21 @@
     "n": 1
    },
    {
+    "item": "peanut oil",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 25.99,
+      "pack": "Weekly Sale Dec 3-14, 5 L, cold-pressed",
+      "bulk": []
+     }
+    },
+    "best": 25.99,
+    "worst": 25.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "sunflower oil, Bolio 4.5 L",
     "basis": "each",
     "stores": {
@@ -2449,6 +3517,26 @@
   ],
   "Dairy, frozen & breads": [
    {
+    "item": "yogurt, Swad Desi dahi 32 oz",
+    "basis": "each",
+    "stores": {
+     "Big Basket Stafford": {
+      "ppu": 2.79,
+      "pack": "Whole milk or low fat dahi, 32 oz (2 lb)",
+      "bulk": []
+     },
+     "Big Basket": {
+      "ppu": 2.79,
+      "pack": "Weekly Sale Dec 3-14, Whole milk or low fat dahi, 32 oz (2 lb)",
+      "bulk": []
+     }
+    },
+    "best": 2.79,
+    "worst": 2.79,
+    "save": 0.0,
+    "n": 2
+   },
+   {
     "item": "NY strip steak, 8 oz",
     "basis": "each",
     "stores": {
@@ -2460,6 +3548,21 @@
     },
     "best": 11.99,
     "worst": 11.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "bru coffee",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 5.99,
+      "pack": "Weekly Sale Dec 3-14, 200 g",
+      "bulk": []
+     }
+    },
+    "best": 5.99,
+    "worst": 5.99,
     "save": 0.0,
     "n": 1
    },
@@ -2479,6 +3582,21 @@
     "n": 1
    },
    {
+    "item": "cheese, Kroger, 12-16 oz",
+    "basis": "each",
+    "stores": {
+     "Kroger": {
+      "ppu": 2.99,
+      "pack": "Ad Dec 2-8",
+      "bulk": []
+     }
+    },
+    "best": 2.99,
+    "worst": 2.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "cheese, mozzarella 200 g",
     "basis": "each",
     "stores": {
@@ -2490,6 +3608,21 @@
     },
     "best": 5.99,
     "worst": 5.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "cheese, natural chunk, Hill Country Fare, 16 oz",
+    "basis": "each",
+    "stores": {
+     "H-E-B": {
+      "ppu": 2.99,
+      "pack": "Ad Dec 2-8",
+      "bulk": []
+     }
+    },
+    "best": 2.99,
+    "worst": 2.99,
     "save": 0.0,
     "n": 1
    },
@@ -2509,6 +3642,21 @@
     "n": 1
    },
    {
+    "item": "cream cheese, Happy Farms, 8 oz",
+    "basis": "each",
+    "stores": {
+     "Aldi": {
+      "ppu": 1.45,
+      "pack": "Ad Dec 2-8",
+      "bulk": []
+     }
+    },
+    "best": 1.45,
+    "worst": 1.45,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "dates, Medjool 4 lb",
     "basis": "each",
     "stores": {
@@ -2520,6 +3668,21 @@
     },
     "best": 11.99,
     "worst": 11.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "gulab jamun",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 5.99,
+      "pack": "Weekly Sale Dec 3-14, 2 lb",
+      "bulk": []
+     }
+    },
+    "best": 5.99,
+    "worst": 5.99,
     "save": 0.0,
     "n": 1
    },
@@ -2610,6 +3773,96 @@
     },
     "best": 14.99,
     "worst": 14.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "maggi hot sweet sauce",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 3.99,
+      "pack": "Weekly Sale Dec 3-14, 1 kg",
+      "bulk": []
+     }
+    },
+    "best": 3.99,
+    "worst": 3.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "naan, tandoori",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 5.99,
+      "pack": "Weekly Sale Dec 3-14, Frozen (FP), per pack",
+      "bulk": []
+     }
+    },
+    "best": 5.99,
+    "worst": 5.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "paratha, malabar",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 3.99,
+      "pack": "Weekly Sale Dec 3-14, Frozen (FP), per pack",
+      "bulk": []
+     }
+    },
+    "best": 3.99,
+    "worst": 3.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "pitted dates",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 2.99,
+      "pack": "Weekly Sale Dec 3-14, 24 oz",
+      "bulk": []
+     }
+    },
+    "best": 2.99,
+    "worst": 2.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "rasgulla",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 5.99,
+      "pack": "Weekly Sale Dec 3-14, 2 lb",
+      "bulk": []
+     }
+    },
+    "best": 5.99,
+    "worst": 5.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "red label tea",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 8.99,
+      "pack": "Weekly Sale Dec 3-14, 900 g",
+      "bulk": []
+     }
+    },
+    "best": 8.99,
+    "worst": 8.99,
     "save": 0.0,
     "n": 1
    },
@@ -2824,6 +4077,36 @@
     "n": 1
    },
    {
+    "item": "tapal tea bags",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 2.99,
+      "pack": "Weekly Sale Dec 3-14, 125 ct",
+      "bulk": []
+     }
+    },
+    "best": 2.99,
+    "worst": 2.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "tea toast",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 1.67,
+      "pack": "Weekly Sale Dec 3-14, 3 for $5.00",
+      "bulk": []
+     }
+    },
+    "best": 1.67,
+    "worst": 1.67,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "toast cheese, Y\u00f6rsan 400g",
     "basis": "each",
     "stores": {
@@ -2869,41 +4152,81 @@
     "n": 1
    },
    {
-    "item": "yogurt, Swad Desi dahi 32 oz",
+    "item": "yogurt, Greek, Chobani, 4.5-5.3 oz",
     "basis": "each",
     "stores": {
-     "Big Basket Stafford": {
-      "ppu": 2.79,
-      "pack": "Whole milk or low fat dahi, 32 oz (2 lb)",
+     "Kroger": {
+      "ppu": 1.0,
+      "pack": "Ad Dec 2-8, with coupon: 10/$12 shelf, $2/10 Super Saver digital = $1.00 ea final",
       "bulk": []
      }
     },
-    "best": 2.79,
-    "worst": 2.79,
+    "best": 1.0,
+    "worst": 1.0,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "yogurt, White Mountain Whole Bulgarian, 1 gal",
+    "basis": "each",
+    "stores": {
+     "Al Madina Supermarket": {
+      "ppu": 15.99,
+      "pack": "Whole Bulgarian yogurt, 1 gallon",
+      "bulk": []
+     }
+    },
+    "best": 15.99,
+    "worst": 15.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "yogurt, White Mountain Whole Bulgarian, 16 oz",
+    "basis": "each",
+    "stores": {
+     "Al Madina Supermarket": {
+      "ppu": 2.99,
+      "pack": "Whole Bulgarian yogurt, 16 oz",
+      "bulk": []
+     }
+    },
+    "best": 2.99,
+    "worst": 2.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "yogurt, White Mountain Whole Bulgarian, 32 oz",
+    "basis": "each",
+    "stores": {
+     "Al Madina Supermarket": {
+      "ppu": 4.99,
+      "pack": "Whole Bulgarian yogurt, 32 oz",
+      "bulk": []
+     }
+    },
+    "best": 4.99,
+    "worst": 4.99,
     "save": 0.0,
     "n": 1
    }
   ],
   "Grains, rice & flour": [
    {
-    "item": "flour, all-purpose, 5 lb",
+    "item": "atta, Aashirvaad Select",
     "basis": "each",
     "stores": {
-     "Aldi": {
-      "ppu": 2.15,
-      "pack": "5 lb bag, usual price; single source, regional",
-      "bulk": []
-     },
-     "Walmart": {
-      "ppu": 1.97,
-      "pack": "5 lb bag; APNL local-Walmart regular price, NOT the Sugar Land Hwy 6 store; down from $2.38",
+     "Big Basket": {
+      "ppu": 19.99,
+      "pack": "Weekly Sale Dec 3-14, 20 lb bag",
       "bulk": []
      }
     },
-    "best": 1.97,
-    "worst": 2.15,
-    "save": 0.18,
-    "n": 2
+    "best": 19.99,
+    "worst": 19.99,
+    "save": 0.0,
+    "n": 1
    },
    {
     "item": "atta, Swarna Chakki Fresh 20 lb",
@@ -2917,6 +4240,51 @@
     },
     "best": 12.99,
     "worst": 12.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "atta, premium gold",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 11.99,
+      "pack": "Weekly Sale Dec 3-14, 20 lb bag",
+      "bulk": []
+     }
+    },
+    "best": 11.99,
+    "worst": 11.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "basmati mamra",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 1.49,
+      "pack": "Weekly Sale Dec 3-14, 400 g",
+      "bulk": []
+     }
+    },
+    "best": 1.49,
+    "worst": 1.49,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "basmati rice",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 9.99,
+      "pack": "Weekly Sale Dec 3-14, 10 lb bag",
+      "bulk": []
+     }
+    },
+    "best": 9.99,
+    "worst": 9.99,
     "save": 0.0,
     "n": 1
    },
@@ -2966,6 +4334,21 @@
     "n": 1
    },
    {
+    "item": "besan",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 4.99,
+      "pack": "Weekly Sale Dec 3-14, 4 lb bag",
+      "bulk": []
+     }
+    },
+    "best": 4.99,
+    "worst": 4.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "chinigura rice",
     "basis": "lb",
     "stores": {
@@ -2977,6 +4360,126 @@
     },
     "best": 2.1,
     "worst": 2.1,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "flour, all-purpose, 5 lb",
+    "basis": "each",
+    "stores": {
+     "Walmart": {
+      "ppu": 1.97,
+      "pack": "5 lb bag; APNL local-Walmart regular price, NOT the Sugar Land Hwy 6 store; down from $2.38",
+      "bulk": []
+     }
+    },
+    "best": 1.97,
+    "worst": 1.97,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "flour, all-purpose, Baker's Corner, 5 lb",
+    "basis": "each",
+    "stores": {
+     "Aldi": {
+      "ppu": 1.85,
+      "pack": "Ad Dec 2-8",
+      "bulk": []
+     }
+    },
+    "best": 1.85,
+    "worst": 1.85,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "flour, all-purpose, Great Value, 5 lb",
+    "basis": "each",
+    "stores": {
+     "Walmart": {
+      "ppu": 1.97,
+      "pack": "walmart.com online price, checked Nov 18 per blog; varies by store, spot-check in app",
+      "bulk": []
+     }
+    },
+    "best": 1.97,
+    "worst": 1.97,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "flour, all-purpose, Hill Country Fare, Texas-Size Pack, 25 lb",
+    "basis": "each",
+    "stores": {
+     "H-E-B": {
+      "ppu": 9.48,
+      "pack": "heb.com list price Dec 4; price cut from $10.77",
+      "bulk": []
+     }
+    },
+    "best": 9.48,
+    "worst": 9.48,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "flour, all-purpose, Kroger, 5 lb",
+    "basis": "each",
+    "stores": {
+     "Kroger": {
+      "ppu": 2.0,
+      "pack": "Ad Dec 2-8; or brown/powdered sugar 2 lb same price",
+      "bulk": []
+     }
+    },
+    "best": 2.0,
+    "worst": 2.0,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "flour, all-purpose, unbleached, H-E-B The Baker's Scoop, 5 lb",
+    "basis": "each",
+    "stores": {
+     "H-E-B": {
+      "ppu": 2.98,
+      "pack": "heb.com list price Dec 4; price cut from $3.68",
+      "bulk": []
+     }
+    },
+    "best": 2.98,
+    "worst": 2.98,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "flour, whole wheat, unbleached, H-E-B The Baker's Scoop, 5 lb",
+    "basis": "each",
+    "stores": {
+     "H-E-B": {
+      "ppu": 3.58,
+      "pack": "heb.com list price Dec 4",
+      "bulk": []
+     }
+    },
+    "best": 3.58,
+    "worst": 3.58,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "idli rava",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 2.99,
+      "pack": "Weekly Sale Dec 3-14, 4 lb bag",
+      "bulk": []
+     }
+    },
+    "best": 2.99,
+    "worst": 2.99,
     "save": 0.0,
     "n": 1
    },
@@ -2996,6 +4499,36 @@
     "n": 1
    },
    {
+    "item": "matta rice",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 7.99,
+      "pack": "Weekly Sale Dec 3-14, 10 lb bag",
+      "bulk": []
+     }
+    },
+    "best": 7.99,
+    "worst": 7.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "poha, thick",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 1.99,
+      "pack": "Weekly Sale Dec 3-14, 2 lb bag",
+      "bulk": []
+     }
+    },
+    "best": 1.99,
+    "worst": 1.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "rice, Egypt's Best white 10 lb",
     "basis": "each",
     "stores": {
@@ -3011,6 +4544,51 @@
     "n": 1
    },
    {
+    "item": "rice, basmati, Royal, 10 lb",
+    "basis": "each",
+    "stores": {
+     "Walmart": {
+      "ppu": 14.97,
+      "pack": "walmart.com online price Dec 4; sold and shipped by walmart.com; varies by store, spot-check in app",
+      "bulk": []
+     }
+    },
+    "best": 14.97,
+    "worst": 14.97,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "rice, basmati, extra long grain, H-E-B, 2 lb",
+    "basis": "each",
+    "stores": {
+     "H-E-B": {
+      "ppu": 3.62,
+      "pack": "heb.com list price Dec 4",
+      "bulk": []
+     }
+    },
+    "best": 3.62,
+    "worst": 3.62,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "rice, jasmine, Thai Hom Mali, H-E-B, 2 lb",
+    "basis": "each",
+    "stores": {
+     "H-E-B": {
+      "ppu": 3.57,
+      "pack": "heb.com list price Dec 4",
+      "bulk": []
+     }
+    },
+    "best": 3.57,
+    "worst": 3.57,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "snack, Chheda's khatta meetha snack 170 g",
     "basis": "each",
     "stores": {
@@ -3022,6 +4600,21 @@
     },
     "best": 0.99,
     "worst": 0.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "sona masoori rice",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 12.99,
+      "pack": "Weekly Sale Dec 3-14, 20 lb bag",
+      "bulk": []
+     }
+    },
+    "best": 12.99,
+    "worst": 12.99,
     "save": 0.0,
     "n": 1
    }
@@ -3065,72 +4658,12 @@
       "ppu": 0.0,
       "pack": "Halal pantry, 5645 Hillcroft Ave Ste 405, Houston \u2014 hours could NOT be re-confirmed on icnarelief.org this run; secondary listings conflict (Tue-Fri 4:00-6:00pm vs 4:15-6:30pm, Sat 12:00-2:00pm); registration/by-appointment only, registered clients; call first",
       "bulk": []
-     },
-     "Houston Food Bank": {
-      "ppu": 0.0,
-      "pack": "Share Your Holidays phone bank \u2014 Tue Dec 1, 2026: call to reserve a special holiday food box (ABC13 Share Your Holidays); partner locator at houstonfoodbank.org/find-help/find-food/",
-      "bulk": []
      }
     },
     "best": 0.0,
     "worst": 0.0,
     "save": 0.0,
-    "n": 8
-   },
-   {
-    "item": "eggs, large, 12 ct",
-    "basis": "dozen",
-    "stores": {
-     "H-E-B": {
-      "ppu": 1.67,
-      "pack": "Grade A large white eggs, 12 ct; heb.com list price, varies by store",
-      "bulk": []
-     },
-     "Kroger": {
-      "ppu": 1.49,
-      "pack": "with eCoupon, limit 5 per transaction; ad Nov 27-Dec 1; with coupon",
-      "bulk": []
-     },
-     "Aldi": {
-      "ppu": 1.85,
-      "pack": "usual price; ad Nov 25-Dec 1; single source, regional",
-      "bulk": []
-     },
-     "Walmart": {
-      "ppu": 1.67,
-      "pack": "APNL local-Walmart regular price, NOT the Sugar Land Hwy 6 store",
-      "bulk": []
-     }
-    },
-    "best": 1.49,
-    "worst": 1.85,
-    "save": 0.36,
-    "n": 4
-   },
-   {
-    "item": "butter, 16 oz",
-    "basis": "each",
-    "stores": {
-     "H-E-B": {
-      "ppu": 3.58,
-      "pack": "sweet cream salted butter sticks, 4 ct; price cut from $3.98",
-      "bulk": []
-     },
-     "Aldi": {
-      "ppu": 2.19,
-      "pack": "ad price; usual $3.19/lb; ad Nov 25-Dec 1",
-      "bulk": []
-     },
-     "Walmart": {
-      "ppu": 3.06,
-      "pack": "APNL local-Walmart regular price, NOT the Sugar Land Hwy 6 store",
-      "bulk": []
-     }
-    },
-    "best": 2.19,
-    "worst": 3.58,
-    "save": 1.39,
-    "n": 3
+    "n": 7
    },
    {
     "item": "milk, whole, gallon",
@@ -3139,11 +4672,6 @@
      "H-E-B": {
       "ppu": 4.18,
       "pack": "whole milk 1 gal; Hill Country Fare gallon $3.78, half gal $1.96; heb.com list price, varies by store",
-      "bulk": []
-     },
-     "Aldi": {
-      "ppu": 3.95,
-      "pack": "usual price; single source, regional",
       "bulk": []
      },
      "Walmart": {
@@ -3155,86 +4683,66 @@
     "best": 3.3,
     "worst": 4.18,
     "save": 0.88,
-    "n": 3
-   },
-   {
-    "item": "navel oranges, 4 lb bag",
-    "basis": "each",
-    "stores": {
-     "Kroger": {
-      "ppu": 2.99,
-      "pack": "4 lb bag; ad Nov 27-Dec 1",
-      "bulk": []
-     },
-     "Aldi": {
-      "ppu": 2.69,
-      "pack": "4 lb bag; ad Nov 25-Dec 1; single source, regional",
-      "bulk": []
-     }
-    },
-    "best": 2.69,
-    "worst": 2.99,
-    "save": 0.3,
     "n": 2
    },
    {
-    "item": "corn, canned, 15.25 oz",
+    "item": "butter, 16 oz",
     "basis": "each",
     "stores": {
-     "Aldi": {
-      "ppu": 0.55,
-      "pack": "15.25 oz can; ad Nov 25-Dec 1",
+     "H-E-B": {
+      "ppu": 3.58,
+      "pack": "sweet cream salted butter sticks, 4 ct; price cut from $3.98",
       "bulk": []
      },
      "Walmart": {
-      "ppu": 0.5,
-      "pack": "canned corn and green beans $0.50/can; APNL local-Walmart check, NOT Sugar Land",
+      "ppu": 3.06,
+      "pack": "APNL local-Walmart regular price, NOT the Sugar Land Hwy 6 store",
       "bulk": []
      }
     },
-    "best": 0.5,
-    "worst": 0.55,
-    "save": 0.05,
+    "best": 3.06,
+    "worst": 3.58,
+    "save": 0.52,
     "n": 2
    },
    {
-    "item": "green beans, canned, 14.5 oz",
+    "item": "blackberries, 6 oz",
     "basis": "each",
     "stores": {
-     "Aldi": {
-      "ppu": 0.55,
-      "pack": "15 oz can; ad Nov 25-Dec 1",
+     "H-E-B": {
+      "ppu": 1.77,
+      "pack": "Ad Dec 2-8; or jumbo round mangos same price",
       "bulk": []
      },
-     "Walmart": {
-      "ppu": 0.5,
-      "pack": "canned corn and green beans $0.50/can; APNL local-Walmart check, NOT Sugar Land",
+     "Aldi": {
+      "ppu": 1.49,
+      "pack": "Ad Dec 2-8",
       "bulk": []
      }
     },
-    "best": 0.5,
-    "worst": 0.55,
-    "save": 0.05,
+    "best": 1.49,
+    "worst": 1.77,
+    "save": 0.28,
     "n": 2
    },
    {
     "item": "bananas",
     "basis": "lb",
     "stores": {
-     "World Food Warehouse": {
-      "ppu": 0.49,
-      "pack": "Black Weekend Produce Specials",
-      "bulk": []
-     },
      "Walmart": {
       "ppu": 0.5,
       "pack": "APNL local-Walmart regular price, NOT the Sugar Land Hwy 6 store",
       "bulk": []
+     },
+     "Aldi": {
+      "ppu": 0.44,
+      "pack": "Usual price per apretty, undated",
+      "bulk": []
      }
     },
-    "best": 0.49,
+    "best": 0.44,
     "worst": 0.5,
-    "save": 0.01,
+    "save": 0.06,
     "n": 2
    },
    {
@@ -3254,6 +4762,46 @@
     },
     "best": 1.0,
     "worst": 1.0,
+    "save": 0.0,
+    "n": 2
+   },
+   {
+    "item": "drive-through food distribution",
+    "basis": "each",
+    "stores": {
+     "Mamie George Community Center": {
+      "ppu": 0.0,
+      "pack": "Tue Dec 8, 4:30-6:30pm. 1111 Collins Road, Richmond. Community Food Distribution, no appointment necessary; one distribution per week per household; fresh produce, bakery, proteins, dairy, shelf-stable.",
+      "bulk": []
+     },
+     "Buddhist Tzu Chi Foundation": {
+      "ppu": 0.0,
+      "pack": "NEW FIND this run. Sat Dec 5, 6200 Corporate Dr, Houston 77036. International Management District lists a Tzu Chi drive-through food distribution on Dec 5; Harris County Public Health Nov 2026 resource list gives the standing schedule as 1st and 3rd Saturday, 10:00am, free groceries with Houston Food Bank. UNVERIFIED: time and details not confirmed on Tzu Chi's own page (tzuchi.us) this run \u2014 the IMD page body did not render details. Call-first.",
+      "bulk": []
+     }
+    },
+    "best": 0.0,
+    "worst": 0.0,
+    "save": 0.0,
+    "n": 2
+   },
+   {
+    "item": "eggs, large, 12 ct",
+    "basis": "dozen",
+    "stores": {
+     "H-E-B": {
+      "ppu": 1.67,
+      "pack": "Grade A large white eggs, 12 ct; heb.com list price, varies by store",
+      "bulk": []
+     },
+     "Walmart": {
+      "ppu": 1.67,
+      "pack": "APNL local-Walmart regular price, NOT the Sugar Land Hwy 6 store",
+      "bulk": []
+     }
+    },
+    "best": 1.67,
+    "worst": 1.67,
     "save": 0.0,
     "n": 2
    },
@@ -3288,21 +4836,6 @@
     "n": 1
    },
    {
-    "item": "Fuyu persimmon",
-    "basis": "each",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 0.49,
-      "pack": "Black Weekend Produce Specials",
-      "bulk": []
-     }
-    },
-    "best": 0.49,
-    "worst": 0.49,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "Gain laundry detergent",
     "basis": "each",
     "stores": {
@@ -3314,21 +4847,6 @@
     },
     "best": 3.33,
     "worst": 3.33,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "Kleenex facial tissue, bundle",
-    "basis": "each",
-    "stores": {
-     "Kroger": {
-      "ppu": 5.49,
-      "pack": "with coupon. Buy 2 Save $10 Household Event + $1/1 digital, reg $10.99; 6 ct bundles",
-      "bulk": []
-     }
-    },
-    "best": 5.49,
-    "worst": 5.49,
     "save": 0.0,
     "n": 1
    },
@@ -3348,17 +4866,17 @@
     "n": 1
    },
    {
-    "item": "Softsoap liquid hand soap",
+    "item": "Share Your Holidays holiday food box reservation",
     "basis": "each",
     "stores": {
-     "Kroger": {
-      "ppu": 0.99,
-      "pack": "with coupon. $0.99 Weekly Digital Coupon (limit 5 per transaction), reg $1.39",
+     "Houston Food Bank": {
+      "ppu": 0.0,
+      "pack": "Reservation window only, not a distribution date: reserve a holiday food box online by Sat Dec 5, 4:00pm (phone bank runs through Fri Dec 4). Pickup is at the nearest participating partner, with date/time assigned on reservation. Anyone experiencing food insecurity can request a box.",
       "bulk": []
      }
     },
-    "best": 0.99,
-    "worst": 0.99,
+    "best": 0.0,
+    "worst": 0.0,
     "save": 0.0,
     "n": 1
    },
@@ -3408,6 +4926,51 @@
     "n": 1
    },
    {
+    "item": "apple, red",
+    "basis": "lb",
+    "stores": {
+     "Big Basket": {
+      "ppu": 0.49,
+      "pack": "Weekly Sale Dec 3-7, red apple",
+      "bulk": []
+     }
+    },
+    "best": 0.49,
+    "worst": 0.49,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "apples, Cosmic Crisp or Pink Lady, 3 lb bag",
+    "basis": "each",
+    "stores": {
+     "Kroger": {
+      "ppu": 3.99,
+      "pack": "Ad Dec 2-8",
+      "bulk": []
+     }
+    },
+    "best": 3.99,
+    "worst": 3.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "apples, Envy",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 0.97,
+      "pack": "Ad Dec 2-8",
+      "bulk": []
+     }
+    },
+    "best": 0.97,
+    "worst": 0.97,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "apples, Gala, 3 lb bag",
     "basis": "each",
     "stores": {
@@ -3423,47 +4986,92 @@
     "n": 1
    },
    {
-    "item": "avocado",
+    "item": "apples, Gala/Pink Lady/Granny Smith, 5 lb bag",
     "basis": "each",
     "stores": {
-     "H-E-B": {
-      "ppu": 1.97,
-      "pack": "jumbo avocado or Guillermo's hot salsa 14 oz; ad Nov 27-Dec 1; ad transcription",
+     "Kroger": {
+      "ppu": 5.0,
+      "pack": "Ad Dec 2-8",
       "bulk": []
      }
     },
-    "best": 1.97,
-    "worst": 1.97,
+    "best": 5.0,
+    "worst": 5.0,
     "save": 0.0,
     "n": 1
    },
    {
-    "item": "baby taro",
-    "basis": "lb",
+    "item": "apples, Granny Smith, Washington, 3 lb bag",
+    "basis": "each",
     "stores": {
-     "World Food Warehouse": {
+     "Aldi": {
+      "ppu": 2.99,
+      "pack": "Ad Dec 2-8",
+      "bulk": []
+     }
+    },
+    "best": 2.99,
+    "worst": 2.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "avocados, 4 ct bag",
+    "basis": "each",
+    "stores": {
+     "Kroger": {
+      "ppu": 4.99,
+      "pack": "Ad Dec 2-8",
+      "bulk": []
+     }
+    },
+    "best": 4.99,
+    "worst": 4.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "avocados, large",
+    "basis": "each",
+    "stores": {
+     "H-E-B": {
+      "ppu": 0.97,
+      "pack": "Ad Dec 2-8",
+      "bulk": []
+     }
+    },
+    "best": 0.97,
+    "worst": 0.97,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "bacon, Hill Country Fare, 12 oz",
+    "basis": "each",
+    "stores": {
+     "H-E-B": {
+      "ppu": 3.0,
+      "pack": "Ad Dec 2-8: 2 for $6 ($3.00 ea), was $3.89 ea",
+      "bulk": []
+     }
+    },
+    "best": 3.0,
+    "worst": 3.0,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "baking soda, Baker's Corner",
+    "basis": "each",
+    "stores": {
+     "Aldi": {
       "ppu": 0.99,
-      "pack": "Black Weekend Produce Specials",
+      "pack": "Ad Dec 2-8",
       "bulk": []
      }
     },
     "best": 0.99,
     "worst": 0.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "bacon, 12-16 oz",
-    "basis": "each",
-    "stores": {
-     "Kroger": {
-      "ppu": 3.99,
-      "pack": "Kroger bacon 16 oz; with eCoupon per Southern Savers; ad Nov 27-Dec 1; with coupon",
-      "bulk": []
-     }
-    },
-    "best": 3.99,
-    "worst": 3.99,
     "save": 0.0,
     "n": 1
    },
@@ -3498,6 +5106,21 @@
     "n": 1
    },
    {
+    "item": "boost",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 3.99,
+      "pack": "Weekly Sale Dec 3-14, 450 g",
+      "bulk": []
+     }
+    },
+    "best": 3.99,
+    "worst": 3.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "bread sticks, Jannat Syrian 285 g",
     "basis": "each",
     "stores": {
@@ -3513,17 +5136,17 @@
     "n": 1
    },
    {
-    "item": "broccoli florets, frozen, 12 oz",
-    "basis": "each",
+    "item": "brisket, boneless, untrimmed, whole in bag",
+    "basis": "lb",
     "stores": {
-     "Aldi": {
-      "ppu": 1.29,
-      "pack": "12 oz; ad Nov 25-Dec 1; single source, regional",
+     "Kroger": {
+      "ppu": 3.99,
+      "pack": "Ad Dec 2-8; sold whole in bag",
       "bulk": []
      }
     },
-    "best": 1.29,
-    "worst": 1.29,
+    "best": 3.99,
+    "worst": 3.99,
     "save": 0.0,
     "n": 1
    },
@@ -3558,17 +5181,17 @@
     "n": 1
    },
    {
-    "item": "butter, Kroger, 16 oz",
+    "item": "butter, 16 oz, Aldi",
     "basis": "each",
     "stores": {
-     "Kroger": {
-      "ppu": 1.99,
-      "pack": "with eCoupon, limit 5 per transaction; ad Nov 27-Dec 1; with coupon",
+     "Aldi": {
+      "ppu": 3.19,
+      "pack": "Usual price per apretty, $3.19/lb, undated",
       "bulk": []
      }
     },
-    "best": 1.99,
-    "worst": 1.99,
+    "best": 3.19,
+    "worst": 3.19,
     "save": 0.0,
     "n": 1
    },
@@ -3621,14 +5244,29 @@
     "item": "cabbage",
     "basis": "lb",
     "stores": {
-     "Big Basket Stafford": {
-      "ppu": 0.69,
-      "pack": "Weekly Sale",
+     "Big Basket": {
+      "ppu": 0.49,
+      "pack": "Weekly Sale Dec 3-7",
       "bulk": []
      }
     },
-    "best": 0.69,
-    "worst": 0.69,
+    "best": 0.49,
+    "worst": 0.49,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "cake mix, Betty Crocker, 13.25-16.3 oz",
+    "basis": "each",
+    "stores": {
+     "Kroger": {
+      "ppu": 0.99,
+      "pack": "Ad Dec 2-8, with coupon: $1 Super Saver digital, shelf $1.99",
+      "bulk": []
+     }
+    },
+    "best": 0.99,
+    "worst": 0.99,
     "save": 0.0,
     "n": 1
    },
@@ -3648,6 +5286,21 @@
     "n": 1
    },
    {
+    "item": "cereal, Chex, General Mills, 12-14 oz",
+    "basis": "each",
+    "stores": {
+     "Kroger": {
+      "ppu": 1.99,
+      "pack": "Ad Dec 2-8, with coupon: $2.30 Super Saver digital, shelf $4.29",
+      "bulk": []
+     }
+    },
+    "best": 1.99,
+    "worst": 1.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "chakli, Chhedas bhajani 200 g",
     "basis": "each",
     "stores": {
@@ -3659,6 +5312,21 @@
     },
     "best": 0.99,
     "worst": 0.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chips, Mr. Asaly",
+    "basis": "each",
+    "stores": {
+     "The Meat Grinder Market": {
+      "ppu": 4.99,
+      "pack": "Whole box $4.99; spoken in reel DggN-rsh7Ph [9.3-11.2]; Kaybars potato chips / Farfosh sweet corn in frames 07-08",
+      "bulk": []
+     }
+    },
+    "best": 4.99,
+    "worst": 4.99,
     "save": 0.0,
     "n": 1
    },
@@ -3678,6 +5346,66 @@
     "n": 1
    },
    {
+    "item": "chuck roast, boneless, USDA Choice",
+    "basis": "lb",
+    "stores": {
+     "Kroger": {
+      "ppu": 7.99,
+      "pack": "Ad Dec 2-8, with digital coupon; per weeklyadhunters price list + ad video transcription",
+      "bulk": []
+     }
+    },
+    "best": 7.99,
+    "worst": 7.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "coconut milk",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 1.79,
+      "pack": "Weekly Sale Dec 3-14, 400 ml",
+      "bulk": []
+     }
+    },
+    "best": 1.79,
+    "worst": 1.79,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "coconut water",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 1.99,
+      "pack": "Weekly Sale Dec 3-14, 1 L",
+      "bulk": []
+     }
+    },
+    "best": 1.99,
+    "worst": 1.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "community food pantry distribution",
+    "basis": "each",
+    "stores": {
+     "Streams of Joy Houston": {
+      "ppu": 0.0,
+      "pack": "NEW FIND this run. Sat Dec 5, 12:00-3:00pm. 2703 Highway 6 South, Suite 175, Houston 77082. With Houston Food Bank; free groceries, everyone welcome, no appointment stated. Also every Wed 3:00-6:00pm and Sat 12:00-3:00pm.",
+      "bulk": []
+     }
+    },
+    "best": 0.0,
+    "worst": 0.0,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "corn muffin mix, Jiffy, 8.5 oz",
     "basis": "each",
     "stores": {
@@ -3689,6 +5417,36 @@
     },
     "best": 0.5,
     "worst": 0.5,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "corn, canned, 15.25 oz",
+    "basis": "each",
+    "stores": {
+     "Walmart": {
+      "ppu": 0.5,
+      "pack": "canned corn and green beans $0.50/can; APNL local-Walmart check, NOT Sugar Land",
+      "bulk": []
+     }
+    },
+    "best": 0.5,
+    "worst": 0.5,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "crab clusters, snow, frozen",
+    "basis": "lb",
+    "stores": {
+     "Kroger": {
+      "ppu": 11.99,
+      "pack": "Ad Dec 2-8, with coupon: $3 digital on 2-lb box, shelf $14.99/lb",
+      "bulk": []
+     }
+    },
+    "best": 11.99,
+    "worst": 11.99,
     "save": 0.0,
     "n": 1
    },
@@ -3723,32 +5481,122 @@
     "n": 1
    },
    {
-    "item": "dill",
-    "basis": "each",
+    "item": "edo",
+    "basis": "lb",
     "stores": {
-     "World Food Warehouse": {
-      "ppu": 0.59,
-      "pack": "Black Weekend Produce Specials, per bunch",
+     "Big Basket": {
+      "ppu": 0.89,
+      "pack": "Weekly Sale Dec 3-7, arvi (eddo)",
       "bulk": []
      }
     },
-    "best": 0.59,
-    "worst": 0.59,
+    "best": 0.89,
+    "worst": 0.89,
     "save": 0.0,
     "n": 1
    },
    {
-    "item": "edo",
-    "basis": "lb",
+    "item": "eggs, extra large, 18 ct, Hill Country Fare",
+    "basis": "each",
     "stores": {
-     "Big Basket Stafford": {
-      "ppu": 1.49,
-      "pack": "Weekly Sale",
+     "H-E-B": {
+      "ppu": 2.76,
+      "pack": "heb.com list price Dec 4",
       "bulk": []
      }
     },
-    "best": 1.49,
-    "worst": 1.49,
+    "best": 2.76,
+    "worst": 2.76,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "eggs, large, 12 ct, Aldi",
+    "basis": "dozen",
+    "stores": {
+     "Aldi": {
+      "ppu": 1.85,
+      "pack": "Usual price per apretty, undated",
+      "bulk": []
+     }
+    },
+    "best": 1.85,
+    "worst": 1.85,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "eggs, large, 12 ct, Great Value",
+    "basis": "dozen",
+    "stores": {
+     "Walmart": {
+      "ppu": 1.67,
+      "pack": "walmart.com online price Dec 4; varies by store, spot-check in app",
+      "bulk": []
+     }
+    },
+    "best": 1.67,
+    "worst": 1.67,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "eggs, large, 12 ct, Hill Country Fare",
+    "basis": "dozen",
+    "stores": {
+     "H-E-B": {
+      "ppu": 1.67,
+      "pack": "heb.com list price Dec 4",
+      "bulk": []
+     }
+    },
+    "best": 1.67,
+    "worst": 1.67,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "eggs, large, 18 ct, Great Value",
+    "basis": "each",
+    "stores": {
+     "Walmart": {
+      "ppu": 2.47,
+      "pack": "walmart.com online price Dec 4; one other walmart.com page showed $3.46 - store variance, spot-check in app",
+      "bulk": []
+     }
+    },
+    "best": 2.47,
+    "worst": 2.47,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "eggs, large, 18 ct, Hill Country Fare",
+    "basis": "each",
+    "stores": {
+     "H-E-B": {
+      "ppu": 2.47,
+      "pack": "heb.com list price Dec 4",
+      "bulk": []
+     }
+    },
+    "best": 2.47,
+    "worst": 2.47,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "eggs, large, 18 ct, Kroger",
+    "basis": "each",
+    "stores": {
+     "Kroger": {
+      "ppu": 1.77,
+      "pack": "Ad Dec 2-8, with coupon: $0.88 Super Saver digital, shelf $2.65, limit 5",
+      "bulk": []
+     }
+    },
+    "best": 1.77,
+    "worst": 1.77,
     "save": 0.0,
     "n": 1
    },
@@ -3771,14 +5619,29 @@
     "item": "flat valor",
     "basis": "lb",
     "stores": {
-     "Big Basket Stafford": {
+     "Big Basket": {
       "ppu": 1.99,
-      "pack": "Weekly Sale",
+      "pack": "Weekly Sale Dec 3-7",
       "bulk": []
      }
     },
     "best": 1.99,
     "worst": 1.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "food pantry distribution",
+    "basis": "each",
+    "stores": {
+     "East Fort Bend Human Needs Ministry": {
+      "ppu": 0.0,
+      "pack": "Fri Dec 4, 10:00am-12:30pm. 435 Stafford Run, Stafford. Interfaith Food Pantry; once per week per household; bring photo ID and proof of address. Next sessions in window: Tue Dec 8, Thu Dec 10, Fri Dec 11, same hours.",
+      "bulk": []
+     }
+    },
+    "best": 0.0,
+    "worst": 0.0,
     "save": 0.0,
     "n": 1
    },
@@ -3843,6 +5706,21 @@
     "n": 1
    },
    {
+    "item": "frooti",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 8.99,
+      "pack": "Weekly Sale Dec 3-14, 27-pack",
+      "bulk": []
+     }
+    },
+    "best": 8.99,
+    "worst": 8.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "fruit pound cake, Regal 410 g",
     "basis": "each",
     "stores": {
@@ -3873,32 +5751,17 @@
     "n": 1
    },
    {
-    "item": "green cabbage",
-    "basis": "lb",
+    "item": "green beans, canned, 14.5 oz",
+    "basis": "each",
     "stores": {
-     "World Food Warehouse": {
-      "ppu": 0.49,
-      "pack": "Black Weekend Produce Specials",
+     "Walmart": {
+      "ppu": 0.5,
+      "pack": "canned corn and green beans $0.50/can; APNL local-Walmart check, NOT Sugar Land",
       "bulk": []
      }
     },
-    "best": 0.49,
-    "worst": 0.49,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "green zucchini",
-    "basis": "lb",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 0.89,
-      "pack": "Black Weekend Produce Specials",
-      "bulk": []
-     }
-    },
-    "best": 0.89,
-    "worst": 0.89,
+    "best": 0.5,
+    "worst": 0.5,
     "save": 0.0,
     "n": 1
    },
@@ -3963,6 +5826,21 @@
     "n": 1
    },
    {
+    "item": "horlicks",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 4.99,
+      "pack": "Weekly Sale Dec 3-14, 500 g",
+      "bulk": []
+     }
+    },
+    "best": 4.99,
+    "worst": 4.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "ice cream, Popi Cat Mango",
     "basis": "each",
     "stores": {
@@ -3993,6 +5871,36 @@
     "n": 1
    },
    {
+    "item": "idhayam snacks",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 2.5,
+      "pack": "Weekly Sale Dec 3-14, 2 for $5.00",
+      "bulk": []
+     }
+    },
+    "best": 2.5,
+    "worst": 2.5,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "jameed, liquid",
+    "basis": "each",
+    "stores": {
+     "The Meat Grinder Market": {
+      "ppu": 5.99,
+      "pack": "Was $8.99; spoken in reel DggN-rsh7Ph [12.6-14.4]",
+      "bulk": []
+     }
+    },
+    "best": 5.99,
+    "worst": 5.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "lal shak",
     "basis": "each",
     "stores": {
@@ -4004,6 +5912,81 @@
     },
     "best": 1.99,
     "worst": 1.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "maftoul",
+    "basis": "each",
+    "stores": {
+     "The Meat Grinder Market": {
+      "ppu": 1.99,
+      "pack": "700 g bag, was $8.99; spoken in reel DggN-rsh7Ph [15.8-17.8]; brand uncertain (transcript 'Muftul Khalil')",
+      "bulk": []
+     }
+    },
+    "best": 1.99,
+    "worst": 1.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "mangos, round, jumbo",
+    "basis": "each",
+    "stores": {
+     "H-E-B": {
+      "ppu": 1.77,
+      "pack": "Ad Dec 2-8; or blackberries 6 oz same price",
+      "bulk": []
+     }
+    },
+    "best": 1.77,
+    "worst": 1.77,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "marie gold biscuits",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 2.99,
+      "pack": "Weekly Sale Dec 3-14, 600 g",
+      "bulk": []
+     }
+    },
+    "best": 2.99,
+    "worst": 2.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "mcvitie digestive",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 3.99,
+      "pack": "Weekly Sale Dec 3-14, Value pack, 2 x 360 g",
+      "bulk": []
+     }
+    },
+    "best": 3.99,
+    "worst": 3.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "milk",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 5.99,
+      "pack": "Weekly Sale Dec 3-14, 1 gallon",
+      "bulk": []
+     }
+    },
+    "best": 5.99,
+    "worst": 5.99,
     "save": 0.0,
     "n": 1
    },
@@ -4053,47 +6036,107 @@
     "n": 1
    },
    {
-    "item": "milk, half gallon",
+    "item": "milk, whole, gallon, Aldi",
     "basis": "each",
     "stores": {
-     "Kroger": {
-      "ppu": 1.59,
-      "pack": "with coupon. Kroger Weekly Digital Coupon (limit 5 per transaction), shelf $2.49; regional \u2014 confirm in app",
+     "Aldi": {
+      "ppu": 3.95,
+      "pack": "Usual price per apretty, undated",
       "bulk": []
      }
     },
-    "best": 1.59,
-    "worst": 1.59,
+    "best": 3.95,
+    "worst": 3.95,
     "save": 0.0,
     "n": 1
    },
    {
-    "item": "milk, whole, half gallon",
+    "item": "milk, whole, gallon, Great Value",
     "basis": "each",
     "stores": {
-     "Kroger": {
-      "ppu": 1.59,
-      "pack": "half gallon, excludes chocolate; ad Nov 27-Dec 1",
+     "Walmart": {
+      "ppu": 2.98,
+      "pack": "walmart.com online price Dec 4; other pages showed $2.48/$3.61/$3.98 - varies by store, spot-check in app",
       "bulk": []
      }
     },
-    "best": 1.59,
-    "worst": 1.59,
+    "best": 2.98,
+    "worst": 2.98,
     "save": 0.0,
     "n": 1
    },
    {
-    "item": "mint",
+    "item": "milk, whole, gallon, H-E-B",
     "basis": "each",
     "stores": {
-     "World Food Warehouse": {
-      "ppu": 0.49,
-      "pack": "Black Weekend Produce Specials, per bunch",
+     "H-E-B": {
+      "ppu": 4.18,
+      "pack": "heb.com list price Dec 4",
       "bulk": []
      }
     },
-    "best": 0.49,
-    "worst": 0.49,
+    "best": 4.18,
+    "worst": 4.18,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "milk, whole, gallon, Hill Country Fare",
+    "basis": "each",
+    "stores": {
+     "H-E-B": {
+      "ppu": 3.78,
+      "pack": "heb.com list price Dec 4",
+      "bulk": []
+     }
+    },
+    "best": 3.78,
+    "worst": 3.78,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "milk, whole, gallon, Kroger",
+    "basis": "each",
+    "stores": {
+     "Kroger": {
+      "ppu": 3.69,
+      "pack": "Regular shelf price per apretty, not an ad item; undated",
+      "bulk": []
+     }
+    },
+    "best": 3.69,
+    "worst": 3.69,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "milk, whole, gallon, Park Manor",
+    "basis": "each",
+    "stores": {
+     "H-E-B": {
+      "ppu": 3.28,
+      "pack": "heb.com list price Dec 4",
+      "bulk": []
+     }
+    },
+    "best": 3.28,
+    "worst": 3.28,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "milk, whole, half gallon, Great Value",
+    "basis": "each",
+    "stores": {
+     "Walmart": {
+      "ppu": 1.78,
+      "pack": "walmart.com online price Dec 4; varies by store, spot-check in app",
+      "bulk": []
+     }
+    },
+    "best": 1.78,
+    "worst": 1.78,
     "save": 0.0,
     "n": 1
    },
@@ -4131,9 +6174,9 @@
     "item": "mooli with leaves",
     "basis": "lb",
     "stores": {
-     "Big Basket Stafford": {
+     "Big Basket": {
       "ppu": 0.99,
-      "pack": "Weekly Sale",
+      "pack": "Weekly Sale Dec 3-7",
       "bulk": []
      }
     },
@@ -4143,32 +6186,17 @@
     "n": 1
    },
    {
-    "item": "oranges, navel",
-    "basis": "lb",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 0.79,
-      "pack": "Black Weekend Produce Specials",
-      "bulk": []
-     }
-    },
-    "best": 0.79,
-    "worst": 0.79,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "parsley",
+    "item": "oranges, navel, California, 4 lb bag",
     "basis": "each",
     "stores": {
-     "World Food Warehouse": {
-      "ppu": 0.49,
-      "pack": "Black Weekend Produce Specials, Italian or curly",
+     "Aldi": {
+      "ppu": 2.69,
+      "pack": "Ad Dec 2-8",
       "bulk": []
      }
     },
-    "best": 0.49,
-    "worst": 0.49,
+    "best": 2.69,
+    "worst": 2.69,
     "save": 0.0,
     "n": 1
    },
@@ -4184,21 +6212,6 @@
     },
     "best": 1.36,
     "worst": 1.36,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "pears, Bartlett, 3 lb",
-    "basis": "each",
-    "stores": {
-     "Aldi": {
-      "ppu": 2.99,
-      "pack": "3 lb bag; ad Nov 25-Dec 1; single source, regional",
-      "bulk": []
-     }
-    },
-    "best": 2.99,
-    "worst": 2.99,
     "save": 0.0,
     "n": 1
    },
@@ -4263,36 +6276,6 @@
     "n": 1
    },
    {
-    "item": "pomelo",
-    "basis": "lb",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 0.99,
-      "pack": "Black Weekend Produce Specials",
-      "bulk": []
-     }
-    },
-    "best": 0.99,
-    "worst": 0.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "pork back ribs, bone-in",
-    "basis": "lb",
-    "stores": {
-     "Kroger": {
-      "ppu": 2.49,
-      "pack": "bone-in pork back ribs; ad Nov 27-Dec 1",
-      "bulk": []
-     }
-    },
-    "best": 2.49,
-    "worst": 2.49,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "pork belly",
     "basis": "lb",
     "stores": {
@@ -4308,32 +6291,47 @@
     "n": 1
    },
    {
-    "item": "pork shoulder roast, bone-in",
+    "item": "pork loin chops, boneless, Texas Style BBQ seasoned",
     "basis": "lb",
     "stores": {
-     "Kroger": {
-      "ppu": 1.99,
-      "pack": "bone-in pork shoulder roast; ad Nov 27-Dec 1",
+     "H-E-B": {
+      "ppu": 3.99,
+      "pack": "Ad Dec 2-8; Simply Seasoned boneless pork loin or ribeye chops, your choice",
       "bulk": []
      }
     },
-    "best": 1.99,
-    "worst": 1.99,
+    "best": 3.99,
+    "worst": 3.99,
     "save": 0.0,
     "n": 1
    },
    {
-    "item": "pork tenderloin, boneless",
+    "item": "pork shoulder roast, bone-in",
     "basis": "lb",
     "stores": {
      "Kroger": {
-      "ppu": 2.99,
-      "pack": "boneless whole pork tenderloin; ad Nov 27-Dec 1",
+      "ppu": 0.99,
+      "pack": "Ad Dec 2-8; 3-day sale Sat-Mon Dec 5-7, limit 2",
       "bulk": []
      }
     },
-    "best": 2.99,
-    "worst": 2.99,
+    "best": 0.99,
+    "worst": 0.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "pork spareribs",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 2.27,
+      "pack": "heb.com price-cut price Dec 4; avg 5.5 lb",
+      "bulk": []
+     }
+    },
+    "best": 2.27,
+    "worst": 2.27,
     "save": 0.0,
     "n": 1
    },
@@ -4368,32 +6366,47 @@
     "n": 1
    },
    {
-    "item": "purified water, 24 pk",
+    "item": "ramen noodles, curry",
     "basis": "each",
     "stores": {
-     "Kroger": {
-      "ppu": 2.49,
-      "pack": "with coupon. $2.49 Weekly Digital Coupon (limit 5 per transaction), sale $3.99",
+     "Big Basket": {
+      "ppu": 1.99,
+      "pack": "Weekly Sale Dec 3-14, 280 g",
       "bulk": []
      }
     },
-    "best": 2.49,
-    "worst": 2.49,
+    "best": 1.99,
+    "worst": 1.99,
     "save": 0.0,
     "n": 1
    },
    {
-    "item": "raspberries, 6 oz",
+    "item": "raspberries or blackberries, 12 oz",
     "basis": "each",
     "stores": {
-     "H-E-B": {
-      "ppu": 1.77,
-      "pack": "or H-E-B mini seedless cucumbers 16 oz; ad Nov 27-Dec 1; ad transcription",
+     "Kroger": {
+      "ppu": 3.99,
+      "pack": "Ad Dec 2-8",
       "bulk": []
      }
     },
-    "best": 1.77,
-    "worst": 1.77,
+    "best": 3.99,
+    "worst": 3.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "red lentils",
+    "basis": "each",
+    "stores": {
+     "The Meat Grinder Market": {
+      "ppu": 2.5,
+      "pack": "2 bags for $5.00, 2 lb bags; spoken in reel DggN-rsh7Ph [20.7-22.7]",
+      "bulk": []
+     }
+    },
+    "best": 2.5,
+    "worst": 2.5,
     "save": 0.0,
     "n": 1
    },
@@ -4413,17 +6426,17 @@
     "n": 1
    },
    {
-    "item": "sausage, ground Italian, 16 oz",
+    "item": "salad bowl, Bistro, Bonduelle",
     "basis": "each",
     "stores": {
-     "Aldi": {
-      "ppu": 3.29,
-      "pack": "16 oz; ad Nov 25-Dec 1; single source, regional",
+     "H-E-B": {
+      "ppu": 1.97,
+      "pack": "Ad Dec 2-8; or russet potatoes 5 lb, your choice",
       "bulk": []
      }
     },
-    "best": 3.29,
-    "worst": 3.29,
+    "best": 1.97,
+    "worst": 1.97,
     "save": 0.0,
     "n": 1
    },
@@ -4443,47 +6456,17 @@
     "n": 1
    },
    {
-    "item": "shrimp, frozen cooked or raw, 12 oz",
-    "basis": "each",
-    "stores": {
-     "Kroger": {
-      "ppu": 4.99,
-      "pack": "12 oz bag, cooked or raw; $2 digital coupon off $6.99 shelf price; with coupon; ad Nov 27-Dec 1",
-      "bulk": []
-     }
-    },
-    "best": 4.99,
-    "worst": 4.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "shrimp, jumbo raw white",
+    "item": "shrimp, raw white, jumbo 16-25 ct",
     "basis": "lb",
     "stores": {
      "H-E-B": {
-      "ppu": 6.97,
-      "pack": "raw jumbo shrimp; ad Nov 27-Dec 1; ad transcription, not seen on heb.com",
+      "ppu": 8.97,
+      "pack": "Ad Dec 2-8; wild caught jumbo Texas Gulf shrimp, previously frozen, save up to $4/lb",
       "bulk": []
      }
     },
-    "best": 6.97,
-    "worst": 6.97,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "smoked sausage",
-    "basis": "each",
-    "stores": {
-     "Aldi": {
-      "ppu": 3.29,
-      "pack": "ad Nov 25-Dec 1; pack size not stated; single source, regional",
-      "bulk": []
-     }
-    },
-    "best": 3.29,
-    "worst": 3.29,
+    "best": 8.97,
+    "worst": 8.97,
     "save": 0.0,
     "n": 1
    },
@@ -4638,6 +6621,21 @@
     "n": 1
    },
    {
+    "item": "snacks, samrat",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 2.99,
+      "pack": "Weekly Sale Dec 3-14, per pack",
+      "bulk": []
+     }
+    },
+    "best": 2.99,
+    "worst": 2.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "soda, Pakola Ice Cream 250ml",
     "basis": "each",
     "stores": {
@@ -4664,6 +6662,21 @@
     },
     "best": 0.99,
     "worst": 0.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "strawberries, 1 lb",
+    "basis": "each",
+    "stores": {
+     "Kroger": {
+      "ppu": 2.99,
+      "pack": "Ad Dec 2-8, with coupon: $2 Super Saver digital, shelf $4.99",
+      "bulk": []
+     }
+    },
+    "best": 2.99,
+    "worst": 2.99,
     "save": 0.0,
     "n": 1
    },
@@ -4698,6 +6711,51 @@
     "n": 1
    },
    {
+    "item": "sugar, granulated, Baker's Corner, 4 lb",
+    "basis": "each",
+    "stores": {
+     "Aldi": {
+      "ppu": 2.79,
+      "pack": "Ad Dec 2-8",
+      "bulk": []
+     }
+    },
+    "best": 2.79,
+    "worst": 2.79,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "sugar, granulated, Great Value, 4 lb",
+    "basis": "each",
+    "stores": {
+     "Walmart": {
+      "ppu": 2.97,
+      "pack": "walmart.com online price Dec 4; varies by store, spot-check in app",
+      "bulk": []
+     }
+    },
+    "best": 2.97,
+    "worst": 2.97,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "tomatillos",
+    "basis": "lb",
+    "stores": {
+     "Kroger": {
+      "ppu": 0.99,
+      "pack": "Ad Dec 2-8",
+      "bulk": []
+     }
+    },
+    "best": 0.99,
+    "worst": 0.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "tuna, canned, 5 oz",
     "basis": "each",
     "stores": {
@@ -4716,14 +6774,14 @@
     "item": "turia",
     "basis": "lb",
     "stores": {
-     "Big Basket Stafford": {
-      "ppu": 0.99,
-      "pack": "Weekly Sale",
+     "Big Basket": {
+      "ppu": 1.29,
+      "pack": "Weekly Sale Dec 3-7",
       "bulk": []
      }
     },
-    "best": 0.99,
-    "worst": 0.99,
+    "best": 1.29,
+    "worst": 1.29,
     "save": 0.0,
     "n": 1
    },
@@ -4788,6 +6846,21 @@
     "n": 1
    },
    {
+    "item": "walnuts, inshell Chandler",
+    "basis": "lb",
+    "stores": {
+     "Al Madina Supermarket": {
+      "ppu": 2.27,
+      "pack": "22 lb bag",
+      "bulk": []
+     }
+    },
+    "best": 2.27,
+    "worst": 2.27,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "wedges, Opa 1000 g",
     "basis": "each",
     "stores": {
@@ -4801,29 +6874,54 @@
     "worst": 5.99,
     "save": 0.0,
     "n": 1
-   }
-  ],
-  "Spices & masalas": [
+   },
    {
-    "item": "methi leaves",
-    "basis": "each",
+    "item": "white pumpkin, cut",
+    "basis": "lb",
     "stores": {
-     "World Food Warehouse": {
-      "ppu": 1.49,
-      "pack": "Black Weekend Produce Specials, per bunch",
-      "bulk": []
-     },
-     "Big Basket Stafford": {
-      "ppu": 0.99,
-      "pack": "Weekly Sale, per bunch",
+     "Big Basket": {
+      "ppu": 0.69,
+      "pack": "Weekly Sale Dec 3-7",
       "bulk": []
      }
     },
-    "best": 0.99,
-    "worst": 1.49,
-    "save": 0.5,
-    "n": 2
+    "best": 0.69,
+    "worst": 0.69,
+    "save": 0.0,
+    "n": 1
    },
+   {
+    "item": "yellow pumpkin, cut",
+    "basis": "lb",
+    "stores": {
+     "Big Basket": {
+      "ppu": 0.49,
+      "pack": "Weekly Sale Dec 3-7",
+      "bulk": []
+     }
+    },
+    "best": 0.49,
+    "worst": 0.49,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "zucchini",
+    "basis": "lb",
+    "stores": {
+     "Aldi": {
+      "ppu": 1.39,
+      "pack": "Ad Dec 2-8",
+      "bulk": []
+     }
+    },
+    "best": 1.39,
+    "worst": 1.39,
+    "save": 0.0,
+    "n": 1
+   }
+  ],
+  "Spices & masalas": [
    {
     "item": "Colgate toothpaste",
     "basis": "each",
@@ -4855,6 +6953,36 @@
     "n": 1
    },
    {
+    "item": "butter, salted sticks, Hill Country Fare, 4 ct",
+    "basis": "each",
+    "stores": {
+     "H-E-B": {
+      "ppu": 2.78,
+      "pack": "heb.com list price Dec 4; price cut from $2.98",
+      "bulk": []
+     }
+    },
+    "best": 2.78,
+    "worst": 2.78,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "butter, sweet cream salted sticks, H-E-B, 4 ct",
+    "basis": "each",
+    "stores": {
+     "H-E-B": {
+      "ppu": 3.58,
+      "pack": "heb.com list price Dec 4; price cut from $3.98",
+      "bulk": []
+     }
+    },
+    "best": 3.58,
+    "worst": 3.58,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "butter, unsalted, Nurpur 200 g",
     "basis": "each",
     "stores": {
@@ -4866,6 +6994,36 @@
     },
     "best": 4.99,
     "worst": 4.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "methi leaves",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 0.99,
+      "pack": "Weekly Sale Dec 3-7, per bunch",
+      "bulk": []
+     }
+    },
+    "best": 0.99,
+    "worst": 0.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "ramen noodles, masala",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 2.99,
+      "pack": "Weekly Sale Dec 3-14, 480 g",
+      "bulk": []
+     }
+    },
+    "best": 2.99,
+    "worst": 2.99,
     "save": 0.0,
     "n": 1
    },
@@ -5018,9 +7176,84 @@
     "worst": 0.99,
     "save": 0.0,
     "n": 1
+   },
+   {
+    "item": "sugar, brown or powdered, Kroger, 2 lb",
+    "basis": "each",
+    "stores": {
+     "Kroger": {
+      "ppu": 2.0,
+      "pack": "Ad Dec 2-8; or flour 5 lb same price",
+      "bulk": []
+     }
+    },
+    "best": 2.0,
+    "worst": 2.0,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "sugar, powdered or brown, Baker's Corner, 32 oz",
+    "basis": "each",
+    "stores": {
+     "Aldi": {
+      "ppu": 1.85,
+      "pack": "Ad Dec 2-8",
+      "bulk": []
+     }
+    },
+    "best": 1.85,
+    "worst": 1.85,
+    "save": 0.0,
+    "n": 1
    }
   ],
   "Dals & beans": [
+   {
+    "item": "chana dal",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 3.99,
+      "pack": "Weekly Sale Dec 3-14, 4 lb bag",
+      "bulk": []
+     }
+    },
+    "best": 3.99,
+    "worst": 3.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chana dalia",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 2.49,
+      "pack": "Weekly Sale Dec 3-14, 400 g",
+      "bulk": []
+     }
+    },
+    "best": 2.49,
+    "worst": 2.49,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chickpeas",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 8.99,
+      "pack": "Weekly Sale Dec 3-14, 12 pack",
+      "bulk": []
+     }
+    },
+    "best": 8.99,
+    "worst": 8.99,
+    "save": 0.0,
+    "n": 1
+   },
    {
     "item": "chickpeas, Ziyad 15 oz",
     "basis": "each",
@@ -5058,6 +7291,51 @@
      "Meat Grinder Market": {
       "ppu": 5.99,
       "pack": "Shelf price on tag in reel DgViHUZQ9Tt frame 13, read at full res: '5.99 ANDALUS KAAK SESAME 400G'",
+      "bulk": []
+     }
+    },
+    "best": 5.99,
+    "worst": 5.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "kabuli chana",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 3.99,
+      "pack": "Weekly Sale Dec 3-14, 4 lb bag",
+      "bulk": []
+     }
+    },
+    "best": 3.99,
+    "worst": 3.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "masoor dal",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 3.99,
+      "pack": "Weekly Sale Dec 3-14, 4 lb bag",
+      "bulk": []
+     }
+    },
+    "best": 3.99,
+    "worst": 3.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "peanuts, jumbo",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 5.99,
+      "pack": "Weekly Sale Dec 3-14, 4 lb bag",
       "bulk": []
      }
     },
@@ -5121,8 +7399,7 @@
    "qty": 3,
    "stores": {
     "World Food Warehouse": 2.37,
-    "Prime Bazaar": 10.47,
-    "H-E-B": 2.97
+    "Prime Bazaar": 10.47
    }
   },
   {
@@ -5139,8 +7416,6 @@
    "qty": 1,
    "stores": {
     "H-E-B": 1.67,
-    "Kroger": 1.49,
-    "Aldi": 1.85,
     "Walmart": 1.67
    }
   },
@@ -5149,7 +7424,8 @@
    "basis": "lb",
    "qty": 2,
    "stores": {
-    "Prime Bazaar": 11.98
+    "Prime Bazaar": 11.98,
+    "The Meat Grinder Market": 5.98
    }
   },
   {
@@ -5161,19 +7437,19 @@
    }
   },
   {
-   "item": "yellow onions, 3 lb",
-   "basis": "each",
-   "qty": 5,
-   "stores": {
-    "Aldi": 13.25
-   }
-  },
-  {
    "item": "white potato",
    "basis": "lb",
    "qty": 5,
    "stores": {
-    "World Food Warehouse": 3.95
+    "Big Basket": 3.95
+   }
+  },
+  {
+   "item": "ginger, organic",
+   "basis": "lb",
+   "qty": 1,
+   "stores": {
+    "Big Basket": 1.49
    }
   }
  ],
@@ -5187,27 +7463,27 @@
    "n": 4
   },
   "World Food Warehouse": {
-   "total": 38.96,
-   "n": 3
+   "total": 35.01,
+   "n": 2
   },
   "H-E-B": {
-   "total": 4.64,
-   "n": 2
-  },
-  "Kroger": {
-   "total": 1.49,
+   "total": 1.67,
    "n": 1
-  },
-  "Aldi": {
-   "total": 15.1,
-   "n": 2
   },
   "Walmart": {
    "total": 1.67,
    "n": 1
+  },
+  "The Meat Grinder Market": {
+   "total": 5.98,
+   "n": 1
+  },
+  "Big Basket": {
+   "total": 5.44,
+   "n": 2
   }
  },
- "basket_split_total": 92.16,
+ "basket_split_total": 74.58,
  "basket_items_found": 9,
  "basket_items": 12
 }

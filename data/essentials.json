@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-30",
+ "updated": "2026-12-04",
  "purpose": "Track C taxonomy v2 (home essentials tree) mapped to canonical items in the price database. A stock-up price is set only from a real, sourced deal price; where no deal price exists yet it stays null and the board shows 'baseline building' instead of a made-up number.",
  "categories": [
   {
@@ -143,10 +143,10 @@
   {
    "store": "Dollar General",
    "cadence": "Penny list every Tuesday; seasonal resets after each holiday",
-   "current_note": "No readable Dec 1 penny list found this run - the Bargain Hunters DG Penny List FB group posts since Nov 27 were mostly Amazon/home-deal spam plus one 'My Monday pennies' photo too garbled to read. The Nov 20 categories are NOT carried forward. Scan in the DG app first, not guaranteed at every store.",
-   "verified": "UNVERIFIED",
-   "source": "Bargain Hunters DG Penny List & Clearance Deals (FB), read Nov 30, 2026",
-   "updated": "2026-11-30"
+   "current_note": "Penny list effective Tue Dec 1: 3 DG Health allergy items at $0.01 - Children's Allergy Relief Loratadine ODT 10 ct, Children's Allergy Relief Nasal Spray, Allergy Relief Loratadine ODT 30 ct (UPCs on the Coupons tab). No new markdowns this week. Scan in the DG app before checkout; not guaranteed at every store.",
+   "verified": "VERIFIED",
+   "source": "TheFreebieGuy penny list + Penny Pinchin\u2019 Mom, read Dec 4, 2026",
+   "updated": "2026-12-04"
   },
   {
    "store": "Kroger",
@@ -154,39 +154,39 @@
    "current_note": "No specific clearance note captured this week. Aggregator-sourced clearance stays UNVERIFIED until checked in the app.",
    "verified": "UNVERIFIED",
    "source": "Standing rule, coupons research Oct 24, 2026",
-   "updated": "2026-11-30"
+   "updated": "2026-12-04"
   },
   {
    "store": "CVS",
    "cadence": "Seasonal clearance after holidays",
    "current_note": "No clearance note captured this week - not checked means not checked, never 'no clearance'.",
    "verified": "UNVERIFIED",
-   "source": "Monday sweep, Nov 30, 2026",
-   "updated": "2026-11-30"
+   "source": "Friday sweep, Dec 4, 2026",
+   "updated": "2026-12-04"
   },
   {
    "store": "Walgreens",
    "cadence": "Seasonal clearance after holidays",
    "current_note": "No clearance note captured this week - not checked means not checked, never 'no clearance'.",
    "verified": "UNVERIFIED",
-   "source": "Monday sweep, Nov 30, 2026",
-   "updated": "2026-11-30"
+   "source": "Friday sweep, Dec 4, 2026",
+   "updated": "2026-12-04"
   },
   {
    "store": "Target",
    "cadence": "Endcap clearance, markdown cadence varies by department",
    "current_note": "No clearance note captured this week - not checked means not checked, never 'no clearance'.",
    "verified": "UNVERIFIED",
-   "source": "Monday sweep, Nov 30, 2026",
-   "updated": "2026-11-30"
+   "source": "Friday sweep, Dec 4, 2026",
+   "updated": "2026-12-04"
   },
   {
    "store": "Walmart",
    "cadence": "Clearance aisles + seasonal resets",
    "current_note": "No clearance note captured this week - not checked means not checked, never 'no clearance'.",
    "verified": "UNVERIFIED",
-   "source": "Monday sweep, Nov 30, 2026",
-   "updated": "2026-11-30"
+   "source": "Friday sweep, Dec 4, 2026",
+   "updated": "2026-12-04"
   }
  ]
 }

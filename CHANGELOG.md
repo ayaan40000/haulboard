@@ -2,6 +2,10 @@
 
 All notable deployments of the public HaulBoard page. Weekly content refreshes (new prices and deals) happen every Friday and are summarised in the commit message; this log tracks structural and feature changes.
 
+## 2026-12-04 — Friday refresh + Coupons renderer checked in
+- Weekly refresh: 1,864 prices filed. Headline: H-E-B Country Pride chicken leg quarters 10 lb, $0.60/lb ($5.96, VERIFIED on heb.com). Coupons view now holds 83 deals (45 carried from Dec 1, 38 new): Dollar General DOUBLE Saturday Dec 5 ($5/$25 and $10/$40, $10/$30 Sun Dec 6) with five Real Deal Dealer $10/$40 scenarios (best $5.25 pay), a Living Rich With Coupons $10/$40 basket that works as drawn ($16.70), Martha Granger, Brittany Rose and Nisha Bayless scenarios, the DG 3-Day Sale, and a readable Dec 1 penny list (3 DG Health allergy items at $0.01). New free-food pantry: Streams of Joy Houston (Sat Dec 5, Wed Dec 9, Sat Dec 12). Big Basket weekly sale Dec 3–14; Al Aqsa Qurbani-style beef $5.49/lb Sat–Sun.
+- The Coupons view is now rendered by a checked-in `render-coupons.py` (workspace, `github-pages/docs/DEVELOPMENT.md` contract) — verified byte-identical against the Dec 1 output before this run, so the Friday run no longer depends on an ad-hoc render. Validation: PASS — 56 marker pairs, 420 Add buttons, 638,376 bytes.
+
 ## 2026-12-01 — Coupons fixes from the screenshot verification
 - Twelve Dollar General manufacturer coupons carried generic labels ("$4 manufacturer coupon") that made Clip first rows indistinguishable; each now names its product ("$4 off Purex (manufacturer)" etc.) in the data file, Clip first and the deal cards.
 - Desktop only: the sticky controls bar offset raised (112px → 132px) so it clears the stacked header + tab bar without slicing cards while scrolling. Phone layout was already correct (bottom tab bar, 56px header) and is unchanged.
