@@ -17,16 +17,21 @@ persistence stays, Add buttons keep the existing `data-item` contract
 
 ## 1. Final block order — what stays, merges, dies
 
-The Coupons view contains exactly four blocks, in this order:
+The Coupons view contains exactly five blocks, in this order (owner
+rework, Dec 5, 2026 — the Saturday-morning flow: see the picks, chart a
+plan, clip, go):
 
 1. **Controls bar** (static shell, not regenerated) — filter, sort, group.
    §3.
-2. **Clip first** (`SECTION: clip-first`, generated) — the clip checklist,
+2. **Recommended this week** (`SECTION: recommended`, generated) — the
+   week's 1–3 picks as full cards (§2.5). This is the start of the
+   Saturday flow: top picks first.
+3. **Clip first** (`SECTION: clip-first`, generated) — the clip checklist,
    now *derived from the deals on the page* (§2.3). It is no longer a
    hand-written summary.
-3. **The deal list** (`SECTION: deal-list`, generated) — every deal of the
+4. **The deal list** (`SECTION: deal-list`, generated) — every deal of the
    week, once, grouped and collapsible. §2.
-4. **Nothing else.** The view ends with the last deal group and one closing
+5. **Nothing else.** The view ends with the last deal group and one closing
    line: "Deals as posted by the couponers and the Friday run — poster math
    is the poster's, not recomputed." (smallprint, static).
 
@@ -85,6 +90,20 @@ place; the chevron rotates. No page jump, no reload.
 
 ### 2.2 Expanded card — fixed order
 
+0. **Scenario lead-in** (scenario cards only, §5 `kind`): a **Reference
+   line** — "Reference: source post ↗ · posted by <creator>", linking the
+   deal's `source_url` (the exact post), falling back to the creator's
+   page (`creator_url`) when no post URL was captured. The scenario card
+   also carries a `Scenario` tag on its collapsed header line. Its clip
+   list (step 2) is headed **"Coupons it calls for"**, not "What to clip".
+   A deal with `transactions` (§5) replaces steps 1–3 with one block per
+   transaction — **Transaction 1 / Transaction 2** — each with its own
+   What to buy table, its own "Coupons it calls for" clip list, and its
+   own math lines; the scenario warning, when present, renders once,
+   above the first transaction. Splits are recorded only where the
+   source deal genuinely requires separate transactions (e.g. two store
+   threshold coupons that cannot stack) — never invented for
+   single-transaction deals.
 1. **What to buy** — the item table (existing `.items` styles): one row per
    item — `Qty ×`, item name, price each, line total (qty × each) where the
    price is known. Each item name carries its `Search: <item> ↗` link
@@ -119,6 +138,13 @@ place; the chevron rotates. No page jump, no reload.
 
 ### 2.3 Clip first — the checklist, derived
 
+- **Collapsible** (owner, Dec 5, 2026): the block is headed by a toggle
+  button showing the coupon count ("Clip first — N coupons · M apps").
+  Default: **collapsed** — the checklist no longer eats the top of the
+  view. The open/closed choice persists on-device in the
+  `haulboard-coupons-ui-v1` state (`clipOpen`), the same store as the
+  filter/sort/group selections. The per-store auto-collapse when fully
+  ticked (below) is unchanged and works inside the expanded body.
 - Built at generation time from the coupons of **all deals in the list**,
   deduped by coupon `id` (§5). A coupon used by three deals appears once,
   with a muted note "used in 3 deals below".
@@ -147,12 +173,43 @@ Saturday stacks need separate baskets." / "Shop Saturday baskets before
 ~3 PM — next week's prices can break the threshold." Tips are shopper
 instructions only; commentary about sources or the run never appears here.
 
+### 2.5 Recommended this week — the picks
+
+At the top of the view (§1 block 2), 1–3 deals chosen by the run, each
+rendered as its **full card** (the same card markup as the list — one
+deal, rendered from the same JSON entry, not a separate deal record)
+with two additions: a visible **Deal of the week** badge (first badge
+slot, also shown on the deal's card in the main list) and the
+`pick_reason` line under the title.
+
+**Picks rule (standing, from Dec 5, 2026):** every weekly Coupons
+rebuild selects 1–3 deals of the week and marks them (`pick` +
+`pick_reason`). Criteria, in order: biggest **real** saving (basket
+value vs what is paid at the register); freebies and moneymakers rank
+high; the deal must still be valid this week; it must be runnable on
+the owner's accounts — DG picks are $10-off-$40 builds only (never
+$10/$30 or $5/$25-only), and no deal whose payoff is only rewards for a
+future trip unless its out-of-pocket is also near-zero. One strong pick
+beats three weak ones. The run appends each week's picks to
+`data/coupons-picks-log.json` (board date, deal ids, titles, reasons)
+so the next run picks fresh ones and can see what was picked before.
+
+**Rebate stacking:** where a source post stacks a rebate app (Ibotta,
+Checkout 51, Fetch, Shopkick) on a scenario, the rebate is the deal's
+`get_back` with the app as `get_back_label` — it renders as its own
+math line ("You get back $X Ibotta — for a future trip") and the
+headline net includes it, labelled. A rebate deal whose offers cannot
+be verified as still live ships UNVERIFIED or not at all — never as a
+verified pick.
+
 ---
 
 ## 3. Controls — filter, sort, group
 
-One sticky controls bar directly under the view title (sticks under the
-app header like the Compare filter bar). Three rows, all 44px targets:
+One controls bar directly under the view title. **Not sticky** (owner
+change, Dec 4, 2026): the bar scrolls away with the page — pinned filters
+ate most of the phone viewport and left the deals almost no room. Three
+rows, all 44px targets:
 
 - **Row 1 — store filter chips** (single-select): `All` + one chip per
   store that has deals this week, generated from the data (this week:
@@ -172,6 +229,12 @@ Above the list, a count line that updates with the controls:
 "23 deals · 4 stores · 6 free or moneymaker". When a filter combination
 matches nothing: one line, "No deals match — clear filters", with a
 44px Clear button.
+
+**Scenario-first ordering** (owner, Dec 5, 2026): inside every group,
+scenario cards (`kind: "scenario"`) come **first**, then single-item
+deals; the selected sort applies within each of the two classes. The
+scenarios are the plan-able baskets — they lead, the one-off items
+follow.
 
 **Grouping and collapse:** groups render in a fixed order — by store:
 groups ordered by their cheapest net deal, best first; by creator:
@@ -247,6 +310,11 @@ omits that element, never invents it:
 | `net` | number \| null | Net after rewards; negative = moneymaker. Derived badges read this field only. |
 | `valid_from`, `valid_to` | string | ISO dates (`2026-11-29`). The free-text `valid` string in today's JSON is abolished — the Ends badge and Ends-soon sort need real dates. |
 | `scenario` | object \| null | `{name: string, warning: string}` for stacked/threshold scenarios (DG Saturday). `warning` is the one line the shopper must know before ringing up. |
+| `kind` | string \| absent | `"scenario"` for a multi-item basket built on a store threshold coupon (owner rework, Dec 5, 2026). Absent = single-item deal. Drives scenario-first ordering (§3), the Scenario tag, the Reference line and the "Coupons it calls for" heading (§2.2). |
+| `source_url` | string \| null | The exact source post/reel URL for this deal. The scenario Reference line uses it, falling back to `creator_url`. Null when only the creator page is known. |
+| `transactions` | array \| absent | For deals that genuinely require more than one transaction: `{label, items, coupons, shelf_total, pay, get_back, get_back_label, net}` per transaction (§2.2 step 0). The deal-level `items`/`coupons` then hold the concatenation/union (counts + Clip first derivation read them); the card body renders the transaction blocks instead of the flat sections. Never invent a split. |
+| `pick` | number \| null | 1–3 = this week's Recommended rank (§2.5). Set by the run under the picks rule; at most 3 deals carry it. |
+| `pick_reason` | string \| null | One line, the numbers: why this pick (basket value vs pay). Required whenever `pick` is set. Renders under the title in the Recommended strip. |
 | `verified` | boolean | False renders the UNVERIFIED badge and bars the Top deal badge. |
 | `rank` | number \| null | 1–5 across the whole week = Top deal badge. Set by the run, never inferred by the page. |
 | `conditions` | string \| null | Short limits text ("limit 1", "Saturday only"). One line max. |
@@ -304,6 +372,29 @@ still applies — a deal whose `valid_to` is before the board date gets the
    records in the repo.
 8. **Expiry as a separate table of duplicates.** Fix: Ends badge +
    Ends-soon sort (§1, §3). A deal's urgency lives on its card.
+
+---
+
+## 7. Next step — product identification on scenario cards (spec'd Dec 5, 2026, not yet built)
+
+Owner's Saturday flow needs in-store product matching to be foolproof:
+
+- **Size/count on every scenario item line** — already the data
+  discipline (item names carry size/count: "Persil detergent 150-load",
+  "Angel Soft 8=32"); the run enforces it when building scenario deals.
+- **Codes where the source shows them** — when a source graphic prints
+  a barcode number, UPC, SKU or DPCI, record it on the item (`upc`
+  field; it already renders in the item cell for penny rows — extend
+  the render to scenario items). Most couponer graphics do not print
+  codes; absence stays null, never guessed.
+- **Source image on the card** — where a scenario's source graphic is
+  saved locally (workspace `fb-goldmine/`, the sweep folders), show it
+  small on the expanded scenario card so the shopper can visually match
+  the products in the aisle. **Blocked today:** the repo publish path
+  (`github push-files`) carries text only, so repo-hosted images cannot
+  ship through it; this step waits on a binary-capable publish route or
+  an external image host decision. Do not hotlink Facebook CDN URLs —
+  they expire.
 
 ---
 

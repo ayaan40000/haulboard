@@ -6,9 +6,9 @@
  },
  "store_tips": {
   "Dollar General": [
-   "Only ONE DG store coupon per transaction \u2014 Saturday needs two separate baskets for the $5 off $25 and the $10 off $40.",
-   "Do NOT clip the $5 off $25 digital when running a $10 off $40 basket \u2014 it fires first and blocks the $10.",
-   "Shop Saturday baskets before ~3 PM \u2014 next week's sale prices can activate early Saturday afternoon and drop a basket below the threshold."
+   "Only ONE DG store coupon per transaction — Saturday needs two separate baskets for the $5 off $25 and the $10 off $40.",
+   "Do NOT clip the $5 off $25 digital when running a $10 off $40 basket — it fires first and blocks the $10.",
+   "Shop Saturday baskets before ~3 PM — next week's sale prices can activate early Saturday afternoon and drop a basket below the threshold."
   ],
   "CVS": [
    "ExtraBucks are for a future trip, not a checkout discount."
@@ -17,15 +17,15 @@
    "Register Rewards and Walgreens Cash are future-trip money, not checkout discounts."
   ],
   "Target": [
-   "Activate Circle offers before you shop \u2014 bonus offers are account-specific."
+   "Activate Circle offers before you shop — bonus offers are account-specific."
   ],
   "Kroger": [
    "Ad cycle runs Wed-Tue; this week's digitals end Tue Dec 8.",
-   "Friday Dec 4 is a 4X fuel-points day \u2014 clip the digital coupon in the Kroger app.",
-   "5X Digital Coupon Event, final week \u2014 participating digitals usable up to 5x per transaction, unlimited transactions, 5X fuel points."
+   "Friday Dec 4 is a 4X fuel-points day — clip the digital coupon in the Kroger app.",
+   "5X Digital Coupon Event, final week — participating digitals usable up to 5x per transaction, unlimited transactions, 5X fuel points."
   ],
   "Walmart": [
-   "Claim Walmart Cash offers in the app before you buy \u2014 Walmart Cash and Ibotta can't both be claimed on the same item."
+   "Claim Walmart Cash offers in the app before you buy — Walmart Cash and Ibotta can't both be claimed on the same item."
   ]
  },
  "deals": [
@@ -1001,11 +1001,12 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "One store coupon per transaction \u2014 this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket."
+    "warning": "One store coupon per transaction — this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket."
    },
    "verified": true,
    "rank": null,
-   "conditions": "Poster states $29 total coupon savings; quantities, shelf prices and the final pay total were not legible in the post \u2014 check the original graphic in the Couponning Stores group."
+   "conditions": "Poster states $29 total coupon savings; quantities, shelf prices and the final pay total were not legible in the post — check the original graphic in the Couponning Stores group.",
+   "kind": "scenario"
   },
   {
    "id": "target-rdd-febreze-air-mist",
@@ -1376,7 +1377,7 @@
   {
    "id": "dg-saturday-store-coupons",
    "dedupe_key": "dollar general|any basket 25 or 40 sat 30 sun",
-   "title": "Saturday store coupons: $5 off $25 \u00b7 $10 off $40 \u00b7 $10 off $30",
+   "title": "Saturday store coupons: $5 off $25 · $10 off $40 · $10 off $30",
    "store": "Dollar General",
    "creator": "Crystal's Coupon Corner",
    "creator_url": "https://www.youtube.com/watch?v=EBv8plLHaY4",
@@ -1386,7 +1387,7 @@
    "items": [
     {
      "qty": 1,
-     "name": "Any basket \u2014 $25+ or $40+ (Sat), $30+ (Sun)",
+     "name": "Any basket — $25+ or $40+ (Sat), $30+ (Sun)",
      "price_each": null,
      "upc": null
     }
@@ -1420,11 +1421,11 @@
    "valid_to": "2026-12-06",
    "scenario": {
     "name": "DG Saturday store coupons",
-    "warning": "One store coupon per transaction \u2014 the $5 off $25 and $10 off $40 do NOT stack. Plan two separate Saturday baskets."
+    "warning": "One store coupon per transaction — the $5 off $25 and $10 off $40 do NOT stack. Plan two separate Saturday baskets."
    },
    "verified": false,
    "rank": null,
-   "conditions": "Thresholds counted pre-tax, after instant savings, before manufacturer coupons. Clip all three now \u2014 loaded a week early; popular DG digitals can fill up or disappear."
+   "conditions": "Thresholds counted pre-tax, after instant savings, before manufacturer coupons. Clip all three now — loaded a week early; popular DG digitals can fill up or disappear."
   },
   {
    "id": "dg-gain-3-for-10",
@@ -1437,7 +1438,7 @@
    "items": [
     {
      "qty": 3,
-     "name": "Gain \u2014 Liquid, Flings!, Fireworks, Softener or Sheets (assorted)",
+     "name": "Gain — Liquid, Flings!, Fireworks, Softener or Sheets (assorted)",
      "price_each": null,
      "upc": null
     }
@@ -1453,7 +1454,7 @@
    "scenario": null,
    "verified": false,
    "rank": null,
-   "conditions": "No coupon needed \u2014 sale price at the shelf. Regular ~$9.95 each, varies by variety."
+   "conditions": "No coupon needed — sale price at the shelf. Regular ~$9.95 each, varies by variety."
   },
   {
    "id": "dg-holiday-food-basket",
@@ -1543,12 +1544,12 @@
    "scenario": null,
    "verified": false,
    "rank": null,
-   "conditions": "Sat Dec 5 only \u00b7 24 Days of Savings \u00b7 50% off at the shelf, then the $5 off $25 Saturday coupon."
+   "conditions": "Sat Dec 5 only · 24 Days of Savings · 50% off at the shelf, then the $5 off $25 Saturday coupon."
   },
   {
    "id": "dg-tide-4-off",
    "dedupe_key": "dollar general|tide evo 42 ct power pods 45 ct or liquid laundry detergent 117 125 oz",
-   "title": "Tide evo 42 ct / Power Pods 45 ct / Liquid 117\u2013125 oz",
+   "title": "Tide evo 42 ct / Power Pods 45 ct / Liquid 117–125 oz",
    "store": "Dollar General",
    "creator": "dgsaver.com",
    "creator_url": "https://dgsaver.com/couponing/",
@@ -1584,7 +1585,7 @@
   {
    "id": "dg-purex-2-off",
    "dedupe_key": "dollar general|purex liquid laundry detergent 128 150 oz natural elements fresh lilies",
-   "title": "Purex Liquid Laundry Detergent 128\u2013150 oz, $2 off",
+   "title": "Purex Liquid Laundry Detergent 128–150 oz, $2 off",
    "store": "Dollar General",
    "creator": "Penny and Deals With AJ",
    "creator_url": "https://facebook.com/groups/couponningstores/permalink/2213813522543302/",
@@ -1672,7 +1673,7 @@
    "coupons": [
     {
      "id": "walmart-febreze-bathroom-wc",
-     "label": "$2.50 Walmart Cash offer \u2014 claim before buying",
+     "label": "$2.50 Walmart Cash offer — claim before buying",
      "type": "rebate",
      "clip_before": true
     }
@@ -1687,7 +1688,7 @@
    "scenario": null,
    "verified": false,
    "rank": null,
-   "conditions": "Claim the Walmart Cash offer in the app before buying. Walmart Cash and Ibotta cannot both be claimed on the same item. Offers rotate \u2014 check the app."
+   "conditions": "Claim the Walmart Cash offer in the app before buying. Walmart Cash and Ibotta cannot both be claimed on the same item. Offers rotate — check the app."
   },
   {
    "id": "walgreens-colgate-mouthwash-2",
@@ -1764,7 +1765,7 @@
   {
    "id": "target-giftcards-10",
    "dedupe_key": "target|target giftcard 100 example",
-   "title": "Target GiftCards, 10% off (Dec 5\u20136)",
+   "title": "Target GiftCards, 10% off (Dec 5–6)",
    "store": "Target",
    "creator": "Friday run",
    "creator_url": null,
@@ -1795,7 +1796,7 @@
    "scenario": null,
    "verified": true,
    "rank": null,
-   "conditions": "Dec 5\u20136 only \u00b7 up to $500 in GiftCards per transaction (max $50 off) \u00b7 Circle members only. From Target's corporate press release."
+   "conditions": "Dec 5–6 only · up to $500 in GiftCards per transaction (max $50 off) · Circle members only. From Target's corporate press release."
   },
   {
    "id": "dg-rdd-scenario-1",
@@ -1920,11 +1921,12 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "One store coupon per transaction \u2014 this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket."
+    "warning": "One store coupon per transaction — this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket."
    },
    "verified": true,
    "rank": 1,
-   "conditions": "Instant: $3 off $9 Colgate/Softsoap/Irish Spring, exp Dec 5. Scan to verify coupons attach; prices may vary by store."
+   "conditions": "Instant: $3 off $9 Colgate/Softsoap/Irish Spring, exp Dec 5. Scan to verify coupons attach; prices may vary by store.",
+   "kind": "scenario"
   },
   {
    "id": "dg-rdd-scenario-2",
@@ -2055,11 +2057,12 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "One store coupon per transaction \u2014 this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket."
+    "warning": "One store coupon per transaction — this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket."
    },
    "verified": true,
    "rank": 2,
-   "conditions": "Instant: $3 off $9 Colgate/Softsoap/Irish Spring, exp Dec 5. Scan to verify coupons attach; prices may vary by store."
+   "conditions": "Instant: $3 off $9 Colgate/Softsoap/Irish Spring, exp Dec 5. Scan to verify coupons attach; prices may vary by store.",
+   "kind": "scenario"
   },
   {
    "id": "dg-rdd-scenario-3",
@@ -2134,7 +2137,7 @@
     },
     {
      "id": "dg-store-6-off",
-     "label": "DG store coupon $6.00 (Buy TWO, Get offer \u2014 graphic text cut off)",
+     "label": "DG store coupon $6.00 (Buy TWO, Get offer — graphic text cut off)",
      "type": "store",
      "clip_before": false
     },
@@ -2196,11 +2199,14 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "One store coupon per transaction \u2014 this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket."
+    "warning": "One store coupon per transaction — this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket."
    },
    "verified": true,
    "rank": 3,
-   "conditions": "Instant: $3 off $9 Colgate/Softsoap/Irish Spring applied 3x ($9), exp Dec 5. The $6 DG store coupon's full wording is cut off in the graphic \u2014 verify in the DG app. Scan to verify coupons attach; prices may vary by store."
+   "conditions": "Instant: $3 off $9 Colgate/Softsoap/Irish Spring applied 3x ($9), exp Dec 5. The $6 DG store coupon's full wording is cut off in the graphic — verify in the DG app. Scan to verify coupons attach; prices may vary by store.",
+   "kind": "scenario",
+   "pick": 2,
+   "pick_reason": "$64.20 basket for $10.70 out of pocket — the poster's printed math, every coupon in the DG app."
   },
   {
    "id": "dg-rdd-scenario-4",
@@ -2301,11 +2307,12 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "One store coupon per transaction \u2014 this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket."
+    "warning": "One store coupon per transaction — this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket."
    },
    "verified": true,
    "rank": null,
-   "conditions": "Sale/promo: Tylenol Precise $6.50 (reg $7.00), Simply Saline $6.95 (reg $9.25) \u2014 $2.80 off. Scan to verify coupons attach; prices may vary by store."
+   "conditions": "Sale/promo: Tylenol Precise $6.50 (reg $7.00), Simply Saline $6.95 (reg $9.25) — $2.80 off. Scan to verify coupons attach; prices may vary by store.",
+   "kind": "scenario"
   },
   {
    "id": "dg-rdd-scenario-5",
@@ -2400,11 +2407,12 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "One store coupon per transaction \u2014 this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket."
+    "warning": "One store coupon per transaction — this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket."
    },
    "verified": true,
    "rank": null,
-   "conditions": "Instant: $3 off $9 Colgate/Softsoap/Irish Spring, exp Dec 5. Scan to verify coupons attach; prices may vary by store."
+   "conditions": "Instant: $3 off $9 Colgate/Softsoap/Irish Spring, exp Dec 5. Scan to verify coupons attach; prices may vary by store.",
+   "kind": "scenario"
   },
   {
    "id": "dg-rdd-24-days",
@@ -2516,11 +2524,12 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "Built on $10 off $30 \u2014 on your $10 off $40 account this basket needs about $8 more in product (after instant savings) to reach $40."
+    "warning": "Built on $10 off $30 — on your $10 off $40 account this basket needs about $8 more in product (after instant savings) to reach $40."
    },
    "verified": true,
    "rank": null,
-   "conditions": "Instant: -$3.00. Coupons on the reel expire Dec 6, 2026."
+   "conditions": "Instant: -$3.00. Coupons on the reel expire Dec 6, 2026.",
+   "kind": "scenario"
   },
   {
    "id": "dg-brittany-s2",
@@ -2567,11 +2576,12 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "Built on $10 off $30 with no manufacturer coupons \u2014 on your $10 off $40 account this basket needs about $8.55 more in product to reach $40."
+    "warning": "Built on $10 off $30 with no manufacturer coupons — on your $10 off $40 account this basket needs about $8.55 more in product to reach $40."
    },
    "verified": true,
    "rank": null,
-   "conditions": "No manufacturer coupons in this scenario \u2014 just the $10 off $30."
+   "conditions": "No manufacturer coupons in this scenario — just the $10 off $30.",
+   "kind": "scenario"
   },
   {
    "id": "dg-brittany-s3",
@@ -2672,11 +2682,12 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "Built on $10 off $30 \u2014 on your $10 off $40 account this basket needs about $7 more in product to reach $40."
+    "warning": "Built on $10 off $30 — on your $10 off $40 account this basket needs about $7 more in product to reach $40."
    },
    "verified": true,
    "rank": null,
-   "conditions": "Coupons on the reel expire Dec 6, 2026."
+   "conditions": "Coupons on the reel expire Dec 6, 2026.",
+   "kind": "scenario"
   },
   {
    "id": "dg-brittany-s4",
@@ -2741,11 +2752,12 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "Built on $10 off $30 \u2014 on your $10 off $40 account this basket needs about $8 more in product to reach $40."
+    "warning": "Built on $10 off $30 — on your $10 off $40 account this basket needs about $8 more in product to reach $40."
    },
    "verified": true,
    "rank": null,
-   "conditions": "Coupons on the reel expire Dec 6, 2026."
+   "conditions": "Coupons on the reel expire Dec 6, 2026.",
+   "kind": "scenario"
   },
   {
    "id": "dg-nisha-airwick",
@@ -2822,11 +2834,12 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "Built on $10 off $30 \u2014 on your $10 off $40 account this basket needs about $9.50 more in product to reach $40."
+    "warning": "Built on $10 off $30 — on your $10 off $40 account this basket needs about $9.50 more in product to reach $40."
    },
    "verified": true,
    "rank": null,
-   "conditions": "Poster total: $5.00 pre-tax."
+   "conditions": "Poster total: $5.00 pre-tax.",
+   "kind": "scenario"
   },
   {
    "id": "dg-martha-s1",
@@ -2903,16 +2916,18 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "One store coupon per transaction \u2014 this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket."
+    "warning": "One store coupon per transaction — this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket."
    },
    "verified": true,
    "rank": 5,
-   "conditions": "Also works as $5 off $25 without the Head & Shoulders: pay $10.50."
+   "conditions": "Also works as $5 off $25 without the Head & Shoulders: pay $10.50.",
+   "kind": "scenario",
+   "source_url": "https://www.facebook.com/reel/1916848639477458"
   },
   {
    "id": "dg-martha-s3",
-   "dedupe_key": "dollar general|clean & clear facial wash|eucerin lotion|neutrogena acne patches|neutrogena facial wipes",
-   "title": "Saturday scenario 3: skincare basket",
+   "dedupe_key": "dollar general|clean & clear facial wash|energizer aa/aaa 4-pack|eucerin lotion|neutrogena acne patches|neutrogena facial wipes|vaseline lotion",
+   "title": "Saturday scenario: skincare basket, $10 off $40",
    "store": "Dollar General",
    "creator": "Martha Granger",
    "creator_url": "https://www.facebook.com/Couponing-with-Martha-Granger-61565464144635",
@@ -2941,12 +2956,24 @@
      "name": "Eucerin lotion",
      "price_each": 6.5,
      "upc": null
+    },
+    {
+     "qty": 2,
+     "name": "Vaseline lotion",
+     "price_each": 4.5,
+     "upc": null
+    },
+    {
+     "qty": 1,
+     "name": "Energizer AA/AAA 4-pack",
+     "price_each": 5.5,
+     "upc": null
     }
    ],
    "coupons": [
     {
-     "id": "dg-5-off-25",
-     "label": "$5 off $25 (Sat Dec 5)",
+     "id": "dg-10-off-40",
+     "label": "$10 off $40 (store, Sat Dec 5)",
      "type": "threshold",
      "clip_before": true
     },
@@ -2973,22 +3000,36 @@
      "label": "$2 off Eucerin",
      "type": "manufacturer",
      "clip_before": false
+    },
+    {
+     "id": "dg-vaseline-4-2",
+     "label": "$4 off 2 Vaseline lotions (select accounts)",
+     "type": "manufacturer",
+     "clip_before": false
+    },
+    {
+     "id": "dg-energizer-mfr-3",
+     "label": "$3 off Energizer (manufacturer)",
+     "type": "manufacturer",
+     "clip_before": false
     }
    ],
-   "shelf_total": 26.0,
-   "pay": 11.5,
+   "shelf_total": 40.5,
+   "pay": 14.0,
    "get_back": null,
    "get_back_label": null,
-   "net": 11.5,
+   "net": 14.0,
    "valid_from": "2026-12-05",
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "Built on $5 off $25 \u2014 on your $10 off $40 account, use the expansion below or pad to $40."
+    "warning": "One store coupon per transaction — this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket. Do NOT clip the $5 off $25 digital on a $10 off $40 run — it fires first and blocks the $10."
    },
    "verified": true,
    "rank": null,
-   "conditions": "Make it $10 off $40: add 2 Vaseline lotions + Energizer AA/AAA 4-pack (new total $40.50); the expansion pay was not legible in the reel frame \u2014 verify in the DG app."
+   "conditions": "Expanded to $10 off $40 with the Vaseline and Energizer added, per the poster's 'make it $10 off $40' version. Pay total summed from the poster's own components — the graphic's $10-off-$40 pay line was cut off at the frame edge. Check it in the DG app before running. Her $5-off-$25 base version (no Vaseline/Energizer) pays $11.50 + tax.",
+   "kind": "scenario",
+   "source_url": "https://www.facebook.com/reel/1916848639477458"
   },
   {
    "id": "dg-martha-s4",
@@ -3143,11 +3184,15 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "One store coupon per transaction \u2014 this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket. Do NOT clip the $5 off $25 digital on a $10 off $40 run \u2014 it fires first and blocks the $10."
+    "warning": "One store coupon per transaction — this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket. Do NOT clip the $5 off $25 digital on a $10 off $40 run — it fires first and blocks the $10."
    },
    "verified": true,
    "rank": null,
-   "conditions": "Poster math: subtotal $75.25, manufacturer coupons $25.25, laundry $5 off $20, Colgate B2G1 $6, instant $15, $10 off $40 = $14.00. The $10/$40 pay line was cut off in the reel frame; $14.00 is derived from the poster's own printed numbers."
+   "conditions": "Poster math: subtotal $75.25, manufacturer coupons $25.25, laundry $5 off $20, Colgate B2G1 $6, instant $15, $10 off $40 = $14.00. The $10/$40 pay line was cut off in the reel frame; $14.00 is derived from the poster's own printed numbers.",
+   "kind": "scenario",
+   "source_url": "https://www.facebook.com/reel/1916848639477458",
+   "pick": 1,
+   "pick_reason": "Biggest saving of the week — $75.25 of laundry and Colgate for $14.00 at the register, no rewards or future-trip money involved."
   },
   {
    "id": "dg-lrwc-basket",
@@ -3270,7 +3315,8 @@
    },
    "verified": true,
    "rank": 4,
-   "conditions": "Poster total: $42.70 shelf, $16.70 pay + tax. Per-item prices not stated by the poster."
+   "conditions": "Poster total: $42.70 shelf, $16.70 pay + tax. Per-item prices not stated by the poster.",
+   "kind": "scenario"
   },
   {
    "id": "dg-tfg-basket-2",
@@ -3383,11 +3429,12 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "Built on $5 off $25 \u2014 your account has $10 off $40, so pad with about $7.25+ of items to reach $40 after the $9 instant savings, or use a $5 off $25 coupon if his account has one."
+    "warning": "Built on $5 off $25 — your account has $10 off $40, so pad with about $7.25+ of items to reach $40 after the $9 instant savings, or use a $5 off $25 coupon if his account has one."
    },
    "verified": true,
    "rank": null,
-   "conditions": "Subtotal after instant savings is $32.75. Per-item prices not stated by the poster."
+   "conditions": "Subtotal after instant savings is $32.75. Per-item prices not stated by the poster.",
+   "kind": "scenario"
   },
   {
    "id": "dg-tfg-basket-3",
@@ -3452,11 +3499,12 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "Built on $5 off $25 \u2014 needs about $14 padding to $40 for your $10 off $40 account."
+    "warning": "Built on $5 off $25 — needs about $14 padding to $40 for your $10 off $40 account."
    },
    "verified": true,
    "rank": null,
-   "conditions": "Per-item prices not stated by the poster."
+   "conditions": "Per-item prices not stated by the poster.",
+   "kind": "scenario"
   },
   {
    "id": "dg-tfg-basket-4",
@@ -3527,11 +3575,12 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "Built on $5 off $25 \u2014 subtotal after instant savings is $25.70, just over the $25 line. Needs about $14.30 padding to $40 for your $10 off $40 account."
+    "warning": "Built on $5 off $25 — subtotal after instant savings is $25.70, just over the $25 line. Needs about $14.30 padding to $40 for your $10 off $40 account."
    },
    "verified": true,
    "rank": null,
-   "conditions": "Per-item prices not stated by the poster."
+   "conditions": "Per-item prices not stated by the poster.",
+   "kind": "scenario"
   },
   {
    "id": "dg-tfg-basket-5",
@@ -3608,11 +3657,12 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "Built on $5 off $25 \u2014 needs about $13.75 padding to $40 for your $10 off $40 account. The Vaseline coupon is select-accounts; check the app."
+    "warning": "Built on $5 off $25 — needs about $13.75 padding to $40 for your $10 off $40 account. The Vaseline coupon is select-accounts; check the app."
    },
    "verified": true,
    "rank": null,
-   "conditions": "Per-item prices not stated by the poster."
+   "conditions": "Per-item prices not stated by the poster.",
+   "kind": "scenario"
   },
   {
    "id": "dg-3day-campbells",
@@ -3810,7 +3860,7 @@
   {
    "id": "kroger-eggs-177",
    "dedupe_key": "kroger|kroger large eggs grade a 18 ct",
-   "title": "Eggs, 18 ct \u2014 $1.77 after digital",
+   "title": "Eggs, 18 ct — $1.77 after digital",
    "store": "Kroger",
    "creator": "Southern Savers / iHeartKroger",
    "creator_url": "https://www.southernsavers.com/",
@@ -3846,7 +3896,7 @@
   {
    "id": "kroger-betty-crocker-099",
    "dedupe_key": "kroger|betty crocker brownie mix|betty crocker cake mix",
-   "title": "Betty Crocker Cake / Brownie Mix \u2014 $0.99",
+   "title": "Betty Crocker Cake / Brownie Mix — $0.99",
    "store": "Kroger",
    "creator": "Southern Savers",
    "creator_url": "https://www.southernsavers.com/",
@@ -3894,7 +3944,7 @@
   {
    "id": "kroger-pork-shoulder-099",
    "dedupe_key": "kroger|bone-in whole pork shoulder",
-   "title": "Bone-in pork shoulder \u2014 $0.99/lb (3-day sale)",
+   "title": "Bone-in pork shoulder — $0.99/lb (3-day sale)",
    "store": "Kroger",
    "creator": "Southern Savers / iHeartKroger",
    "creator_url": "https://www.southernsavers.com/",
@@ -3918,12 +3968,12 @@
    "scenario": null,
    "verified": false,
    "rank": null,
-   "conditions": "3-Day Sale Sat-Mon Dec 5-7 only, limit 2. No coupon \u2014 shelf deal."
+   "conditions": "3-Day Sale Sat-Mon Dec 5-7 only, limit 2. No coupon — shelf deal."
   },
   {
    "id": "kroger-chobani-100",
    "dedupe_key": "kroger|chobani greek yogurt",
-   "title": "Chobani Greek Yogurt \u2014 $1.00 each (buy 10)",
+   "title": "Chobani Greek Yogurt — $1.00 each (buy 10)",
    "store": "Kroger",
    "creator": "iHeartKroger",
    "creator_url": "https://www.iheartkroger.com/",
@@ -3959,7 +4009,7 @@
   {
    "id": "kroger-kelloggs-129",
    "dedupe_key": "kroger|kellogg's cereal",
-   "title": "Kellogg's Cereal \u2014 about $1.29 after Ibotta",
+   "title": "Kellogg's Cereal — about $1.29 after Ibotta",
    "store": "Kroger",
    "creator": "krogerweekly.com",
    "creator_url": "https://krogerweekly.com/",
@@ -3995,7 +4045,7 @@
   {
    "id": "kroger-coke-999",
    "dedupe_key": "kroger|coca-cola soft drinks 24 pk",
-   "title": "Coca-Cola 24 pk \u2014 $9.99 with eCoupon",
+   "title": "Coca-Cola 24 pk — $9.99 with eCoupon",
    "store": "Kroger",
    "creator": "Southern Savers",
    "creator_url": "https://www.southernsavers.com/",
@@ -4031,7 +4081,7 @@
   {
    "id": "walmart-downy-beads",
    "dedupe_key": "walmart|downy scent booster beads",
-   "title": "Downy Scent Booster Beads \u2014 $4.97 after Walmart Cash",
+   "title": "Downy Scent Booster Beads — $4.97 after Walmart Cash",
    "store": "Walmart",
    "creator": "FreeStuffFinder",
    "creator_url": "https://www.freestufffinder.com/",
@@ -4067,7 +4117,7 @@
   {
    "id": "walmart-irish-spring-2",
    "dedupe_key": "walmart|irish spring men's body wash",
-   "title": "Irish Spring body wash (buy 2) \u2014 $3.22 each after Walmart Cash",
+   "title": "Irish Spring body wash (buy 2) — $3.22 each after Walmart Cash",
    "store": "Walmart",
    "creator": "FreeStuffFinder",
    "creator_url": "https://www.freestufffinder.com/",
@@ -4103,7 +4153,7 @@
   {
    "id": "walmart-hot-tamales",
    "dedupe_key": "walmart|hot tamales tropical heat",
-   "title": "Hot Tamales \u2014 FREE + $2 after Fetch (buy 3)",
+   "title": "Hot Tamales — FREE + $2 after Fetch (buy 3)",
    "store": "Walmart",
    "creator": "FreeStuffFinder",
    "creator_url": "https://www.freestufffinder.com/",
@@ -4139,7 +4189,7 @@
   {
    "id": "walmart-tide-to-go",
    "dedupe_key": "walmart|tide to go jumbo stain pen",
-   "title": "Tide To Go stain pen \u2014 FREE after Fetch",
+   "title": "Tide To Go stain pen — FREE after Fetch",
    "store": "Walmart",
    "creator": "FreeStuffFinder",
    "creator_url": "https://www.freestufffinder.com/",
@@ -4175,7 +4225,7 @@
   {
    "id": "walmart-holiday-meal",
    "dedupe_key": "walmart|walmart holiday meal basket",
-   "title": "Holiday Meal Basket (feeds 10) \u2014 $25 with code DOUBLE10",
+   "title": "Holiday Meal Basket (feeds 10) — $25 with code DOUBLE10",
    "store": "Walmart",
    "creator": "TheFreebieGuy",
    "creator_url": "https://thefreebieguy.com/walmart-holiday-meal/",
@@ -4211,7 +4261,7 @@
   {
    "id": "cvs-nisha-ajax",
    "dedupe_key": "cvs|ajax ultra dish soap",
-   "title": "Ajax Ultra dish soap (buy 2) \u2014 $1.19 each after ExtraBucks",
+   "title": "Ajax Ultra dish soap (buy 2) — $1.19 each after ExtraBucks",
    "store": "CVS",
    "creator": "Nisha Bayless",
    "creator_url": "https://www.facebook.com/Tsbayless",
@@ -4247,7 +4297,7 @@
   {
    "id": "wags-nisha-listerine-colgate",
    "dedupe_key": "walgreens|colgate sensitive toothpaste|listerine cool mint",
-   "title": "Listerine + Colgate haul \u2014 $8.47 net after rewards",
+   "title": "Listerine + Colgate haul — $8.47 net after rewards",
    "store": "Walgreens",
    "creator": "Nisha Bayless",
    "creator_url": "https://www.facebook.com/Tsbayless",
@@ -4291,6 +4341,609 @@
    "verified": true,
    "rank": null,
    "conditions": "Poster math: Listerine 4 = $22.47 after BOGO half off, less $10 Register Reward (spend $20 on Listerine) = $12.47 ($3.11 each). Colgate 2 = $10, less $4 digital (buy 2) and $5 Register Reward (buy 3) = $1 for both ($0.50 each). All 6 = $13.47, less $5 Walgreens Cash (spend $30) = $8.47. Rewards are future-trip money."
+  },
+  {
+   "also_posted_by": [],
+   "get_back": null,
+   "get_back_label": null,
+   "valid_from": "2026-12-05",
+   "valid_to": "2026-12-05",
+   "scenario": {
+    "name": "Saturday Dec 5 scenario",
+    "warning": "One store coupon per transaction — this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket. Do NOT clip the $5 off $25 digital on a $10 off $40 run — it fires first and blocks the $10."
+   },
+   "rank": null,
+   "kind": "scenario",
+   "id": "dg-martha-paper-cleaning",
+   "dedupe_key": "dollar general|angel soft 8=32|brawny 6=12|dawn dish soap|mr. clean|sparkle 6 ct|snuggle",
+   "title": "Saturday scenario: paper + cleaning, $10 off $40",
+   "store": "Dollar General",
+   "creator": "Martha Granger",
+   "creator_url": "https://www.facebook.com/Couponing-with-Martha-Granger-61565464144635",
+   "source_url": "https://www.facebook.com/reel/1916848639477458",
+   "items": [
+    {
+     "qty": 1,
+     "name": "Angel Soft 8=32",
+     "price_each": 6.5,
+     "upc": null
+    },
+    {
+     "qty": 1,
+     "name": "Sparkle 6 ct",
+     "price_each": 8.45,
+     "upc": null
+    },
+    {
+     "qty": 1,
+     "name": "Dawn dish soap",
+     "price_each": 5.0,
+     "upc": null
+    },
+    {
+     "qty": 1,
+     "name": "Mr. Clean",
+     "price_each": 6.0,
+     "upc": null
+    },
+    {
+     "qty": 1,
+     "name": "Brawny 6=12",
+     "price_each": 11.75,
+     "upc": null
+    },
+    {
+     "qty": 1,
+     "name": "Snuggle",
+     "price_each": 3.75,
+     "upc": null
+    }
+   ],
+   "coupons": [
+    {
+     "id": "dg-10-off-40",
+     "label": "$10 off $40 (store, Sat Dec 5)",
+     "type": "threshold",
+     "clip_before": true
+    },
+    {
+     "id": "dg-angelsoft-1",
+     "label": "$1 off Angel Soft",
+     "type": "manufacturer",
+     "clip_before": false
+    },
+    {
+     "id": "dg-sparkle-150",
+     "label": "$1.50 off Sparkle",
+     "type": "manufacturer",
+     "clip_before": false
+    },
+    {
+     "id": "dg-dawn-1",
+     "label": "$1 off Dawn",
+     "type": "manufacturer",
+     "clip_before": false
+    },
+    {
+     "id": "dg-mrclean-3",
+     "label": "$3 off Mr. Clean",
+     "type": "manufacturer",
+     "clip_before": false
+    },
+    {
+     "id": "dg-brawny-2",
+     "label": "$2 off Brawny",
+     "type": "manufacturer",
+     "clip_before": false
+    },
+    {
+     "id": "dg-snuggle-mfr-125",
+     "label": "$1.25 manufacturer coupon (Snuggle)",
+     "type": "manufacturer",
+     "clip_before": false
+    }
+   ],
+   "shelf_total": 41.45,
+   "pay": 21.7,
+   "net": 21.7,
+   "verified": true,
+   "conditions": "Pay total summed from the poster's own components — the graphic's $10-off-$40 pay line was cut off at the frame edge. Check it in the DG app before running. Her $5-off-$25 base version pays $14.45 + tax."
+  },
+  {
+   "also_posted_by": [],
+   "get_back": null,
+   "get_back_label": null,
+   "valid_from": "2026-12-05",
+   "valid_to": "2026-12-05",
+   "scenario": {
+    "name": "Saturday Dec 5 scenario",
+    "warning": "One store coupon per transaction — this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket. Do NOT clip the $5 off $25 digital on a $10 off $40 run — it fires first and blocks the $10."
+   },
+   "rank": null,
+   "kind": "scenario",
+   "id": "dg-martha-colgate-mega",
+   "dedupe_key": "dollar general|colgate battery toothbrush|colgate toothbrush|colgate toothpaste|dove hair care|irish spring body wash|softsoap body wash",
+   "title": "Saturday scenario: Colgate mega, $10 off $40",
+   "store": "Dollar General",
+   "creator": "Martha Granger",
+   "creator_url": "https://www.facebook.com/Couponing-with-Martha-Granger-61565464144635",
+   "source_url": "https://www.facebook.com/reel/1916848639477458",
+   "items": [
+    {
+     "qty": 1,
+     "name": "Colgate battery toothbrush",
+     "price_each": 7.35,
+     "upc": null
+    },
+    {
+     "qty": 2,
+     "name": "Colgate toothpaste",
+     "price_each": 6.35,
+     "upc": null
+    },
+    {
+     "qty": 1,
+     "name": "Colgate toothpaste",
+     "price_each": 4.0,
+     "upc": null
+    },
+    {
+     "qty": 1,
+     "name": "Colgate toothbrush",
+     "price_each": 6.0,
+     "upc": null
+    },
+    {
+     "qty": 2,
+     "name": "Softsoap body wash",
+     "price_each": 5.5,
+     "upc": null
+    },
+    {
+     "qty": 2,
+     "name": "Irish Spring body wash",
+     "price_each": 5.35,
+     "upc": null
+    },
+    {
+     "qty": 2,
+     "name": "Dove hair care",
+     "price_each": 5.0,
+     "upc": null
+    }
+   ],
+   "coupons": [
+    {
+     "id": "dg-10-off-40",
+     "label": "$10 off $40 (store, Sat Dec 5)",
+     "type": "threshold",
+     "clip_before": true
+    },
+    {
+     "id": "dg-colgate-battery-4",
+     "label": "$4 off Colgate battery toothbrush",
+     "type": "manufacturer",
+     "clip_before": false
+    },
+    {
+     "id": "dg-colgate-toothpaste-4-2",
+     "label": "$4 off 2 Colgate toothpaste",
+     "type": "manufacturer",
+     "clip_before": false
+    },
+    {
+     "id": "dg-colgate-toothpaste-2",
+     "label": "$2 off Colgate toothpaste",
+     "type": "manufacturer",
+     "clip_before": false
+    },
+    {
+     "id": "dg-colgate-toothbrush-2",
+     "label": "$2 off Colgate toothbrush",
+     "type": "manufacturer",
+     "clip_before": false
+    },
+    {
+     "id": "dg-softsoap-mfr-350",
+     "label": "$3.50 off Softsoap (manufacturer)",
+     "type": "manufacturer",
+     "clip_before": false
+    },
+    {
+     "id": "dg-irishspring-mfr-350",
+     "label": "$3.50 off Irish Spring (manufacturer)",
+     "type": "manufacturer",
+     "clip_before": false
+    },
+    {
+     "id": "dg-dove-4-2",
+     "label": "$4 off 2 Dove hair care",
+     "type": "manufacturer",
+     "clip_before": false
+    },
+    {
+     "id": "dg-colgate-b2g1",
+     "label": "Colgate buy 2, get 1 free (-$6)",
+     "type": "store",
+     "clip_before": false
+    },
+    {
+     "id": "dg-3-off-9-instant-x5",
+     "label": "$3 off $9 instant savings (x5 = $15)",
+     "type": "store",
+     "clip_before": false
+    }
+   ],
+   "shelf_total": 61.75,
+   "pay": 7.75,
+   "net": 7.75,
+   "verified": true,
+   "conditions": "Pay total summed from the poster's own components — the graphic's $10-off-$40 pay line was cut off at the frame edge. Check it in the DG app before running. This is her Option 2 (adds 2 Dove hair care) — the $10-off-$40 version. Her Option 1 ($5 off $25, no Dove) pays $6.75 + tax and does not work on your $10 off $40 account.",
+   "pick": 3,
+   "pick_reason": "About $7.75 for $61.75 of Colgate, Softsoap and Irish Spring — total summed from the poster's components, so check it in the DG app first."
+  },
+  {
+   "also_posted_by": [],
+   "get_back": null,
+   "get_back_label": null,
+   "valid_from": "2026-12-05",
+   "valid_to": "2026-12-05",
+   "scenario": {
+    "name": "Saturday Dec 5 scenario",
+    "warning": "One store coupon per transaction — this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket. Do NOT clip the $5 off $25 digital on a $10 off $40 run — it fires first and blocks the $10."
+   },
+   "rank": null,
+   "kind": "scenario",
+   "id": "dg-martha-paper-2",
+   "dedupe_key": "dollar general|angel soft 8=32|brawny 6=12|energizer aa/aaa 4-pack|febreze small spaces|finish dishwasher tabs|sparkle 6 ct",
+   "title": "Saturday scenario: paper + Finish basket, $10 off $40",
+   "store": "Dollar General",
+   "creator": "Martha Granger",
+   "creator_url": "https://www.facebook.com/Couponing-with-Martha-Granger-61565464144635",
+   "source_url": "https://www.facebook.com/reel/1916848639477458",
+   "items": [
+    {
+     "qty": 1,
+     "name": "Angel Soft 8=32",
+     "price_each": 6.5,
+     "upc": null
+    },
+    {
+     "qty": 1,
+     "name": "Sparkle 6 ct",
+     "price_each": 8.45,
+     "upc": null
+    },
+    {
+     "qty": 1,
+     "name": "Finish dishwasher tabs",
+     "price_each": 5.0,
+     "upc": null
+    },
+    {
+     "qty": 1,
+     "name": "Energizer AA/AAA 4-pack",
+     "price_each": 5.5,
+     "upc": null
+    },
+    {
+     "qty": 1,
+     "name": "Brawny 6=12",
+     "price_each": 11.75,
+     "upc": null
+    },
+    {
+     "qty": 1,
+     "name": "Febreze Small Spaces",
+     "price_each": 3.5,
+     "upc": null
+    }
+   ],
+   "coupons": [
+    {
+     "id": "dg-10-off-40",
+     "label": "$10 off $40 (store, Sat Dec 5)",
+     "type": "threshold",
+     "clip_before": true
+    },
+    {
+     "id": "dg-angelsoft-1",
+     "label": "$1 off Angel Soft",
+     "type": "manufacturer",
+     "clip_before": false
+    },
+    {
+     "id": "dg-sparkle-150",
+     "label": "$1.50 off Sparkle",
+     "type": "manufacturer",
+     "clip_before": false
+    },
+    {
+     "id": "dg-finish-2",
+     "label": "$2 off Finish",
+     "type": "manufacturer",
+     "clip_before": false
+    },
+    {
+     "id": "dg-energizer-mfr-3",
+     "label": "$3 off Energizer (manufacturer)",
+     "type": "manufacturer",
+     "clip_before": false
+    },
+    {
+     "id": "dg-brawny-2",
+     "label": "$2 off Brawny",
+     "type": "manufacturer",
+     "clip_before": false
+    },
+    {
+     "id": "dg-febreze-spaces-2",
+     "label": "$2 off Febreze Small Spaces",
+     "type": "manufacturer",
+     "clip_before": false
+    }
+   ],
+   "shelf_total": 40.7,
+   "pay": 19.2,
+   "net": 19.2,
+   "verified": true,
+   "conditions": "Poster-printed pay $19.20 + tax. Her $5-off-$25 base version pays $12.95 + tax."
+  },
+  {
+   "also_posted_by": [],
+   "get_back": null,
+   "get_back_label": null,
+   "valid_from": "2026-12-05",
+   "valid_to": "2026-12-05",
+   "scenario": {
+    "name": "Saturday Dec 5 scenario",
+    "warning": "One store coupon per transaction — this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket. Do NOT clip the $5 off $25 digital on a $10 off $40 run — it fires first and blocks the $10."
+   },
+   "rank": null,
+   "kind": "scenario",
+   "id": "dg-brodie-laundry",
+   "dedupe_key": "dollar general|colgate battery toothbrush|colgate kids toothbrush|energizer aa/aaa|irish spring body wash|persil detergent",
+   "title": "Saturday scenario: Persil laundry basket, $10 off $40",
+   "store": "Dollar General",
+   "creator": "Brodie Saves",
+   "creator_url": "https://www.facebook.com/reel/2056845608287458/",
+   "source_url": "https://www.facebook.com/reel/2056845608287458/",
+   "items": [
+    {
+     "qty": 1,
+     "name": "Persil detergent, large",
+     "price_each": 9.95,
+     "upc": null
+    },
+    {
+     "qty": 1,
+     "name": "Persil detergent 150-load",
+     "price_each": 13.0,
+     "upc": null
+    },
+    {
+     "qty": 2,
+     "name": "Irish Spring body wash",
+     "price_each": 5.35,
+     "upc": null
+    },
+    {
+     "qty": 1,
+     "name": "Colgate battery toothbrush",
+     "price_each": 7.35,
+     "upc": null
+    },
+    {
+     "qty": 1,
+     "name": "Colgate Kids toothbrush",
+     "price_each": 6.0,
+     "upc": null
+    },
+    {
+     "qty": 1,
+     "name": "Energizer AA/AAA",
+     "price_each": 5.5,
+     "upc": null
+    }
+   ],
+   "coupons": [
+    {
+     "id": "dg-10-off-40",
+     "label": "$10 off $40 (store, Sat Dec 5)",
+     "type": "threshold",
+     "clip_before": true
+    },
+    {
+     "id": "dg-persil-purex-5-20",
+     "label": "Spend $20 on Persil/Purex, save $5 (DG store promo)",
+     "type": "store",
+     "clip_before": false
+    },
+    {
+     "id": "dg-colgate-instant-6",
+     "label": "$6 instant savings",
+     "type": "store",
+     "clip_before": false
+    },
+    {
+     "id": "dg-persil-2",
+     "label": "$2 off Persil",
+     "type": "manufacturer",
+     "clip_before": false
+    },
+    {
+     "id": "dg-persil-4",
+     "label": "$4 off Persil",
+     "type": "manufacturer",
+     "clip_before": false
+    },
+    {
+     "id": "dg-irishspring-mfr-350",
+     "label": "$3.50 off Irish Spring (manufacturer)",
+     "type": "manufacturer",
+     "clip_before": false
+    },
+    {
+     "id": "dg-colgate-battery-4",
+     "label": "$4 off Colgate battery toothbrush",
+     "type": "manufacturer",
+     "clip_before": false
+    },
+    {
+     "id": "dg-colgate-kids-3",
+     "label": "$3 off Colgate Kids toothbrush",
+     "type": "manufacturer",
+     "clip_before": false
+    },
+    {
+     "id": "dg-energizer-mfr-3",
+     "label": "$3 off Energizer (manufacturer)",
+     "type": "manufacturer",
+     "clip_before": false
+    }
+   ],
+   "shelf_total": 52.5,
+   "pay": 12.0,
+   "net": 12.0,
+   "verified": false,
+   "conditions": "Built from the reel transcript (Dec 3 rule) — the narrator's claimed result is ~$12 + tax. The Energizer digital reads $3 in Martha Granger's graphic for the same pack (the transcript said $2); with a $2 Energizer digital the pay is $13.00. Verify prices and coupons in the DG app before running."
+  },
+  {
+   "also_posted_by": [],
+   "get_back": null,
+   "get_back_label": null,
+   "valid_from": "2026-12-05",
+   "valid_to": "2026-12-05",
+   "scenario": {
+    "name": "Saturday Dec 5 scenario",
+    "warning": "One store coupon per transaction — this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket. Do NOT clip the $5 off $25 digital on a $10 off $40 run — it fires first and blocks the $10."
+   },
+   "rank": null,
+   "kind": "scenario",
+   "id": "dg-lynn-laundry-colgate",
+   "dedupe_key": "dollar general|colgate optic white toothpaste|colgate total toothbrush|first response pregnancy test|irish spring body wash|persil detergent|purex detergent|softsoap body wash",
+   "title": "Saturday scenario: laundry + Colgate basket, $10 off $40",
+   "store": "Dollar General",
+   "creator": "Lynn's Couponing Deals",
+   "creator_url": "https://www.facebook.com/reel/2655659608226704/",
+   "source_url": "https://www.facebook.com/reel/2655659608226704/",
+   "items": [
+    {
+     "qty": 1,
+     "name": "Purex detergent 150 oz",
+     "price_each": 13.0,
+     "upc": null
+    },
+    {
+     "qty": 1,
+     "name": "Persil detergent",
+     "price_each": 9.95,
+     "upc": null
+    },
+    {
+     "qty": 2,
+     "name": "Softsoap body wash",
+     "price_each": 5.65,
+     "upc": null
+    },
+    {
+     "qty": 2,
+     "name": "Irish Spring body wash",
+     "price_each": 5.35,
+     "upc": null
+    },
+    {
+     "qty": 3,
+     "name": "Colgate Optic White toothpaste",
+     "price_each": 6.5,
+     "upc": null
+    },
+    {
+     "qty": 1,
+     "name": "Colgate Total toothbrush",
+     "price_each": 5.0,
+     "upc": null
+    },
+    {
+     "qty": 1,
+     "name": "First Response pregnancy test",
+     "price_each": 7.0,
+     "upc": null
+    }
+   ],
+   "coupons": [
+    {
+     "id": "dg-10-off-40",
+     "label": "$10 off $40 (store, Sat Dec 5)",
+     "type": "threshold",
+     "clip_before": true
+    },
+    {
+     "id": "dg-persil-purex-5-20",
+     "label": "Spend $20 on Persil/Purex, save $5 (DG store promo)",
+     "type": "store",
+     "clip_before": false
+    },
+    {
+     "id": "dg-colgate-b2g1-ow",
+     "label": "Colgate buy 2, get 1 free (-$6.50)",
+     "type": "store",
+     "clip_before": false
+    },
+    {
+     "id": "dg-3-off-9-instant-x4",
+     "label": "$3 off $9 instant savings (x4 = $12)",
+     "type": "store",
+     "clip_before": false
+    },
+    {
+     "id": "dg-purex-mfr-4",
+     "label": "$4 off Purex (manufacturer)",
+     "type": "manufacturer",
+     "clip_before": false
+    },
+    {
+     "id": "dg-persil-2",
+     "label": "$2 off Persil",
+     "type": "manufacturer",
+     "clip_before": false
+    },
+    {
+     "id": "dg-softsoap-mfr-350",
+     "label": "$3.50 off Softsoap (manufacturer)",
+     "type": "manufacturer",
+     "clip_before": false
+    },
+    {
+     "id": "dg-irishspring-mfr-350",
+     "label": "$3.50 off Irish Spring (manufacturer)",
+     "type": "manufacturer",
+     "clip_before": false
+    },
+    {
+     "id": "dg-colgate-opticwhite-4-2",
+     "label": "$4 off 2 Colgate Optic White toothpaste",
+     "type": "manufacturer",
+     "clip_before": false
+    },
+    {
+     "id": "dg-colgate-toothbrush-2",
+     "label": "$2 off Colgate toothbrush",
+     "type": "manufacturer",
+     "clip_before": false
+    },
+    {
+     "id": "dg-firstresponse-mfr-5",
+     "label": "$5 off First Response (manufacturer)",
+     "type": "manufacturer",
+     "clip_before": false
+    }
+   ],
+   "shelf_total": 76.45,
+   "pay": 18.95,
+   "net": 18.95,
+   "verified": false,
+   "conditions": "Built from the reel transcript (Dec 3 rule); the same Persil/Purex promo and Irish Spring/Softsoap digitals appear in Brodie Saves' Saturday scenario. Narrated math: $76.45 − $12 Colgate instant savings − $11.50 DG store coupons = $52.95 (still over $40) − $10 off $40 − $24 manufacturer digitals = $18.95 before tax. Verify in the DG app before running."
   }
  ]
 }

@@ -41,10 +41,12 @@ Most of this checklist is enforced mechanically by `validate.py` in the workspac
 
 ## Coupons view format (FINAL redesign, 2026-12-01 — spec: workspace `COUPONS-REDESIGN-SPEC.md`)
 
-The Coupons view has exactly four blocks: (1) a static **controls bar**
+The Coupons view has exactly five blocks: (1) a static **controls bar**
 (filter / sort / group — shell markup + shell JS, never regenerated),
-(2) `SECTION: clip-first` (generated), (3) `SECTION: deal-list`
-(generated), (4) one static closing line. The retired sections
+(2) `SECTION: recommended` (generated — the week's 1–3 picks, see
+"Recommended this week" below), (3) `SECTION: clip-first` (generated,
+collapsible since 2026-12-05), (4) `SECTION: deal-list`
+(generated), (5) one static closing line. The retired sections
 (`couponer-deals`, `clip-checklist`, `expiring-alerts`, `coupons-shortlist`,
 `source-reliability`, `coupons-notes`) do not exist any more — do not
 recreate them. `data/coupon-outcomes.json` stays in the repo as run
@@ -82,6 +84,17 @@ moneymaker; equals `pay` when there is no reward), `valid_from` /
 `valid_to` (ISO dates — the old free-text `valid` string is abolished),
 `scenario` (`{name, warning}` or null), `verified` (boolean), `rank`
 (1–5 or null, set by the run), `conditions` (one line or null).
+Owner rework (2026-12-05) added: `kind` (`"scenario"` for a multi-item
+basket built on a store threshold coupon; absent for single-item deals —
+scenario cards sort first inside every group and carry the Reference
+line), `source_url` (the exact source post URL; the scenario card's
+Reference line falls back to `creator_url` when absent), `transactions`
+(optional array for deals that genuinely need more than one transaction:
+`{label, items, coupons, shelf_total, pay, get_back, get_back_label,
+net}` per transaction — the card renders one block per transaction
+instead of the flat sections; never invent a split for a
+single-transaction deal), and `pick` / `pick_reason` (1–3 and a one-line
+reason — the Recommended picks, below).
 `store_tips`: max 3 one-line shopper instructions per store, sourced
 from the standing notes; source commentary and run metadata never
 appear on the board.
@@ -101,6 +114,14 @@ board date gets the `ended` treatment (greyed) or is dropped by the run,
 never shown as live — expiry is this badge, not a separate table
 (`coupon_expiry.py` is retired for this view; `validate.py` checks the
 cards' `data-valid-to` instead).
+
+Scenario cards (`kind: "scenario"`) differ in three ways: a `Scenario`
+tag on the header line; a **Reference line** at the top of the expanded
+body ("Reference: source post ↗ · posted by <creator>", from
+`source_url`, falling back to `creator_url`); and the clip list is
+headed **"Coupons it calls for"** instead of "What to clip". A deal with
+`transactions` renders one block per transaction (label, its own
+What to buy / clip list / math) in place of steps 1–3 below.
 
 Expanded, in fixed order:
 
@@ -132,9 +153,26 @@ Expanded, in fixed order:
    (plus "also posted by …" when merged), VERIFIED / UNVERIFIED, and
    the `conditions` text.
 
+### Recommended this week (`SECTION: recommended`)
+
+The week's picks: 1–3 deals chosen by the run under the picks rule
+(biggest real register saving first; freebies/moneymakers rank high;
+must be valid this week and runnable on the owner's accounts — DG picks
+are $10-off-$40 builds only; no rewards-only payoff unless the
+out-of-pocket is also near-zero). Marked in the JSON with `pick`
+(1–3) + `pick_reason`; rendered as full cards in this strip with a
+"Deal of the week" badge and the reason under the title, and badged
+again on the same deals in the main list (the badge takes the first
+badge slot). Every week's picks are appended to
+`data/coupons-picks-log.json` (board date, deal ids, titles, reasons)
+so future runs pick fresh ones.
+
 ### Clip first (`SECTION: clip-first`)
 
-Generated from the coupons of **all** deals in the list, deduped by
+**Collapsible** (owner, 2026-12-05): a header toggle shows the coupon
+count ("Clip first — N coupons · M apps"); the body starts collapsed
+and the open/closed choice persists on-device in the
+`haulboard-coupons-ui-v1` state (`clipOpen`). Generated from the coupons of **all** deals in the list, deduped by
 coupon `id` (a shared coupon appears once, with a "Used in N deals
 below" note). Grouped by store app (header = "<Store> app" + `Open in
 app ↗` gallery link); within a store, `clip_before: true` coupons come
