@@ -94,7 +94,15 @@ Reference line falls back to `creator_url` when absent), `transactions`
 net}` per transaction — the card renders one block per transaction
 instead of the flat sections; never invent a split for a
 single-transaction deal), and `pick` / `pick_reason` (1–3 and a one-line
-reason — the Recommended picks, below).
+reason — the Recommended picks, below). Extreme-couponing rework
+(2026-12-05, spec §2.6) added: `activate` (array of `{app, label, url}`
+— the scenario's "Activate before you go" rebate section, rendered
+after the Reference line; Ibotta offers must be added before purchase),
+`roll_in` / `roll_in_label` on a transaction (a reward earned by an
+earlier transaction spent as payment in this one — its own math line;
+a reward is never spent in the transaction that earns it), and
+`get_back_suffix` (overrides the math block's default "— for a future
+trip" wording, e.g. "— spend it in Transaction 2" inside a sequence).
 `store_tips`: max 3 one-line shopper instructions per store, sourced
 from the standing notes; source commentary and run metadata never
 appear on the board.

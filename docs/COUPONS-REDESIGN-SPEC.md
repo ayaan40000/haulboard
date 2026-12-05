@@ -202,6 +202,55 @@ headline net includes it, labelled. A rebate deal whose offers cannot
 be verified as still live ships UNVERIFIED or not at all — never as a
 verified pick.
 
+### 2.6 Transaction sequences, reward rolling, Activate before you go (owner rules, Dec 5, 2026)
+
+Three standing rules from the owner's extreme-couponing standard:
+
+**(a) Walgreens/CVS scenarios are transaction sequences.** A scenario
+at CVS or Walgreens is built as the sequence the source actually runs:
+Transaction 1 earns a reward (ExtraBucks / Walgreens Cash / Register
+Rewards); Transaction 2 spends that reward as payment (`roll_in` +
+`roll_in_label` on the transaction, rendered as its own math line) and
+earns the next one; and so on. A reward is only ever spent in a LATER
+transaction than the one that earns it, and every spend threshold is
+met by that transaction's pre-coupon subtotal per the source's own
+math. Sources are the creators' graphics AND their video transcripts,
+post titles and captions — the roll sequences live in the videos.
+Where a creator's sequence differs from a standalone promo for the
+same items, the sequence wins and replaces it. Where no source posts
+a sequence, the deal stays one transaction — a roll is never invented.
+Deal-level figures for a sequence: `pay` = total out-of-pocket across
+all transactions; `get_back` = what is still in hand at the end
+(leftover rewards, or after-the-run rebates per §2.5); `net` = `pay` −
+`get_back`. A transaction's `get_back_suffix` overrides the default
+"— for a future trip" wording when the reward is spent inside the
+sequence ("— spend it in Transaction 2") or arrives as a rebate
+("— back on Ibotta after the trip"). Rebate cash that a sequence
+spends in a later transaction appears in that transaction's math as
+its own `roll_in` line; rebates that only arrive after the whole run
+count in the final net, labelled.
+
+**(b) Every scenario carries an "Activate before you go" section**
+(the deal's `activate` array: `{app, label, url}`), rendered at the
+top of the expanded body, after the Reference line. It lists the
+rebate-app offers that stack with the scenario — Ibotta first, then
+Fetch / Checkout 51 / Shopkick. Ibotta offers must be added BEFORE
+the purchase; they cannot be added after, and the section says so on
+the card. Where the creator's post shares an Ibotta offer link, that
+exact link goes in `url`; where no link exists, the offer is named
+without a link (a search URL is used only when it can be grounded).
+A scenario whose sources name no stacking rebate still carries the
+section with a checked-none entry, so the owner knows the apps were
+checked for that basket.
+
+**(c) Verification standard.** Every coupon in a sequence is one the
+source names (digital / paper / manufacturer / store) with its value
+and any limit the source states; every reward amount comes from the
+source or the store's published promo terms in the post. Anything
+derived rather than read is marked DERIVED in the card's fine print;
+anything that could not be verified is marked UNVERIFIED on the card.
+A guessed sequence is never presented as confirmed.
+
 ---
 
 ## 3. Controls — filter, sort, group

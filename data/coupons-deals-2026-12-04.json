@@ -6,37 +6,42 @@
  },
  "store_tips": {
   "Dollar General": [
-   "Only ONE DG store coupon per transaction — Saturday needs two separate baskets for the $5 off $25 and the $10 off $40.",
-   "Do NOT clip the $5 off $25 digital when running a $10 off $40 basket — it fires first and blocks the $10.",
-   "Shop Saturday baskets before ~3 PM — next week's sale prices can activate early Saturday afternoon and drop a basket below the threshold."
+   "Only ONE DG store coupon per transaction \u2014 Saturday needs two separate baskets for the $5 off $25 and the $10 off $40.",
+   "Do NOT clip the $5 off $25 digital when running a $10 off $40 basket \u2014 it fires first and blocks the $10.",
+   "Shop Saturday baskets before ~3 PM \u2014 next week's sale prices can activate early Saturday afternoon and drop a basket below the threshold."
   ],
   "CVS": [
+   "ExtraBucks print at the end of a transaction and pay for the NEXT one \u2014 run roll scenarios as separate transactions, in order.",
    "ExtraBucks are for a future trip, not a checkout discount."
   ],
   "Walgreens": [
    "Register Rewards and Walgreens Cash are future-trip money, not checkout discounts."
   ],
   "Target": [
-   "Activate Circle offers before you shop — bonus offers are account-specific."
+   "Activate Circle offers before you shop \u2014 bonus offers are account-specific."
   ],
   "Kroger": [
    "Ad cycle runs Wed-Tue; this week's digitals end Tue Dec 8.",
-   "Friday Dec 4 is a 4X fuel-points day — clip the digital coupon in the Kroger app.",
-   "5X Digital Coupon Event, final week — participating digitals usable up to 5x per transaction, unlimited transactions, 5X fuel points."
+   "Friday Dec 4 is a 4X fuel-points day \u2014 clip the digital coupon in the Kroger app.",
+   "5X Digital Coupon Event, final week \u2014 participating digitals usable up to 5x per transaction, unlimited transactions, 5X fuel points."
   ],
   "Walmart": [
-   "Claim Walmart Cash offers in the app before you buy — Walmart Cash and Ibotta can't both be claimed on the same item."
+   "Claim Walmart Cash offers in the app before you buy \u2014 Walmart Cash and Ibotta can't both be claimed on the same item."
   ]
  },
  "deals": [
   {
-   "id": "cvs-torok-laundry-basket",
-   "dedupe_key": "cvs|dawn platinum|gain flings|gain scent beads 12 2 oz|tide pods",
-   "title": "Laundry basket (Gain, Tide, Dawn)",
+   "id": "cvs-torok-21-challenge",
    "store": "CVS",
+   "kind": "scenario",
+   "title": "Torok's $21 CVS roll \u2014 laundry, then Old Spice, then Downy",
+   "scenario": {
+    "name": "Torok's $21 CVS challenge (video, valid 11/29\u201312/5)",
+    "warning": "Three separate transactions, in this order \u2014 each one spends the ExtraBucks the transaction before it earns. Do not combine them into one ring-up, and never spend a reward in the transaction that earns it."
+   },
    "creator": "Torok Coupon Hunter",
-   "creator_url": "https://facebook.com/torok.coupon.hunter",
-   "also_posted_by": [],
+   "creator_url": "https://www.facebook.com/torok.coupon.hunter",
+   "source_url": "https://www.facebook.com/reel/1161137159591529/",
    "items": [
     {
      "qty": 1,
@@ -61,6 +66,18 @@
      "name": "Dawn Platinum",
      "price_each": 4.99,
      "upc": null
+    },
+    {
+     "qty": 3,
+     "name": "Old Spice Deodorant",
+     "price_each": 5.49,
+     "upc": null
+    },
+    {
+     "name": "Downy Unstopables Trial Size",
+     "qty": 1,
+     "price_each": 7.79,
+     "search": "Downy Unstopables"
     }
    ],
    "coupons": [
@@ -68,20 +85,168 @@
      "id": "cvs-torok-laundry-10",
      "label": "$10 in coupons (poster total)",
      "type": "manufacturer",
+     "clip_before": false,
+     "detail": "Coupons totalling $10 across the basket (poster total) \u2014 includes the $5 off Gain scent beads digital Torok shows in the CVS app"
+    },
+    {
+     "id": "cvs-oldspice-bogo",
+     "label": "BOGO 1/2 (-$2.75)",
+     "type": "store",
+     "clip_before": false
+    },
+    {
+     "id": "cvs-oldspice-6-3",
+     "label": "$6 off 3 Old Spice",
+     "type": "manufacturer",
+     "clip_before": false
+    },
+    {
+     "id": "cvs-torok-downy-2-50",
+     "label": "$2.50 off 1",
+     "type": "digital",
+     "detail": "Downy In-Wash Scent Boosters 5.0\u20135.7 oz \u2014 shown clipped in Torok's CVS app offer lookup",
+     "app": "CVS app",
+     "clip_url": "https://www.cvs.com/search?searchTerm=Downy%20Unstopables",
+     "expiry": "Check the app for the expiry date.",
      "clip_before": false
     }
    ],
-   "shelf_total": 30.46,
-   "pay": 20.46,
-   "get_back": 10.0,
-   "get_back_label": "ExtraBucks",
-   "net": 10.46,
+   "transactions": [
+    {
+     "label": "Transaction 1 \u2014 Laundry basket (earns the $10 ExtraBucks)",
+     "items": [
+      {
+       "qty": 1,
+       "name": "Gain Scent Beads 12.2 oz",
+       "price_each": 9.99,
+       "upc": null
+      },
+      {
+       "qty": 1,
+       "name": "Gain Flings",
+       "price_each": 9.99,
+       "upc": null
+      },
+      {
+       "qty": 1,
+       "name": "Tide Pods",
+       "price_each": 5.49,
+       "upc": null
+      },
+      {
+       "qty": 1,
+       "name": "Dawn Platinum",
+       "price_each": 4.99,
+       "upc": null
+      }
+     ],
+     "coupons": [
+      {
+       "id": "cvs-torok-laundry-10",
+       "label": "$10 in coupons (poster total)",
+       "type": "manufacturer",
+       "clip_before": false,
+       "detail": "Coupons totalling $10 across the basket (poster total) \u2014 includes the $5 off Gain scent beads digital Torok shows in the CVS app"
+      }
+     ],
+     "shelf_total": 30.46,
+     "pay": 20.46,
+     "get_back": 10.0,
+     "get_back_label": "ExtraBucks",
+     "net": 10.46,
+     "get_back_suffix": " \u2014 spend it in Transaction 2"
+    },
+    {
+     "label": "Transaction 2 \u2014 Old Spice \u00d73 (roll in the $10 ExtraBucks)",
+     "items": [
+      {
+       "qty": 3,
+       "name": "Old Spice Deodorant",
+       "price_each": 5.49,
+       "upc": null
+      }
+     ],
+     "coupons": [
+      {
+       "id": "cvs-oldspice-bogo",
+       "label": "BOGO 1/2 (-$2.75)",
+       "type": "store",
+       "clip_before": false
+      },
+      {
+       "id": "cvs-oldspice-6-3",
+       "label": "$6 off 3 Old Spice",
+       "type": "manufacturer",
+       "clip_before": false
+      }
+     ],
+     "roll_in": 10.0,
+     "roll_in_label": "ExtraBucks from Transaction 1",
+     "shelf_total": 16.47,
+     "pay": 0.46,
+     "get_back": 3.0,
+     "get_back_label": "ExtraBucks",
+     "net": -2.54,
+     "get_back_suffix": " \u2014 spend it in Transaction 3"
+    },
+    {
+     "label": "Transaction 3 \u2014 Downy Unstopables (roll in the $3 ExtraBucks)",
+     "items": [
+      {
+       "name": "Downy Unstopables Trial Size",
+       "qty": 1,
+       "price_each": 7.79,
+       "search": "Downy Unstopables"
+      }
+     ],
+     "coupons": [
+      {
+       "id": "cvs-torok-downy-2-50",
+       "label": "$2.50 off 1",
+       "type": "digital",
+       "detail": "Downy In-Wash Scent Boosters 5.0\u20135.7 oz \u2014 shown clipped in Torok's CVS app offer lookup",
+       "app": "CVS app",
+       "clip_url": "https://www.cvs.com/search?searchTerm=Downy%20Unstopables",
+       "expiry": "Check the app for the expiry date.",
+       "clip_before": false
+      }
+     ],
+     "roll_in": 3.0,
+     "roll_in_label": "ExtraBucks from Transaction 2",
+     "shelf_total": 7.79,
+     "pay": 2.29,
+     "get_back": null,
+     "get_back_label": null,
+     "net": 2.29
+    }
+   ],
+   "shelf_total": 54.72,
+   "pay": 23.21,
+   "get_back": 6.5,
+   "get_back_label": "Ibotta",
+   "net": 16.71,
    "valid_from": "2026-11-29",
    "valid_to": "2026-12-05",
-   "scenario": null,
    "verified": true,
-   "rank": null,
-   "conditions": null
+   "rank": 1,
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "$2.50 back on Old Spice deodorant (shown activated in Torok's video)",
+     "url": null
+    },
+    {
+     "app": "Ibotta",
+     "label": "$4.00 back on Old Spice deodorant when you buy 2 (shown activated in Torok's video)",
+     "url": null
+    }
+   ],
+   "conditions": "From Torok's video: she starts with $21 and runs these in order. Her stated totals: $20.92 out of pocket, $78.51 at regular price, net $14.42 after $6.50 back on Ibotta. Transaction 2's $0.46 is her stated register result \u2014 the rolled-in $10 ExtraBucks covered the rest and the $0.46 is the tax. Transaction 3 is the next roll she walks through; its $2.29 is DERIVED from the prices she shows ($7.79 \u2212 $2.50 digital \u2212 $3 ExtraBucks rolled in) and is not inside her $20.92 total. The headline net above counts the $6.50 Ibotta; the $3 ExtraBucks from Transaction 2 is spent inside Transaction 3, so nothing is left over at the end.",
+   "also_posted_by": [
+    "MoneySavingMom"
+   ],
+   "dedupe_key": "cvs|torok 21 roll laundry old spice downy",
+   "get_back_suffix": " \u2014 back on Ibotta after the trip"
   },
   {
    "id": "cvs-torok-capn-crunch",
@@ -213,50 +378,6 @@
    "get_back": 3.0,
    "get_back_label": "ExtraBucks",
    "net": 3.59,
-   "valid_from": "2026-11-29",
-   "valid_to": "2026-12-05",
-   "scenario": null,
-   "verified": true,
-   "rank": null,
-   "conditions": null
-  },
-  {
-   "id": "cvs-torok-old-spice-3",
-   "dedupe_key": "cvs|old spice deodorant",
-   "title": "Old Spice deodorant (buy 3)",
-   "store": "CVS",
-   "creator": "Torok Coupon Hunter",
-   "creator_url": "https://facebook.com/torok.coupon.hunter",
-   "also_posted_by": [
-    "MoneySavingMom"
-   ],
-   "items": [
-    {
-     "qty": 3,
-     "name": "Old Spice Deodorant",
-     "price_each": 5.49,
-     "upc": null
-    }
-   ],
-   "coupons": [
-    {
-     "id": "cvs-oldspice-bogo",
-     "label": "BOGO 1/2 (-$2.75)",
-     "type": "store",
-     "clip_before": false
-    },
-    {
-     "id": "cvs-oldspice-6-3",
-     "label": "$6 off 3 Old Spice",
-     "type": "manufacturer",
-     "clip_before": false
-    }
-   ],
-   "shelf_total": 16.47,
-   "pay": 7.72,
-   "get_back": 3.0,
-   "get_back_label": "ExtraBucks",
-   "net": 4.72,
    "valid_from": "2026-11-29",
    "valid_to": "2026-12-05",
    "scenario": null,
@@ -1001,12 +1122,19 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "One store coupon per transaction — this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket."
+    "warning": "One store coupon per transaction \u2014 this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket."
    },
    "verified": true,
    "rank": null,
-   "conditions": "Poster states $29 total coupon savings; quantities, shelf prices and the final pay total were not legible in the post — check the original graphic in the Couponning Stores group.",
-   "kind": "scenario"
+   "conditions": "Poster states $29 total coupon savings; quantities, shelf prices and the final pay total were not legible in the post \u2014 check the original graphic in the Couponning Stores group.",
+   "kind": "scenario",
+   "activate": [
+    {
+     "app": "Ibotta \u00b7 Fetch \u00b7 Checkout 51",
+     "label": "No stacking rebate found in this week's sources for this basket \u2014 check the apps before you go; Ibotta offers must be added BEFORE you buy (they cannot be added after).",
+     "url": null
+    }
+   ]
   },
   {
    "id": "target-rdd-febreze-air-mist",
@@ -1377,7 +1505,7 @@
   {
    "id": "dg-saturday-store-coupons",
    "dedupe_key": "dollar general|any basket 25 or 40 sat 30 sun",
-   "title": "Saturday store coupons: $5 off $25 · $10 off $40 · $10 off $30",
+   "title": "Saturday store coupons: $5 off $25 \u00b7 $10 off $40 \u00b7 $10 off $30",
    "store": "Dollar General",
    "creator": "Crystal's Coupon Corner",
    "creator_url": "https://www.youtube.com/watch?v=EBv8plLHaY4",
@@ -1387,7 +1515,7 @@
    "items": [
     {
      "qty": 1,
-     "name": "Any basket — $25+ or $40+ (Sat), $30+ (Sun)",
+     "name": "Any basket \u2014 $25+ or $40+ (Sat), $30+ (Sun)",
      "price_each": null,
      "upc": null
     }
@@ -1421,11 +1549,11 @@
    "valid_to": "2026-12-06",
    "scenario": {
     "name": "DG Saturday store coupons",
-    "warning": "One store coupon per transaction — the $5 off $25 and $10 off $40 do NOT stack. Plan two separate Saturday baskets."
+    "warning": "One store coupon per transaction \u2014 the $5 off $25 and $10 off $40 do NOT stack. Plan two separate Saturday baskets."
    },
    "verified": false,
    "rank": null,
-   "conditions": "Thresholds counted pre-tax, after instant savings, before manufacturer coupons. Clip all three now — loaded a week early; popular DG digitals can fill up or disappear."
+   "conditions": "Thresholds counted pre-tax, after instant savings, before manufacturer coupons. Clip all three now \u2014 loaded a week early; popular DG digitals can fill up or disappear."
   },
   {
    "id": "dg-gain-3-for-10",
@@ -1438,7 +1566,7 @@
    "items": [
     {
      "qty": 3,
-     "name": "Gain — Liquid, Flings!, Fireworks, Softener or Sheets (assorted)",
+     "name": "Gain \u2014 Liquid, Flings!, Fireworks, Softener or Sheets (assorted)",
      "price_each": null,
      "upc": null
     }
@@ -1454,7 +1582,7 @@
    "scenario": null,
    "verified": false,
    "rank": null,
-   "conditions": "No coupon needed — sale price at the shelf. Regular ~$9.95 each, varies by variety."
+   "conditions": "No coupon needed \u2014 sale price at the shelf. Regular ~$9.95 each, varies by variety."
   },
   {
    "id": "dg-holiday-food-basket",
@@ -1544,12 +1672,12 @@
    "scenario": null,
    "verified": false,
    "rank": null,
-   "conditions": "Sat Dec 5 only · 24 Days of Savings · 50% off at the shelf, then the $5 off $25 Saturday coupon."
+   "conditions": "Sat Dec 5 only \u00b7 24 Days of Savings \u00b7 50% off at the shelf, then the $5 off $25 Saturday coupon."
   },
   {
    "id": "dg-tide-4-off",
    "dedupe_key": "dollar general|tide evo 42 ct power pods 45 ct or liquid laundry detergent 117 125 oz",
-   "title": "Tide evo 42 ct / Power Pods 45 ct / Liquid 117–125 oz",
+   "title": "Tide evo 42 ct / Power Pods 45 ct / Liquid 117\u2013125 oz",
    "store": "Dollar General",
    "creator": "dgsaver.com",
    "creator_url": "https://dgsaver.com/couponing/",
@@ -1585,7 +1713,7 @@
   {
    "id": "dg-purex-2-off",
    "dedupe_key": "dollar general|purex liquid laundry detergent 128 150 oz natural elements fresh lilies",
-   "title": "Purex Liquid Laundry Detergent 128–150 oz, $2 off",
+   "title": "Purex Liquid Laundry Detergent 128\u2013150 oz, $2 off",
    "store": "Dollar General",
    "creator": "Penny and Deals With AJ",
    "creator_url": "https://facebook.com/groups/couponningstores/permalink/2213813522543302/",
@@ -1673,7 +1801,7 @@
    "coupons": [
     {
      "id": "walmart-febreze-bathroom-wc",
-     "label": "$2.50 Walmart Cash offer — claim before buying",
+     "label": "$2.50 Walmart Cash offer \u2014 claim before buying",
      "type": "rebate",
      "clip_before": true
     }
@@ -1688,7 +1816,7 @@
    "scenario": null,
    "verified": false,
    "rank": null,
-   "conditions": "Claim the Walmart Cash offer in the app before buying. Walmart Cash and Ibotta cannot both be claimed on the same item. Offers rotate — check the app."
+   "conditions": "Claim the Walmart Cash offer in the app before buying. Walmart Cash and Ibotta cannot both be claimed on the same item. Offers rotate \u2014 check the app."
   },
   {
    "id": "walgreens-colgate-mouthwash-2",
@@ -1765,7 +1893,7 @@
   {
    "id": "target-giftcards-10",
    "dedupe_key": "target|target giftcard 100 example",
-   "title": "Target GiftCards, 10% off (Dec 5–6)",
+   "title": "Target GiftCards, 10% off (Dec 5\u20136)",
    "store": "Target",
    "creator": "Friday run",
    "creator_url": null,
@@ -1796,7 +1924,7 @@
    "scenario": null,
    "verified": true,
    "rank": null,
-   "conditions": "Dec 5–6 only · up to $500 in GiftCards per transaction (max $50 off) · Circle members only. From Target's corporate press release."
+   "conditions": "Dec 5\u20136 only \u00b7 up to $500 in GiftCards per transaction (max $50 off) \u00b7 Circle members only. From Target's corporate press release."
   },
   {
    "id": "dg-rdd-scenario-1",
@@ -1921,12 +2049,19 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "One store coupon per transaction — this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket."
+    "warning": "One store coupon per transaction \u2014 this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket."
    },
    "verified": true,
    "rank": 1,
    "conditions": "Instant: $3 off $9 Colgate/Softsoap/Irish Spring, exp Dec 5. Scan to verify coupons attach; prices may vary by store.",
-   "kind": "scenario"
+   "kind": "scenario",
+   "activate": [
+    {
+     "app": "Ibotta \u00b7 Fetch \u00b7 Checkout 51",
+     "label": "No stacking rebate found in this week's sources for this basket \u2014 check the apps before you go; Ibotta offers must be added BEFORE you buy (they cannot be added after).",
+     "url": null
+    }
+   ]
   },
   {
    "id": "dg-rdd-scenario-2",
@@ -2057,12 +2192,19 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "One store coupon per transaction — this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket."
+    "warning": "One store coupon per transaction \u2014 this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket."
    },
    "verified": true,
    "rank": 2,
    "conditions": "Instant: $3 off $9 Colgate/Softsoap/Irish Spring, exp Dec 5. Scan to verify coupons attach; prices may vary by store.",
-   "kind": "scenario"
+   "kind": "scenario",
+   "activate": [
+    {
+     "app": "Ibotta \u00b7 Fetch \u00b7 Checkout 51",
+     "label": "No stacking rebate found in this week's sources for this basket \u2014 check the apps before you go; Ibotta offers must be added BEFORE you buy (they cannot be added after).",
+     "url": null
+    }
+   ]
   },
   {
    "id": "dg-rdd-scenario-3",
@@ -2137,7 +2279,7 @@
     },
     {
      "id": "dg-store-6-off",
-     "label": "DG store coupon $6.00 (Buy TWO, Get offer — graphic text cut off)",
+     "label": "DG store coupon $6.00 (Buy TWO, Get offer \u2014 graphic text cut off)",
      "type": "store",
      "clip_before": false
     },
@@ -2199,14 +2341,21 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "One store coupon per transaction — this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket."
+    "warning": "One store coupon per transaction \u2014 this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket."
    },
    "verified": true,
    "rank": 3,
-   "conditions": "Instant: $3 off $9 Colgate/Softsoap/Irish Spring applied 3x ($9), exp Dec 5. The $6 DG store coupon's full wording is cut off in the graphic — verify in the DG app. Scan to verify coupons attach; prices may vary by store.",
+   "conditions": "Instant: $3 off $9 Colgate/Softsoap/Irish Spring applied 3x ($9), exp Dec 5. The $6 DG store coupon's full wording is cut off in the graphic \u2014 verify in the DG app. Scan to verify coupons attach; prices may vary by store.",
    "kind": "scenario",
    "pick": 2,
-   "pick_reason": "$64.20 basket for $10.70 out of pocket — the poster's printed math, every coupon in the DG app."
+   "pick_reason": "$64.20 basket for $10.70 out of pocket \u2014 the poster's printed math, every coupon in the DG app.",
+   "activate": [
+    {
+     "app": "Ibotta \u00b7 Fetch \u00b7 Checkout 51",
+     "label": "No stacking rebate found in this week's sources for this basket \u2014 check the apps before you go; Ibotta offers must be added BEFORE you buy (they cannot be added after).",
+     "url": null
+    }
+   ]
   },
   {
    "id": "dg-rdd-scenario-4",
@@ -2307,12 +2456,19 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "One store coupon per transaction — this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket."
+    "warning": "One store coupon per transaction \u2014 this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket."
    },
    "verified": true,
    "rank": null,
-   "conditions": "Sale/promo: Tylenol Precise $6.50 (reg $7.00), Simply Saline $6.95 (reg $9.25) — $2.80 off. Scan to verify coupons attach; prices may vary by store.",
-   "kind": "scenario"
+   "conditions": "Sale/promo: Tylenol Precise $6.50 (reg $7.00), Simply Saline $6.95 (reg $9.25) \u2014 $2.80 off. Scan to verify coupons attach; prices may vary by store.",
+   "kind": "scenario",
+   "activate": [
+    {
+     "app": "Ibotta \u00b7 Fetch \u00b7 Checkout 51",
+     "label": "No stacking rebate found in this week's sources for this basket \u2014 check the apps before you go; Ibotta offers must be added BEFORE you buy (they cannot be added after).",
+     "url": null
+    }
+   ]
   },
   {
    "id": "dg-rdd-scenario-5",
@@ -2407,12 +2563,19 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "One store coupon per transaction — this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket."
+    "warning": "One store coupon per transaction \u2014 this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket."
    },
    "verified": true,
    "rank": null,
    "conditions": "Instant: $3 off $9 Colgate/Softsoap/Irish Spring, exp Dec 5. Scan to verify coupons attach; prices may vary by store.",
-   "kind": "scenario"
+   "kind": "scenario",
+   "activate": [
+    {
+     "app": "Ibotta \u00b7 Fetch \u00b7 Checkout 51",
+     "label": "No stacking rebate found in this week's sources for this basket \u2014 check the apps before you go; Ibotta offers must be added BEFORE you buy (they cannot be added after).",
+     "url": null
+    }
+   ]
   },
   {
    "id": "dg-rdd-24-days",
@@ -2524,12 +2687,19 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "Built on $10 off $30 — on your $10 off $40 account this basket needs about $8 more in product (after instant savings) to reach $40."
+    "warning": "Built on $10 off $30 \u2014 on your $10 off $40 account this basket needs about $8 more in product (after instant savings) to reach $40."
    },
    "verified": true,
    "rank": null,
    "conditions": "Instant: -$3.00. Coupons on the reel expire Dec 6, 2026.",
-   "kind": "scenario"
+   "kind": "scenario",
+   "activate": [
+    {
+     "app": "Ibotta \u00b7 Fetch \u00b7 Checkout 51",
+     "label": "No stacking rebate found in this week's sources for this basket \u2014 check the apps before you go; Ibotta offers must be added BEFORE you buy (they cannot be added after).",
+     "url": null
+    }
+   ]
   },
   {
    "id": "dg-brittany-s2",
@@ -2576,12 +2746,19 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "Built on $10 off $30 with no manufacturer coupons — on your $10 off $40 account this basket needs about $8.55 more in product to reach $40."
+    "warning": "Built on $10 off $30 with no manufacturer coupons \u2014 on your $10 off $40 account this basket needs about $8.55 more in product to reach $40."
    },
    "verified": true,
    "rank": null,
-   "conditions": "No manufacturer coupons in this scenario — just the $10 off $30.",
-   "kind": "scenario"
+   "conditions": "No manufacturer coupons in this scenario \u2014 just the $10 off $30.",
+   "kind": "scenario",
+   "activate": [
+    {
+     "app": "Ibotta \u00b7 Fetch \u00b7 Checkout 51",
+     "label": "No stacking rebate found in this week's sources for this basket \u2014 check the apps before you go; Ibotta offers must be added BEFORE you buy (they cannot be added after).",
+     "url": null
+    }
+   ]
   },
   {
    "id": "dg-brittany-s3",
@@ -2682,12 +2859,19 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "Built on $10 off $30 — on your $10 off $40 account this basket needs about $7 more in product to reach $40."
+    "warning": "Built on $10 off $30 \u2014 on your $10 off $40 account this basket needs about $7 more in product to reach $40."
    },
    "verified": true,
    "rank": null,
    "conditions": "Coupons on the reel expire Dec 6, 2026.",
-   "kind": "scenario"
+   "kind": "scenario",
+   "activate": [
+    {
+     "app": "Ibotta \u00b7 Fetch \u00b7 Checkout 51",
+     "label": "No stacking rebate found in this week's sources for this basket \u2014 check the apps before you go; Ibotta offers must be added BEFORE you buy (they cannot be added after).",
+     "url": null
+    }
+   ]
   },
   {
    "id": "dg-brittany-s4",
@@ -2752,12 +2936,19 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "Built on $10 off $30 — on your $10 off $40 account this basket needs about $8 more in product to reach $40."
+    "warning": "Built on $10 off $30 \u2014 on your $10 off $40 account this basket needs about $8 more in product to reach $40."
    },
    "verified": true,
    "rank": null,
    "conditions": "Coupons on the reel expire Dec 6, 2026.",
-   "kind": "scenario"
+   "kind": "scenario",
+   "activate": [
+    {
+     "app": "Ibotta \u00b7 Fetch \u00b7 Checkout 51",
+     "label": "No stacking rebate found in this week's sources for this basket \u2014 check the apps before you go; Ibotta offers must be added BEFORE you buy (they cannot be added after).",
+     "url": null
+    }
+   ]
   },
   {
    "id": "dg-nisha-airwick",
@@ -2834,12 +3025,19 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "Built on $10 off $30 — on your $10 off $40 account this basket needs about $9.50 more in product to reach $40."
+    "warning": "Built on $10 off $30 \u2014 on your $10 off $40 account this basket needs about $9.50 more in product to reach $40."
    },
    "verified": true,
    "rank": null,
    "conditions": "Poster total: $5.00 pre-tax.",
-   "kind": "scenario"
+   "kind": "scenario",
+   "activate": [
+    {
+     "app": "Ibotta \u00b7 Fetch \u00b7 Checkout 51",
+     "label": "No stacking rebate found in this week's sources for this basket \u2014 check the apps before you go; Ibotta offers must be added BEFORE you buy (they cannot be added after).",
+     "url": null
+    }
+   ]
   },
   {
    "id": "dg-martha-s1",
@@ -2916,13 +3114,20 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "One store coupon per transaction — this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket."
+    "warning": "One store coupon per transaction \u2014 this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket."
    },
    "verified": true,
    "rank": 5,
    "conditions": "Also works as $5 off $25 without the Head & Shoulders: pay $10.50.",
    "kind": "scenario",
-   "source_url": "https://www.facebook.com/reel/1916848639477458"
+   "source_url": "https://www.facebook.com/reel/1916848639477458",
+   "activate": [
+    {
+     "app": "Ibotta \u00b7 Fetch \u00b7 Checkout 51",
+     "label": "No stacking rebate found in this week's sources for this basket \u2014 check the apps before you go; Ibotta offers must be added BEFORE you buy (they cannot be added after).",
+     "url": null
+    }
+   ]
   },
   {
    "id": "dg-martha-s3",
@@ -3023,13 +3228,20 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "One store coupon per transaction — this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket. Do NOT clip the $5 off $25 digital on a $10 off $40 run — it fires first and blocks the $10."
+    "warning": "One store coupon per transaction \u2014 this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket. Do NOT clip the $5 off $25 digital on a $10 off $40 run \u2014 it fires first and blocks the $10."
    },
    "verified": true,
    "rank": null,
-   "conditions": "Expanded to $10 off $40 with the Vaseline and Energizer added, per the poster's 'make it $10 off $40' version. Pay total summed from the poster's own components — the graphic's $10-off-$40 pay line was cut off at the frame edge. Check it in the DG app before running. Her $5-off-$25 base version (no Vaseline/Energizer) pays $11.50 + tax.",
+   "conditions": "Expanded to $10 off $40 with the Vaseline and Energizer added, per the poster's 'make it $10 off $40' version. Pay total summed from the poster's own components \u2014 the graphic's $10-off-$40 pay line was cut off at the frame edge. Check it in the DG app before running. Her $5-off-$25 base version (no Vaseline/Energizer) pays $11.50 + tax.",
    "kind": "scenario",
-   "source_url": "https://www.facebook.com/reel/1916848639477458"
+   "source_url": "https://www.facebook.com/reel/1916848639477458",
+   "activate": [
+    {
+     "app": "Ibotta \u00b7 Fetch \u00b7 Checkout 51",
+     "label": "No stacking rebate found in this week's sources for this basket \u2014 check the apps before you go; Ibotta offers must be added BEFORE you buy (they cannot be added after).",
+     "url": null
+    }
+   ]
   },
   {
    "id": "dg-martha-s4",
@@ -3184,7 +3396,7 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "One store coupon per transaction — this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket. Do NOT clip the $5 off $25 digital on a $10 off $40 run — it fires first and blocks the $10."
+    "warning": "One store coupon per transaction \u2014 this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket. Do NOT clip the $5 off $25 digital on a $10 off $40 run \u2014 it fires first and blocks the $10."
    },
    "verified": true,
    "rank": null,
@@ -3192,7 +3404,14 @@
    "kind": "scenario",
    "source_url": "https://www.facebook.com/reel/1916848639477458",
    "pick": 1,
-   "pick_reason": "Biggest saving of the week — $75.25 of laundry and Colgate for $14.00 at the register, no rewards or future-trip money involved."
+   "pick_reason": "Biggest saving of the week \u2014 $75.25 of laundry and Colgate for $14.00 at the register, no rewards or future-trip money involved.",
+   "activate": [
+    {
+     "app": "Ibotta \u00b7 Fetch \u00b7 Checkout 51",
+     "label": "No stacking rebate found in this week's sources for this basket \u2014 check the apps before you go; Ibotta offers must be added BEFORE you buy (they cannot be added after).",
+     "url": null
+    }
+   ]
   },
   {
    "id": "dg-lrwc-basket",
@@ -3316,7 +3535,14 @@
    "verified": true,
    "rank": 4,
    "conditions": "Poster total: $42.70 shelf, $16.70 pay + tax. Per-item prices not stated by the poster.",
-   "kind": "scenario"
+   "kind": "scenario",
+   "activate": [
+    {
+     "app": "Ibotta \u00b7 Fetch \u00b7 Checkout 51",
+     "label": "No stacking rebate found in this week's sources for this basket \u2014 check the apps before you go; Ibotta offers must be added BEFORE you buy (they cannot be added after).",
+     "url": null
+    }
+   ]
   },
   {
    "id": "dg-tfg-basket-2",
@@ -3429,12 +3655,19 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "Built on $5 off $25 — your account has $10 off $40, so pad with about $7.25+ of items to reach $40 after the $9 instant savings, or use a $5 off $25 coupon if his account has one."
+    "warning": "Built on $5 off $25 \u2014 your account has $10 off $40, so pad with about $7.25+ of items to reach $40 after the $9 instant savings, or use a $5 off $25 coupon if his account has one."
    },
    "verified": true,
    "rank": null,
    "conditions": "Subtotal after instant savings is $32.75. Per-item prices not stated by the poster.",
-   "kind": "scenario"
+   "kind": "scenario",
+   "activate": [
+    {
+     "app": "Ibotta \u00b7 Fetch \u00b7 Checkout 51",
+     "label": "No stacking rebate found in this week's sources for this basket \u2014 check the apps before you go; Ibotta offers must be added BEFORE you buy (they cannot be added after).",
+     "url": null
+    }
+   ]
   },
   {
    "id": "dg-tfg-basket-3",
@@ -3499,12 +3732,19 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "Built on $5 off $25 — needs about $14 padding to $40 for your $10 off $40 account."
+    "warning": "Built on $5 off $25 \u2014 needs about $14 padding to $40 for your $10 off $40 account."
    },
    "verified": true,
    "rank": null,
    "conditions": "Per-item prices not stated by the poster.",
-   "kind": "scenario"
+   "kind": "scenario",
+   "activate": [
+    {
+     "app": "Ibotta \u00b7 Fetch \u00b7 Checkout 51",
+     "label": "No stacking rebate found in this week's sources for this basket \u2014 check the apps before you go; Ibotta offers must be added BEFORE you buy (they cannot be added after).",
+     "url": null
+    }
+   ]
   },
   {
    "id": "dg-tfg-basket-4",
@@ -3575,12 +3815,19 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "Built on $5 off $25 — subtotal after instant savings is $25.70, just over the $25 line. Needs about $14.30 padding to $40 for your $10 off $40 account."
+    "warning": "Built on $5 off $25 \u2014 subtotal after instant savings is $25.70, just over the $25 line. Needs about $14.30 padding to $40 for your $10 off $40 account."
    },
    "verified": true,
    "rank": null,
    "conditions": "Per-item prices not stated by the poster.",
-   "kind": "scenario"
+   "kind": "scenario",
+   "activate": [
+    {
+     "app": "Ibotta \u00b7 Fetch \u00b7 Checkout 51",
+     "label": "No stacking rebate found in this week's sources for this basket \u2014 check the apps before you go; Ibotta offers must be added BEFORE you buy (they cannot be added after).",
+     "url": null
+    }
+   ]
   },
   {
    "id": "dg-tfg-basket-5",
@@ -3657,12 +3904,19 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "Built on $5 off $25 — needs about $13.75 padding to $40 for your $10 off $40 account. The Vaseline coupon is select-accounts; check the app."
+    "warning": "Built on $5 off $25 \u2014 needs about $13.75 padding to $40 for your $10 off $40 account. The Vaseline coupon is select-accounts; check the app."
    },
    "verified": true,
    "rank": null,
    "conditions": "Per-item prices not stated by the poster.",
-   "kind": "scenario"
+   "kind": "scenario",
+   "activate": [
+    {
+     "app": "Ibotta \u00b7 Fetch \u00b7 Checkout 51",
+     "label": "No stacking rebate found in this week's sources for this basket \u2014 check the apps before you go; Ibotta offers must be added BEFORE you buy (they cannot be added after).",
+     "url": null
+    }
+   ]
   },
   {
    "id": "dg-3day-campbells",
@@ -3860,7 +4114,7 @@
   {
    "id": "kroger-eggs-177",
    "dedupe_key": "kroger|kroger large eggs grade a 18 ct",
-   "title": "Eggs, 18 ct — $1.77 after digital",
+   "title": "Eggs, 18 ct \u2014 $1.77 after digital",
    "store": "Kroger",
    "creator": "Southern Savers / iHeartKroger",
    "creator_url": "https://www.southernsavers.com/",
@@ -3896,7 +4150,7 @@
   {
    "id": "kroger-betty-crocker-099",
    "dedupe_key": "kroger|betty crocker brownie mix|betty crocker cake mix",
-   "title": "Betty Crocker Cake / Brownie Mix — $0.99",
+   "title": "Betty Crocker Cake / Brownie Mix \u2014 $0.99",
    "store": "Kroger",
    "creator": "Southern Savers",
    "creator_url": "https://www.southernsavers.com/",
@@ -3944,7 +4198,7 @@
   {
    "id": "kroger-pork-shoulder-099",
    "dedupe_key": "kroger|bone-in whole pork shoulder",
-   "title": "Bone-in pork shoulder — $0.99/lb (3-day sale)",
+   "title": "Bone-in pork shoulder \u2014 $0.99/lb (3-day sale)",
    "store": "Kroger",
    "creator": "Southern Savers / iHeartKroger",
    "creator_url": "https://www.southernsavers.com/",
@@ -3968,12 +4222,12 @@
    "scenario": null,
    "verified": false,
    "rank": null,
-   "conditions": "3-Day Sale Sat-Mon Dec 5-7 only, limit 2. No coupon — shelf deal."
+   "conditions": "3-Day Sale Sat-Mon Dec 5-7 only, limit 2. No coupon \u2014 shelf deal."
   },
   {
    "id": "kroger-chobani-100",
    "dedupe_key": "kroger|chobani greek yogurt",
-   "title": "Chobani Greek Yogurt — $1.00 each (buy 10)",
+   "title": "Chobani Greek Yogurt \u2014 $1.00 each (buy 10)",
    "store": "Kroger",
    "creator": "iHeartKroger",
    "creator_url": "https://www.iheartkroger.com/",
@@ -4009,7 +4263,7 @@
   {
    "id": "kroger-kelloggs-129",
    "dedupe_key": "kroger|kellogg's cereal",
-   "title": "Kellogg's Cereal — about $1.29 after Ibotta",
+   "title": "Kellogg's Cereal \u2014 about $1.29 after Ibotta",
    "store": "Kroger",
    "creator": "krogerweekly.com",
    "creator_url": "https://krogerweekly.com/",
@@ -4045,7 +4299,7 @@
   {
    "id": "kroger-coke-999",
    "dedupe_key": "kroger|coca-cola soft drinks 24 pk",
-   "title": "Coca-Cola 24 pk — $9.99 with eCoupon",
+   "title": "Coca-Cola 24 pk \u2014 $9.99 with eCoupon",
    "store": "Kroger",
    "creator": "Southern Savers",
    "creator_url": "https://www.southernsavers.com/",
@@ -4081,7 +4335,7 @@
   {
    "id": "walmart-downy-beads",
    "dedupe_key": "walmart|downy scent booster beads",
-   "title": "Downy Scent Booster Beads — $4.97 after Walmart Cash",
+   "title": "Downy Scent Booster Beads \u2014 $4.97 after Walmart Cash",
    "store": "Walmart",
    "creator": "FreeStuffFinder",
    "creator_url": "https://www.freestufffinder.com/",
@@ -4117,7 +4371,7 @@
   {
    "id": "walmart-irish-spring-2",
    "dedupe_key": "walmart|irish spring men's body wash",
-   "title": "Irish Spring body wash (buy 2) — $3.22 each after Walmart Cash",
+   "title": "Irish Spring body wash (buy 2) \u2014 $3.22 each after Walmart Cash",
    "store": "Walmart",
    "creator": "FreeStuffFinder",
    "creator_url": "https://www.freestufffinder.com/",
@@ -4153,7 +4407,7 @@
   {
    "id": "walmart-hot-tamales",
    "dedupe_key": "walmart|hot tamales tropical heat",
-   "title": "Hot Tamales — FREE + $2 after Fetch (buy 3)",
+   "title": "Hot Tamales \u2014 FREE + $2 after Fetch (buy 3)",
    "store": "Walmart",
    "creator": "FreeStuffFinder",
    "creator_url": "https://www.freestufffinder.com/",
@@ -4189,7 +4443,7 @@
   {
    "id": "walmart-tide-to-go",
    "dedupe_key": "walmart|tide to go jumbo stain pen",
-   "title": "Tide To Go stain pen — FREE after Fetch",
+   "title": "Tide To Go stain pen \u2014 FREE after Fetch",
    "store": "Walmart",
    "creator": "FreeStuffFinder",
    "creator_url": "https://www.freestufffinder.com/",
@@ -4225,7 +4479,7 @@
   {
    "id": "walmart-holiday-meal",
    "dedupe_key": "walmart|walmart holiday meal basket",
-   "title": "Holiday Meal Basket (feeds 10) — $25 with code DOUBLE10",
+   "title": "Holiday Meal Basket (feeds 10) \u2014 $25 with code DOUBLE10",
    "store": "Walmart",
    "creator": "TheFreebieGuy",
    "creator_url": "https://thefreebieguy.com/walmart-holiday-meal/",
@@ -4261,7 +4515,7 @@
   {
    "id": "cvs-nisha-ajax",
    "dedupe_key": "cvs|ajax ultra dish soap",
-   "title": "Ajax Ultra dish soap (buy 2) — $1.19 each after ExtraBucks",
+   "title": "Ajax Ultra dish soap (buy 2) \u2014 $1.19 each after ExtraBucks",
    "store": "CVS",
    "creator": "Nisha Bayless",
    "creator_url": "https://www.facebook.com/Tsbayless",
@@ -4297,7 +4551,7 @@
   {
    "id": "wags-nisha-listerine-colgate",
    "dedupe_key": "walgreens|colgate sensitive toothpaste|listerine cool mint",
-   "title": "Listerine + Colgate haul — $8.47 net after rewards",
+   "title": "Listerine + Colgate haul \u2014 $8.47 net after rewards",
    "store": "Walgreens",
    "creator": "Nisha Bayless",
    "creator_url": "https://www.facebook.com/Tsbayless",
@@ -4337,10 +4591,21 @@
    "net": 8.47,
    "valid_from": "2026-12-04",
    "valid_to": "2026-12-05",
-   "scenario": null,
+   "scenario": {
+    "name": "Nisha's Walgreens haul (Dec 4\u20135 post)",
+    "warning": "One transaction \u2014 do not split it: the $5 Walgreens Cash needs the $30+ basket total, and both Register Rewards print for the next trip."
+   },
    "verified": true,
    "rank": null,
-   "conditions": "Poster math: Listerine 4 = $22.47 after BOGO half off, less $10 Register Reward (spend $20 on Listerine) = $12.47 ($3.11 each). Colgate 2 = $10, less $4 digital (buy 2) and $5 Register Reward (buy 3) = $1 for both ($0.50 each). All 6 = $13.47, less $5 Walgreens Cash (spend $30) = $8.47. Rewards are future-trip money."
+   "conditions": "Poster math: Listerine 4 = $22.47 after BOGO half off, less $10 Register Reward (spend $20 on Listerine) = $12.47 ($3.11 each). Colgate 2 = $10, less $4 digital (buy 2) and $5 Register Reward (buy 3) = $1 for both ($0.50 each). All 6 = $13.47, less $5 Walgreens Cash (spend $30) = $8.47. Rewards are future-trip money.",
+   "kind": "scenario",
+   "activate": [
+    {
+     "app": "Ibotta \u00b7 Fetch \u00b7 Checkout 51",
+     "label": "No stacking rebate found in this week's sources for this basket \u2014 check the apps before you go; Ibotta offers must be added BEFORE you buy (they cannot be added after).",
+     "url": null
+    }
+   ]
   },
   {
    "also_posted_by": [],
@@ -4350,7 +4615,7 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "One store coupon per transaction — this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket. Do NOT clip the $5 off $25 digital on a $10 off $40 run — it fires first and blocks the $10."
+    "warning": "One store coupon per transaction \u2014 this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket. Do NOT clip the $5 off $25 digital on a $10 off $40 run \u2014 it fires first and blocks the $10."
    },
    "rank": null,
    "kind": "scenario",
@@ -4447,7 +4712,14 @@
    "pay": 21.7,
    "net": 21.7,
    "verified": true,
-   "conditions": "Pay total summed from the poster's own components — the graphic's $10-off-$40 pay line was cut off at the frame edge. Check it in the DG app before running. Her $5-off-$25 base version pays $14.45 + tax."
+   "conditions": "Pay total summed from the poster's own components \u2014 the graphic's $10-off-$40 pay line was cut off at the frame edge. Check it in the DG app before running. Her $5-off-$25 base version pays $14.45 + tax.",
+   "activate": [
+    {
+     "app": "Ibotta \u00b7 Fetch \u00b7 Checkout 51",
+     "label": "No stacking rebate found in this week's sources for this basket \u2014 check the apps before you go; Ibotta offers must be added BEFORE you buy (they cannot be added after).",
+     "url": null
+    }
+   ]
   },
   {
    "also_posted_by": [],
@@ -4457,7 +4729,7 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "One store coupon per transaction — this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket. Do NOT clip the $5 off $25 digital on a $10 off $40 run — it fires first and blocks the $10."
+    "warning": "One store coupon per transaction \u2014 this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket. Do NOT clip the $5 off $25 digital on a $10 off $40 run \u2014 it fires first and blocks the $10."
    },
    "rank": null,
    "kind": "scenario",
@@ -4578,9 +4850,16 @@
    "pay": 7.75,
    "net": 7.75,
    "verified": true,
-   "conditions": "Pay total summed from the poster's own components — the graphic's $10-off-$40 pay line was cut off at the frame edge. Check it in the DG app before running. This is her Option 2 (adds 2 Dove hair care) — the $10-off-$40 version. Her Option 1 ($5 off $25, no Dove) pays $6.75 + tax and does not work on your $10 off $40 account.",
+   "conditions": "Pay total summed from the poster's own components \u2014 the graphic's $10-off-$40 pay line was cut off at the frame edge. Check it in the DG app before running. This is her Option 2 (adds 2 Dove hair care) \u2014 the $10-off-$40 version. Her Option 1 ($5 off $25, no Dove) pays $6.75 + tax and does not work on your $10 off $40 account.",
    "pick": 3,
-   "pick_reason": "About $7.75 for $61.75 of Colgate, Softsoap and Irish Spring — total summed from the poster's components, so check it in the DG app first."
+   "pick_reason": "About $7.75 for $61.75 of Colgate, Softsoap and Irish Spring \u2014 total summed from the poster's components, so check it in the DG app first.",
+   "activate": [
+    {
+     "app": "Ibotta \u00b7 Fetch \u00b7 Checkout 51",
+     "label": "No stacking rebate found in this week's sources for this basket \u2014 check the apps before you go; Ibotta offers must be added BEFORE you buy (they cannot be added after).",
+     "url": null
+    }
+   ]
   },
   {
    "also_posted_by": [],
@@ -4590,7 +4869,7 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "One store coupon per transaction — this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket. Do NOT clip the $5 off $25 digital on a $10 off $40 run — it fires first and blocks the $10."
+    "warning": "One store coupon per transaction \u2014 this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket. Do NOT clip the $5 off $25 digital on a $10 off $40 run \u2014 it fires first and blocks the $10."
    },
    "rank": null,
    "kind": "scenario",
@@ -4687,7 +4966,14 @@
    "pay": 19.2,
    "net": 19.2,
    "verified": true,
-   "conditions": "Poster-printed pay $19.20 + tax. Her $5-off-$25 base version pays $12.95 + tax."
+   "conditions": "Poster-printed pay $19.20 + tax. Her $5-off-$25 base version pays $12.95 + tax.",
+   "activate": [
+    {
+     "app": "Ibotta \u00b7 Fetch \u00b7 Checkout 51",
+     "label": "No stacking rebate found in this week's sources for this basket \u2014 check the apps before you go; Ibotta offers must be added BEFORE you buy (they cannot be added after).",
+     "url": null
+    }
+   ]
   },
   {
    "also_posted_by": [],
@@ -4697,7 +4983,7 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "One store coupon per transaction — this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket. Do NOT clip the $5 off $25 digital on a $10 off $40 run — it fires first and blocks the $10."
+    "warning": "One store coupon per transaction \u2014 this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket. Do NOT clip the $5 off $25 digital on a $10 off $40 run \u2014 it fires first and blocks the $10."
    },
    "rank": null,
    "kind": "scenario",
@@ -4806,7 +5092,14 @@
    "pay": 12.0,
    "net": 12.0,
    "verified": false,
-   "conditions": "Built from the reel transcript (Dec 3 rule) — the narrator's claimed result is ~$12 + tax. The Energizer digital reads $3 in Martha Granger's graphic for the same pack (the transcript said $2); with a $2 Energizer digital the pay is $13.00. Verify prices and coupons in the DG app before running."
+   "conditions": "Built from the reel transcript (Dec 3 rule) \u2014 the narrator's claimed result is ~$12 + tax. The Energizer digital reads $3 in Martha Granger's graphic for the same pack (the transcript said $2); with a $2 Energizer digital the pay is $13.00. Verify prices and coupons in the DG app before running.",
+   "activate": [
+    {
+     "app": "Ibotta \u00b7 Fetch \u00b7 Checkout 51",
+     "label": "No stacking rebate found in this week's sources for this basket \u2014 check the apps before you go; Ibotta offers must be added BEFORE you buy (they cannot be added after).",
+     "url": null
+    }
+   ]
   },
   {
    "also_posted_by": [],
@@ -4816,7 +5109,7 @@
    "valid_to": "2026-12-05",
    "scenario": {
     "name": "Saturday Dec 5 scenario",
-    "warning": "One store coupon per transaction — this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket. Do NOT clip the $5 off $25 digital on a $10 off $40 run — it fires first and blocks the $10."
+    "warning": "One store coupon per transaction \u2014 this basket uses the $10 off $40 on its own; the $5 off $25 does not stack on the same basket. Do NOT clip the $5 off $25 digital on a $10 off $40 run \u2014 it fires first and blocks the $10."
    },
    "rank": null,
    "kind": "scenario",
@@ -4943,7 +5236,232 @@
    "pay": 18.95,
    "net": 18.95,
    "verified": false,
-   "conditions": "Built from the reel transcript (Dec 3 rule); the same Persil/Purex promo and Irish Spring/Softsoap digitals appear in Brodie Saves' Saturday scenario. Narrated math: $76.45 − $12 Colgate instant savings − $11.50 DG store coupons = $52.95 (still over $40) − $10 off $40 − $24 manufacturer digitals = $18.95 before tax. Verify in the DG app before running."
+   "conditions": "Built from the reel transcript (Dec 3 rule); the same Persil/Purex promo and Irish Spring/Softsoap digitals appear in Brodie Saves' Saturday scenario. Narrated math: $76.45 \u2212 $12 Colgate instant savings \u2212 $11.50 DG store coupons = $52.95 (still over $40) \u2212 $10 off $40 \u2212 $24 manufacturer digitals = $18.95 before tax. Verify in the DG app before running.",
+   "activate": [
+    {
+     "app": "Ibotta \u00b7 Fetch \u00b7 Checkout 51",
+     "label": "No stacking rebate found in this week's sources for this basket \u2014 check the apps before you go; Ibotta offers must be added BEFORE you buy (they cannot be added after).",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "cvs-kcl-haul-964",
+   "store": "CVS",
+   "kind": "scenario",
+   "title": "KCL CVS haul \u2014 Icy Hot, Colgate, Gold Bond, Burt's Bees + cereal",
+   "scenario": {
+    "name": "KCL's $9.64 CVS haul (one trip)",
+    "warning": "One ring-up \u2014 nothing here rolls. The $19 ExtraBucks are for a future trip; the Ibotta and Fetch money comes back after you submit the receipt, so activate those offers before you buy."
+   },
+   "creator": "The Krazy Coupon Lady",
+   "creator_url": "https://thekrazycouponlady.com",
+   "source_url": "https://thekrazycouponlady.com/2026/12/01/cvs-shopping-haul-pay-just-9-64-for-49-62-worth-of-items",
+   "items": [
+    {
+     "name": "Icy Hot Roll-On",
+     "qty": 2,
+     "price_each": 10.49,
+     "search": "Icy Hot Roll-On"
+    },
+    {
+     "name": "Colgate Optic White Toothpaste",
+     "qty": 2,
+     "price_each": 4.99,
+     "search": "Colgate Optic White Toothpaste"
+    },
+    {
+     "name": "Honey Bunches of Oats Cereal",
+     "qty": 1,
+     "price_each": 4.89,
+     "search": "Honey Bunches of Oats Cereal"
+    },
+    {
+     "name": "Gold Bond Foot Cream",
+     "qty": 1,
+     "price_each": 6.79,
+     "search": "Gold Bond Foot Cream"
+    },
+    {
+     "name": "Burt's Bees Hydrating Sheet Mask",
+     "qty": 2,
+     "price_each": 3.49,
+     "search": "Burt's Bees Sheet Mask"
+    }
+   ],
+   "coupons": [
+    {
+     "id": "cvs-kcl-colgate-2",
+     "label": "$2 off 1",
+     "type": "store",
+     "detail": "Colgate Total (3.3 oz or 5.1 oz) or Optic White \u2014 CVS coupon, use 2",
+     "app": "CVS app",
+     "clip_url": "https://www.cvs.com/shop/",
+     "expiry": "Check the app for the expiry date.",
+     "clip_before": false
+    },
+    {
+     "id": "cvs-kcl-burts-1",
+     "label": "$1 off 1",
+     "type": "store",
+     "detail": "Any one Burt's Bees product \u2014 CVS coupon",
+     "app": "CVS app",
+     "clip_url": "https://www.cvs.com/shop/",
+     "expiry": "Check the app for the expiry date.",
+     "clip_before": false
+    }
+   ],
+   "shelf_total": 49.62,
+   "pay": 42.74,
+   "get_back": 33.1,
+   "get_back_label": "ExtraBucks + Ibotta/Fetch rebates",
+   "net": 9.64,
+   "valid_from": "2026-11-29",
+   "valid_to": "2026-12-05",
+   "verified": true,
+   "rank": null,
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "$5 back on Icy Hot",
+     "url": null
+    },
+    {
+     "app": "Ibotta",
+     "label": "$0.50 back on Honey Bunches of Oats",
+     "url": null
+    },
+    {
+     "app": "Fetch",
+     "label": "$6.60 back on Icy Hot",
+     "url": null
+    },
+    {
+     "app": "Fetch",
+     "label": "$2 back on Burt's Bees",
+     "url": null
+    }
+   ],
+   "conditions": "KCL's stated totals: $49.62 of product, $42.74 out of pocket, $19 back in ExtraBucks plus $14.10 in Ibotta/Fetch rebates = $9.64 final. Her per-item pays are rounded. The Icy Hot pays full shelf price ($20.98 for 2) \u2014 its deal is the $6 ExtraBucks plus $11.60 of rebates. Honey Bunches of Oats rings at the $1.99 sale price.",
+   "also_posted_by": [],
+   "dedupe_key": "cvs|kcl haul icy hot colgate gold bond burts bees",
+   "get_back_suffix": " \u2014 ExtraBucks for a future trip; rebates after you submit the receipt"
+  },
+  {
+   "id": "walgreens-colgate-total-mw-2",
+   "store": "Walgreens",
+   "title": "Colgate Total Mouthwash 1 L (buy 2)",
+   "creator": "Friday run",
+   "creator_url": null,
+   "source_url": "https://www.walgreens.com/Shop",
+   "items": [
+    {
+     "name": "Colgate Total Mouthwash 1 L",
+     "qty": 2,
+     "price_each": 5.0,
+     "search": "Colgate Total Mouthwash"
+    }
+   ],
+   "coupons": [
+    {
+     "id": "wags-colgate-total-2",
+     "label": "$2 off",
+     "type": "digital",
+     "detail": "Colgate Total mouthwash digital \u2014 clip in the Walgreens app",
+     "app": "Walgreens app",
+     "clip_url": "https://www.walgreens.com/search/results.jsp?Ntt=Colgate",
+     "expiry": "Check the app for the expiry date.",
+     "clip_before": false
+    }
+   ],
+   "shelf_total": 10.0,
+   "pay": 8.0,
+   "get_back": 5.0,
+   "get_back_label": "Register Rewards",
+   "net": 3.0,
+   "valid_from": "2026-11-29",
+   "valid_to": "2026-12-05",
+   "verified": true,
+   "rank": null,
+   "conditions": "Verified on the Walgreens deals page (walgreens.com crawl, Dec 4). The Register Rewards print for your next trip. Not the 16 oz Optic White mouthwash deal \u2014 that one is blog-sourced and unverified.",
+   "also_posted_by": [],
+   "dedupe_key": "walgreens|colgate total mouthwash 1l x2"
+  },
+  {
+   "id": "cvs-preview-softsoap-irish-2",
+   "store": "CVS",
+   "title": "Softsoap or Irish Spring body wash (buy 2) \u2014 starts Sun Dec 6",
+   "creator": "Friday run",
+   "creator_url": null,
+   "source_url": null,
+   "items": [
+    {
+     "name": "Softsoap or Irish Spring Body Wash",
+     "qty": 2,
+     "price_each": 5.0,
+     "search": "Softsoap Body Wash"
+    }
+   ],
+   "coupons": [
+    {
+     "id": "cvs-softsoap-350-2",
+     "label": "$3.50 off 2 Softsoap",
+     "type": "manufacturer",
+     "clip_before": false
+    }
+   ],
+   "shelf_total": 10.0,
+   "pay": 6.5,
+   "get_back": 3.0,
+   "get_back_label": "ExtraBucks",
+   "net": 3.5,
+   "valid_from": "2026-12-06",
+   "valid_to": "2026-12-12",
+   "verified": false,
+   "rank": null,
+   "conditions": "Next-week preview from the CVS ad scan (Dec 6\u201312) \u2014 same promo as this week's Torok deal (2 for $10, $3.50 off 2 digital, $3 ExtraBucks when you buy 2). UNVERIFIED until the Dec 6 ad is live.",
+   "also_posted_by": [],
+   "dedupe_key": "cvs|softsoap or irish spring body wash|2026-12-06"
+  },
+  {
+   "id": "cvs-preview-gain-liquid",
+   "store": "CVS",
+   "title": "Gain Liquid Detergent 60\u201381 oz \u2014 starts Sun Dec 6",
+   "creator": "Friday run",
+   "creator_url": null,
+   "source_url": null,
+   "items": [
+    {
+     "name": "Gain Liquid Detergent",
+     "qty": 1,
+     "price_each": 9.99,
+     "search": "Gain Liquid Detergent"
+    }
+   ],
+   "coupons": [
+    {
+     "id": "cvs-preview-gain-5",
+     "label": "$5 off 1",
+     "type": "digital",
+     "detail": "Gain liquid detergent 60\u201381 oz digital \u2014 CVS app (next-week preview)",
+     "app": "CVS app",
+     "clip_url": "https://www.cvs.com/shop/",
+     "expiry": "Check the app for the expiry date.",
+     "clip_before": false
+    }
+   ],
+   "shelf_total": 9.99,
+   "pay": 4.99,
+   "get_back": null,
+   "get_back_label": null,
+   "net": 4.99,
+   "valid_from": "2026-12-06",
+   "valid_to": "2026-12-12",
+   "verified": false,
+   "rank": null,
+   "conditions": "Next-week preview from the CVS ad scan (Dec 6\u201312). UNVERIFIED until the Dec 6 ad is live.",
+   "also_posted_by": [],
+   "dedupe_key": "cvs|gain liquid detergent|2026-12-06"
   }
  ]
 }
