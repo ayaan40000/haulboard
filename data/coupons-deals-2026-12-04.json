@@ -47,37 +47,73 @@
      "qty": 1,
      "name": "Gain Scent Beads 12.2 oz",
      "price_each": 9.99,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other P&G laundry item (similar price)",
+       "price_each": null,
+       "note": "Part of the P&G laundry basket whose $30.46 shelf total earns the $10 ExtraBucks — keep the basket at $30 or more. (DERIVED from this week's CVS spend-$30 P&G offer; the poster's coupon total is a combined $10.)",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Gain Flings",
      "price_each": 9.99,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other P&G laundry item (similar price)",
+       "price_each": null,
+       "note": "Part of the P&G laundry basket whose $30.46 shelf total earns the $10 ExtraBucks — keep the basket at $30 or more. (DERIVED from this week's CVS spend-$30 P&G offer; the poster's coupon total is a combined $10.)",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Tide Pods",
      "price_each": 5.49,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other P&G laundry item (similar price)",
+       "price_each": null,
+       "note": "Part of the P&G laundry basket whose $30.46 shelf total earns the $10 ExtraBucks — keep the basket at $30 or more. (DERIVED from this week's CVS spend-$30 P&G offer; the poster's coupon total is a combined $10.)",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Dawn Platinum",
      "price_each": 4.99,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other P&G laundry item (similar price)",
+       "price_each": null,
+       "note": "Part of the P&G laundry basket whose $30.46 shelf total earns the $10 ExtraBucks — keep the basket at $30 or more. (DERIVED from this week's CVS spend-$30 P&G offer; the poster's coupon total is a combined $10.)",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 3,
      "name": "Old Spice Deodorant",
      "price_each": 5.49,
-     "upc": null
+     "upc": null,
+     "subs": [],
+     "no_swap_reason": "The $6-off-3 coupon names Old Spice deodorant and needs all 3 — another brand or fewer sticks won't trigger it, and the BOGO-half-off is on Old Spice too."
     },
     {
      "name": "Downy Unstopables Trial Size",
      "qty": 1,
      "price_each": 7.79,
-     "search": "Downy Unstopables"
+     "search": "Downy Unstopables",
+     "subs": [],
+     "no_swap_reason": "The $2.50 digital names Downy Unstopables, and the roll math is built on the trial size's $7.79 price — a different size changes what the rolled-in $3 ExtraBucks covers."
     }
    ],
    "coupons": [
@@ -119,25 +155,57 @@
        "qty": 1,
        "name": "Gain Scent Beads 12.2 oz",
        "price_each": 9.99,
-       "upc": null
+       "upc": null,
+       "subs": [
+        {
+         "name": "Any other P&G laundry item (similar price)",
+         "price_each": null,
+         "note": "Part of the P&G laundry basket whose $30.46 shelf total earns the $10 ExtraBucks — keep the basket at $30 or more. (DERIVED from this week's CVS spend-$30 P&G offer; the poster's coupon total is a combined $10.)",
+         "delta": null
+        }
+       ]
       },
       {
        "qty": 1,
        "name": "Gain Flings",
        "price_each": 9.99,
-       "upc": null
+       "upc": null,
+       "subs": [
+        {
+         "name": "Any other P&G laundry item (similar price)",
+         "price_each": null,
+         "note": "Part of the P&G laundry basket whose $30.46 shelf total earns the $10 ExtraBucks — keep the basket at $30 or more. (DERIVED from this week's CVS spend-$30 P&G offer; the poster's coupon total is a combined $10.)",
+         "delta": null
+        }
+       ]
       },
       {
        "qty": 1,
        "name": "Tide Pods",
        "price_each": 5.49,
-       "upc": null
+       "upc": null,
+       "subs": [
+        {
+         "name": "Any other P&G laundry item (similar price)",
+         "price_each": null,
+         "note": "Part of the P&G laundry basket whose $30.46 shelf total earns the $10 ExtraBucks — keep the basket at $30 or more. (DERIVED from this week's CVS spend-$30 P&G offer; the poster's coupon total is a combined $10.)",
+         "delta": null
+        }
+       ]
       },
       {
        "qty": 1,
        "name": "Dawn Platinum",
        "price_each": 4.99,
-       "upc": null
+       "upc": null,
+       "subs": [
+        {
+         "name": "Any other P&G laundry item (similar price)",
+         "price_each": null,
+         "note": "Part of the P&G laundry basket whose $30.46 shelf total earns the $10 ExtraBucks — keep the basket at $30 or more. (DERIVED from this week's CVS spend-$30 P&G offer; the poster's coupon total is a combined $10.)",
+         "delta": null
+        }
+       ]
       }
      ],
      "coupons": [
@@ -163,7 +231,9 @@
        "qty": 3,
        "name": "Old Spice Deodorant",
        "price_each": 5.49,
-       "upc": null
+       "upc": null,
+       "subs": [],
+       "no_swap_reason": "The $6-off-3 coupon names Old Spice deodorant and needs all 3 — another brand or fewer sticks won't trigger it, and the BOGO-half-off is on Old Spice too."
       }
      ],
      "coupons": [
@@ -196,7 +266,9 @@
        "name": "Downy Unstopables Trial Size",
        "qty": 1,
        "price_each": 7.79,
-       "search": "Downy Unstopables"
+       "search": "Downy Unstopables",
+       "subs": [],
+       "no_swap_reason": "The $2.50 digital names Downy Unstopables, and the roll math is built on the trial size's $7.79 price — a different size changes what the rolled-in $3 ExtraBucks covers."
       }
      ],
      "coupons": [
@@ -1072,37 +1144,85 @@
      "qty": null,
      "name": "Softsoap Body Wash",
      "price_each": null,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any similar-price item",
+       "price_each": null,
+       "note": "This basket's only coupon is the $10 off $40 — the item is here for the basket total. Any similar-price swap keeps it working; keep the basket at $40 or more.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": null,
      "name": "Colgate Optic White Toothpaste",
      "price_each": null,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any similar-price item",
+       "price_each": null,
+       "note": "This basket's only coupon is the $10 off $40 — the item is here for the basket total. Any similar-price swap keeps it working; keep the basket at $40 or more.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": null,
      "name": "Colgate MaxFresh Toothpaste",
      "price_each": null,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any similar-price item",
+       "price_each": null,
+       "note": "This basket's only coupon is the $10 off $40 — the item is here for the basket total. Any similar-price swap keeps it working; keep the basket at $40 or more.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": null,
      "name": "First Response Pregnancy Test",
      "price_each": null,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any similar-price item",
+       "price_each": null,
+       "note": "This basket's only coupon is the $10 off $40 — the item is here for the basket total. Any similar-price swap keeps it working; keep the basket at $40 or more.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": null,
      "name": "Benadryl Allergy",
      "price_each": null,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any similar-price item",
+       "price_each": null,
+       "note": "This basket's only coupon is the $10 off $40 — the item is here for the basket total. Any similar-price swap keeps it working; keep the basket at $40 or more.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": null,
      "name": "Febreze",
      "price_each": null,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any similar-price item",
+       "price_each": null,
+       "note": "This basket's only coupon is the $10 off $40 — the item is here for the basket total. Any similar-price swap keeps it working; keep the basket at $40 or more.",
+       "delta": null
+      }
+     ]
     }
    ],
    "coupons": [
@@ -1939,43 +2059,99 @@
      "qty": 2,
      "name": "Febreze Bathroom",
      "price_each": 3.5,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Febreze air-care item (similar price)",
+       "price_each": null,
+       "note": "The $2.50 Febreze coupon is on the Febreze brand; keep the price similar so the $40 basket total holds.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "First Response pregnancy test",
      "price_each": 7.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other First Response test (similar price)",
+       "price_each": null,
+       "note": "The $5 coupon is on the First Response brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 3,
      "name": "Oral-B toothbrush",
      "price_each": 3.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Oral-B or Crest items (similar price)",
+       "price_each": null,
+       "note": "The $5 coupon needs any 3 Crest/Oral-B items — keep 3 in the basket.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Colgate MaxFresh toothpaste",
      "price_each": 3.25,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Colgate toothpaste (similar price)",
+       "price_each": null,
+       "note": "The $2 Colgate toothpaste coupon still attaches, and it still counts toward the $3-off-$9 Colgate/Softsoap/Irish Spring instant savings (keep that group at $9 or more for every $3 back).",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Neutrogena Collagen Bank moisturizer",
      "price_each": 7.5,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Neutrogena item (similar price)",
+       "price_each": null,
+       "note": "The $5 coupon is on the Neutrogena brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Colgate Total mouthwash",
      "price_each": 5.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Colgate item (similar price)",
+       "price_each": null,
+       "note": "It counts toward the $3-off-$9 Colgate/Softsoap/Irish Spring instant savings and the $2-off-Colgate-products coupon — keep the group at $9 or more per $3 back.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Colgate Kids battery toothbrush",
      "price_each": 6.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Colgate item (similar price)",
+       "price_each": null,
+       "note": "It keeps the $3-off-$9 Colgate group whole, but the $3 Colgate Kids coupon names kids' toothbrushes and won't fire on a non-kids swap — expect to pay $3 more (DERIVED).",
+       "delta": 3.0
+      }
+     ]
     }
    ],
    "coupons": [
@@ -2076,49 +2252,113 @@
      "qty": 1,
      "name": "Colgate MaxFresh toothpaste",
      "price_each": 3.25,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Colgate toothpaste (similar price)",
+       "price_each": null,
+       "note": "The $2 Colgate toothpaste coupon still attaches, and it still counts toward the $3-off-$9 Colgate/Softsoap/Irish Spring instant savings (keep that group at $9 or more for every $3 back).",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Colgate Kids battery toothbrush",
      "price_each": 6.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Colgate item (similar price)",
+       "price_each": null,
+       "note": "It keeps the $3-off-$9 Colgate group whole, but the $3 Colgate Kids coupon names kids' toothbrushes and won't fire on a non-kids swap — expect to pay $3 more (DERIVED).",
+       "delta": 3.0
+      }
+     ]
     },
     {
      "qty": 3,
      "name": "Oral-B toothbrush",
      "price_each": 3.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Oral-B or Crest items (similar price)",
+       "price_each": null,
+       "note": "The $5 coupon needs any 3 Crest/Oral-B items — keep 3 in the basket.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Neutrogena Collagen Bank moisturizer",
      "price_each": 7.5,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Neutrogena item (similar price)",
+       "price_each": null,
+       "note": "The $5 coupon is on the Neutrogena brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Ajax Ultra dish liquid",
      "price_each": 4.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Ajax dish liquid (similar price)",
+       "price_each": null,
+       "note": "The $1 coupon is on the Ajax brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "First Response pregnancy test",
      "price_each": 7.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other First Response test (similar price)",
+       "price_each": null,
+       "note": "The $5 coupon is on the First Response brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Febreze Bathroom",
      "price_each": 3.5,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Febreze air-care item (similar price)",
+       "price_each": null,
+       "note": "The $2.50 Febreze coupon is on the Febreze brand; keep the price similar so the $40 basket total holds.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Mucinex",
      "price_each": 4.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Mucinex item (similar price)",
+       "price_each": null,
+       "note": "The $2 coupon is on the Mucinex brand.",
+       "delta": null
+      }
+     ]
     }
    ],
    "coupons": [
@@ -2219,49 +2459,113 @@
      "qty": 2,
      "name": "Softsoap body wash",
      "price_each": 5.5,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Softsoap body wash (similar price)",
+       "price_each": null,
+       "note": "The $3.50 Softsoap coupon still attaches, and it still counts toward the $3-off-$9 Colgate/Softsoap/Irish Spring instant savings — this basket stacks it 3 times, so keep the group at $27 or more.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Neutrogena Collagen Bank moisturizer",
      "price_each": 7.5,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Neutrogena item (similar price)",
+       "price_each": null,
+       "note": "The $5 coupon is on the Neutrogena brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 2,
      "name": "Dove hair care",
      "price_each": 5.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any 2 Dove hair care items (similar price)",
+       "price_each": null,
+       "note": "The $4 coupon needs any 2 Dove hair care items.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Colgate MaxFresh toothpaste",
      "price_each": 4.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Colgate toothpaste (similar price)",
+       "price_each": null,
+       "note": "The Colgate toothpaste coupons still attach, and it still counts toward the $3-off-$9 Colgate/Softsoap/Irish Spring instant savings (stacked 3 times here — keep the group at $27 or more).",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 2,
      "name": "Colgate Optic White toothpaste",
      "price_each": 6.35,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Colgate Optic White toothpaste (similar price)",
+       "price_each": null,
+       "note": "The $4-off-2 coupon names Colgate Optic White toothpaste; it also counts toward the $3-off-$9 Colgate/Softsoap/Irish Spring instant savings (keep the group at $27 or more in this basket).",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Colgate toothbrush",
      "price_each": 6.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Colgate toothbrush (similar price)",
+       "price_each": null,
+       "note": "The $2 Colgate toothbrush coupon still attaches, and it counts toward the $3-off-$9 Colgate/Softsoap/Irish Spring instant savings (keep the group at $27 or more in this basket).",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Colgate manual toothbrush",
      "price_each": 6.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Colgate toothbrush (similar price)",
+       "price_each": null,
+       "note": "The $2 Colgate toothbrush coupon still attaches, and it counts toward the $3-off-$9 Colgate/Softsoap/Irish Spring instant savings (keep the group at $27 or more in this basket).",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "First Response pregnancy test",
      "price_each": 7.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other First Response test (similar price)",
+       "price_each": null,
+       "note": "The $5 coupon is on the First Response brand.",
+       "delta": null
+      }
+     ]
     }
    ],
    "coupons": [
@@ -2370,37 +2674,79 @@
      "qty": 1,
      "name": "Tylenol",
      "price_each": 4.75,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Tylenol product (similar price)",
+       "price_each": null,
+       "note": "The $3.50 coupon is on the Tylenol brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Tylenol Precise",
      "price_each": 7.0,
-     "upc": null
+     "upc": null,
+     "subs": [],
+     "no_swap_reason": "The $2 coupon names Tylenol Precise — a different pain reliever won't trigger it."
     },
     {
      "qty": 1,
      "name": "Imodium",
      "price_each": 7.75,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Imodium product (similar price)",
+       "price_each": null,
+       "note": "The $3 coupon is on the Imodium brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Simply Saline",
      "price_each": 9.25,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Simply Saline product (similar price)",
+       "price_each": null,
+       "note": "The $2 coupon is on the Simply Saline brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Dulcolax",
      "price_each": 10.25,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Dulcolax product (similar price)",
+       "price_each": null,
+       "note": "The $4 coupon is on the Dulcolax brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Mucinex",
      "price_each": 4.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Mucinex item (similar price)",
+       "price_each": null,
+       "note": "The $2 coupon is on the Mucinex brand.",
+       "delta": null
+      }
+     ]
     }
    ],
    "coupons": [
@@ -2483,31 +2829,65 @@
      "qty": 1,
      "name": "Oral-B Scope",
      "price_each": 3.35,
-     "upc": null
+     "upc": null,
+     "subs": [],
+     "no_swap_reason": "The $1 coupon names Oral-B Scope — and Scope is not part of the $3-off-$9 Colgate/Softsoap/Irish Spring group, so no swap keeps it working."
     },
     {
      "qty": 1,
      "name": "Old Spice",
      "price_each": 7.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Old Spice item (similar price)",
+       "price_each": null,
+       "note": "The $3 coupon is on the Old Spice brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 3,
      "name": "Oral-B toothbrush",
      "price_each": 3.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Oral-B or Crest items (similar price)",
+       "price_each": null,
+       "note": "The $5 coupon needs any 3 Crest/Oral-B items — keep 3 in the basket.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 2,
      "name": "Irish Spring body wash",
      "price_each": 5.35,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Irish Spring item (similar price)",
+       "price_each": null,
+       "note": "The $3.50 Irish Spring coupon still attaches, and it still counts toward the $3-off-$9 Colgate/Softsoap/Irish Spring instant savings (keep that group at $9 or more for every $3 back).",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 2,
      "name": "Head & Shoulders Men shampoo",
      "price_each": 7.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any 2 Head & Shoulders items (similar price)",
+       "price_each": null,
+       "note": "The $5 coupon needs any 2 Head & Shoulders items.",
+       "delta": null
+      }
+     ]
     }
    ],
    "coupons": [
@@ -2625,25 +3005,51 @@
      "qty": 1,
      "name": "Charmin Ultra Strong",
      "price_each": 9.95,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Charmin pack (similar price)",
+       "price_each": null,
+       "note": "The $1 coupon is on the Charmin brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Bounty paper towels",
      "price_each": 10.5,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Bounty pack (similar price)",
+       "price_each": null,
+       "note": "The $1 coupon is on the Bounty brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 2,
      "name": "Softsoap body wash",
      "price_each": 5.5,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Softsoap body wash (similar price)",
+       "price_each": null,
+       "note": "The $3.50 Softsoap coupon still attaches.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Febreze Small Spaces",
      "price_each": 3.5,
-     "upc": null
+     "upc": null,
+     "subs": [],
+     "no_swap_reason": "The $2.50 coupon names Febreze Small Spaces — a different Febreze product won't trigger it."
     }
    ],
    "coupons": [
@@ -2714,19 +3120,43 @@
      "qty": 4,
      "name": "Charmin Essentials",
      "price_each": 5.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any similar-price paper goods",
+       "price_each": null,
+       "note": "No coupon names this item — it is here for the basket total. Any similar-price swap keeps it working; keep the basket at $30 or more for the $10 off $30 (pad to $40 on your $10-off-$40 account).",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Bounty Essentials",
      "price_each": 7.95,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any similar-price paper goods",
+       "price_each": null,
+       "note": "No coupon names this item — it is here for the basket total. Any similar-price swap keeps it working; keep the basket at $30 or more for the $10 off $30 (pad to $40 on your $10-off-$40 account).",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Bounty Essentials 2 pk",
      "price_each": 3.5,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any similar-price paper goods",
+       "price_each": null,
+       "note": "No coupon names this item — it is here for the basket total. Any similar-price swap keeps it working; keep the basket at $30 or more for the $10 off $30 (pad to $40 on your $10-off-$40 account).",
+       "delta": null
+      }
+     ]
     }
    ],
    "coupons": [
@@ -2773,37 +3203,79 @@
      "qty": 1,
      "name": "Sparkle 6 Double paper towels",
      "price_each": 8.45,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Sparkle pack (similar price)",
+       "price_each": null,
+       "note": "The $1.50 coupon is on the Sparkle brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Angel Soft 8=32 toilet paper",
      "price_each": 6.5,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Angel Soft pack (similar price)",
+       "price_each": null,
+       "note": "The $1 coupon is on the Angel Soft brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Arm & Hammer",
      "price_each": 5.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Arm & Hammer product (similar price)",
+       "price_each": null,
+       "note": "The $0.75 coupon is on the Arm & Hammer brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Ajax",
      "price_each": 4.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Ajax product (similar price)",
+       "price_each": null,
+       "note": "The $1 coupon is on the Ajax brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Fabuloso Spray",
      "price_each": 4.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any similar-price item",
+       "price_each": null,
+       "note": "No coupon names this item — any similar-price swap keeps the basket total working (keep the basket at $30 or more for the $10 off $30; pad to $40 on your account).",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Tylenol Patch",
      "price_each": 5.0,
-     "upc": null
+     "upc": null,
+     "subs": [],
+     "no_swap_reason": "The $3.50 coupon names Tylenol Precise — a different pain product won't trigger it."
     }
    ],
    "coupons": [
@@ -2886,19 +3358,37 @@
      "qty": 2,
      "name": "Brawny 6 Double paper towels",
      "price_each": 11.75,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Brawny pack (similar price)",
+       "price_each": null,
+       "note": "The $2 coupon is on the Brawny brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Arm & Hammer",
      "price_each": 5.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Arm & Hammer product (similar price)",
+       "price_each": null,
+       "note": "The $0.75 coupon is on the Arm & Hammer brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Febreze Small Spaces",
      "price_each": 3.5,
-     "upc": null
+     "upc": null,
+     "subs": [],
+     "no_swap_reason": "The $2.50 coupon names Febreze Small Spaces — a different Febreze product won't trigger it."
     }
    ],
    "coupons": [
@@ -2963,25 +3453,51 @@
      "qty": 1,
      "name": "Airwick Essential Mist",
      "price_each": 13.0,
-     "upc": null
+     "upc": null,
+     "subs": [],
+     "no_swap_reason": "The $6 coupon names the Air Wick Essential Mist — a different diffuser won't trigger it."
     },
     {
      "qty": 1,
      "name": "Airwick Essential Oils, 4 refills",
      "price_each": 10.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Air Wick refill pack (similar price)",
+       "price_each": null,
+       "note": "The $4 coupon is on Air Wick refills.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Airwick Warmer",
      "price_each": 4.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Air Wick plug-in warmer (similar price)",
+       "price_each": null,
+       "note": "The $3 coupon is on Air Wick warmers.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Febreze Bathroom",
      "price_each": 3.5,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Febreze air-care item (similar price)",
+       "price_each": null,
+       "note": "The $2.50 Febreze coupon is on the Febreze brand.",
+       "delta": null
+      }
+     ]
     }
    ],
    "coupons": [
@@ -3052,25 +3568,57 @@
      "qty": 3,
      "name": "Garnier Fructis",
      "price_each": 4.5,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any 3 Garnier Fructis items (similar price)",
+       "price_each": null,
+       "note": "The $5 coupon needs any 3 Garnier Fructis items.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 3,
      "name": "Oral-B toothbrush",
      "price_each": 3.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Oral-B or Crest items (similar price)",
+       "price_each": null,
+       "note": "The $5 coupon needs any 3 Crest/Oral-B items — keep 3 in the basket.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Finish dishwasher tabs",
      "price_each": 5.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Finish dish tabs (similar price)",
+       "price_each": null,
+       "note": "The $2 coupon is on the Finish brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 2,
      "name": "Head & Shoulders",
      "price_each": 7.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any 2 Head & Shoulders items (similar price)",
+       "price_each": null,
+       "note": "The $5 coupon needs any 2 Head & Shoulders items.",
+       "delta": null
+      }
+     ]
     }
    ],
    "coupons": [
@@ -3142,37 +3690,73 @@
      "qty": 1,
      "name": "Neutrogena acne patches",
      "price_each": 7.5,
-     "upc": null
+     "upc": null,
+     "subs": [],
+     "no_swap_reason": "The $3.50 coupon names Neutrogena acne patches — a different product won't trigger it."
     },
     {
      "qty": 1,
      "name": "Neutrogena facial wipes",
      "price_each": 6.0,
-     "upc": null
+     "upc": null,
+     "subs": [],
+     "no_swap_reason": "The $2 coupon names Neutrogena facial wipes — a different product won't trigger it."
     },
     {
      "qty": 1,
      "name": "Clean & Clear facial wash",
      "price_each": 6.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Clean & Clear product (similar price)",
+       "price_each": null,
+       "note": "The $2 coupon is on the Clean & Clear brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Eucerin lotion",
      "price_each": 6.5,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Eucerin product (similar price)",
+       "price_each": null,
+       "note": "The $2 coupon is on the Eucerin brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 2,
      "name": "Vaseline lotion",
      "price_each": 4.5,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any 2 Vaseline lotions (similar price)",
+       "price_each": null,
+       "note": "The $4 coupon needs any 2 Vaseline lotions (select accounts — check the app).",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Energizer AA/AAA 4-pack",
      "price_each": 5.5,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Energizer pack (similar price)",
+       "price_each": null,
+       "note": "The $3 coupon is on the Energizer brand.",
+       "delta": null
+      }
+     ]
     }
    ],
    "coupons": [
@@ -3256,55 +3840,139 @@
      "qty": 1,
      "name": "Purex detergent",
      "price_each": 13.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Purex detergent (similar price)",
+       "price_each": null,
+       "note": "The $4 Purex coupon is on the brand, and the swap still counts toward the $5-off-$20 laundry total — keep the laundry items at $20 or more.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 2,
      "name": "Snuggle",
      "price_each": 3.75,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Snuggle (similar price)",
+       "price_each": null,
+       "note": "The $1.25 Snuggle coupon is on the brand, and it still counts toward the $5-off-$20 laundry total (keep laundry at $20 or more).",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Colgate adult battery toothbrush",
      "price_each": 7.35,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Colgate Total Foaming Clean Medium toothbrush",
+       "price_each": 5.0,
+       "delta": 1.65,
+       "note": "The $4 battery-only digital won't fire on a manual brush, but this one is $2.35 cheaper and still counts toward the $3-off-$9 Colgate group and the $40 basket total (DERIVED). Swap, don't drop — dropping the brush entirely costs about $7: the lost digital plus one lost $3 instant-savings group."
+      },
+      {
+       "name": "Colgate Optic White Soft toothbrush",
+       "price_each": 6.0,
+       "delta": 2.65,
+       "note": "The $4 battery-only digital won't fire on a manual brush; this one is $1.35 cheaper and still counts toward the $3-off-$9 Colgate group and the $40 basket total (DERIVED)."
+      },
+      {
+       "name": "Colgate 360 Deep Clean Toothbrush, 2-pack",
+       "price_each": 6.0,
+       "delta": 2.65,
+       "note": "Same swap math as the Optic White Soft (DERIVED) — the $4 battery digital won't fire, and it still counts toward the $3-off-$9 Colgate group."
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Oral-B toothbrush",
      "price_each": 3.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Oral-B toothbrush (similar price)",
+       "price_each": null,
+       "note": "The $1 coupon is on Oral-B toothbrushes.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 2,
      "name": "Colgate toothpaste",
      "price_each": 6.35,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Colgate toothpaste (similar price)",
+       "price_each": null,
+       "note": "The $4-off-2 Colgate toothpaste coupon, the buy-2-get-1 count and the $3-off-$9 group all still work — this basket stacks the group 5 times, so keep the Colgate/Softsoap/Irish Spring total at $45 or more.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Colgate toothbrush",
      "price_each": 6.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Colgate toothbrush (similar price)",
+       "price_each": null,
+       "note": "The $2 Colgate toothbrush coupon still attaches, and it counts toward the buy-2-get-1 and the $3-off-$9 group (keep the group at $45 or more in this basket).",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Colgate toothpaste",
      "price_each": 4.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Colgate toothpaste (similar price)",
+       "price_each": null,
+       "note": "The $4-off-2 Colgate toothpaste coupon, the buy-2-get-1 count and the $3-off-$9 group all still work — keep the Colgate/Softsoap/Irish Spring total at $45 or more in this basket.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 2,
      "name": "Softsoap body wash",
      "price_each": 5.5,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Softsoap body wash (similar price)",
+       "price_each": null,
+       "note": "The $3.50 Softsoap coupon still attaches, and it still counts toward the $3-off-$9 group (keep the group at $45 or more in this basket).",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 2,
      "name": "Irish Spring body wash",
      "price_each": 5.35,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Irish Spring body wash (similar price)",
+       "price_each": null,
+       "note": "The $3.50 Irish Spring coupon still attaches, and it still counts toward the $3-off-$9 group (keep the group at $45 or more in this basket).",
+       "delta": null
+      }
+     ]
     }
    ],
    "coupons": [
@@ -3426,43 +4094,99 @@
      "qty": 2,
      "name": "Irish Spring Bar Soap 8 pk",
      "price_each": null,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Irish Spring item (similar price)",
+       "price_each": null,
+       "note": "The $3.50 Irish Spring coupon is on the brand, and it counts toward the $3-off-$9 Colgate/Softsoap/Irish Spring instant savings (keep the group at $9 or more per $3 back).",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 2,
      "name": "Softsoap Body Wash",
      "price_each": null,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Softsoap item (similar price)",
+       "price_each": null,
+       "note": "The $3.50 Softsoap coupon is on the brand, and it counts toward the $3-off-$9 Colgate/Softsoap/Irish Spring instant savings (keep the group at $9 or more per $3 back).",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Colgate Optic White Stain Fighter toothpaste",
      "price_each": null,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Colgate toothpaste (similar price)",
+       "price_each": null,
+       "note": "The $2 Colgate coupon still attaches, and it counts toward the $3-off-$9 Colgate/Softsoap/Irish Spring instant savings (keep the group at $9 or more per $3 back).",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 3,
      "name": "Mountain Dew 20 oz",
      "price_each": null,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Mountain Dew (similar price)",
+       "price_each": null,
+       "note": "The $1 coupon is on the Mountain Dew brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Energizer AAA Batteries 4 pk",
      "price_each": null,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Energizer pack (similar price)",
+       "price_each": null,
+       "note": "The $3 coupon is on the Energizer brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Sparkle 6 double rolls",
      "price_each": null,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Sparkle pack (similar price)",
+       "price_each": null,
+       "note": "The $1.50 coupon is on the Sparkle brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Snuggle Blue Sparkle 27.2 oz",
      "price_each": null,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Snuggle (similar price)",
+       "price_each": null,
+       "note": "The $1.50 coupon is on the Snuggle brand.",
+       "delta": null
+      }
+     ]
     }
    ],
    "coupons": [
@@ -3557,37 +4281,79 @@
      "qty": 2,
      "name": "Softsoap Body Wash 20 oz",
      "price_each": null,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Softsoap body wash (similar price)",
+       "price_each": null,
+       "note": "The $3.50 Softsoap coupon still attaches, and it still counts toward the $3-off-$9 Colgate/Softsoap/Irish Spring instant savings — stacked 3 times here, so keep the group at $9 or more per $3 back.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 2,
      "name": "Colgate Optic White Sensitivity toothpaste",
      "price_each": null,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Colgate Optic White toothpaste (similar price)",
+       "price_each": null,
+       "note": "The $4-off-2 coupon names Colgate Optic White toothpaste; the buy-2-get-1 count and the $3-off-$9 group also still work.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Colgate Optic White toothbrush",
      "price_each": null,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Colgate toothbrush (similar price)",
+       "price_each": null,
+       "note": "It counts toward the buy-2-get-1 and the $3-off-$9 group, and the $2-off-Colgate-products coupons are on Colgate products generally.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Colgate MaxFresh Charcoal toothpaste",
      "price_each": null,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Colgate toothpaste (similar price)",
+       "price_each": null,
+       "note": "It counts toward the buy-2-get-1 and the $3-off-$9 Colgate/Softsoap/Irish Spring instant savings (keep the group at $9 or more per $3 back).",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Colgate Bluey battery toothbrush",
      "price_each": null,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Colgate item (similar price)",
+       "price_each": null,
+       "note": "It keeps the buy-2-get-1 count and the $3-off-$9 group, but the $3 Colgate Kids coupon names kids' toothbrushes and won't fire on a non-kids swap — expect to pay $3 more (DERIVED).",
+       "delta": 3.0
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Febreze Small Spaces",
      "price_each": null,
-     "upc": null
+     "upc": null,
+     "subs": [],
+     "no_swap_reason": "The $2.50 coupon names Febreze Small Spaces — a different Febreze product won't trigger it."
     }
    ],
    "coupons": [
@@ -3682,19 +4448,43 @@
      "qty": 1,
      "name": "Sparkle Paper Towels 6 Double Rolls",
      "price_each": null,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Sparkle pack (similar price)",
+       "price_each": null,
+       "note": "The $1.50 coupon is on the Sparkle brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Brawny Paper Towels 6 Double Rolls",
      "price_each": null,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Brawny pack (similar price)",
+       "price_each": null,
+       "note": "The $2 coupon is on the Brawny brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Energizer MAX AA Batteries 4 ct",
      "price_each": null,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Energizer pack (similar price)",
+       "price_each": null,
+       "note": "The $3 coupon is on the Energizer brand.",
+       "delta": null
+      }
+     ]
     }
    ],
    "coupons": [
@@ -3759,19 +4549,43 @@
      "qty": 2,
      "name": "Softsoap Body Wash 20 oz",
      "price_each": null,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Softsoap body wash (similar price)",
+       "price_each": null,
+       "note": "The $3.50 Softsoap coupon still attaches, and Softsoap counts toward the $6 Colgate-Palmolive instant savings.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 2,
      "name": "Irish Spring Body Wash 20 oz",
      "price_each": null,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Irish Spring body wash (similar price)",
+       "price_each": null,
+       "note": "The $3.50 Irish Spring coupon still attaches, and Irish Spring counts toward the $6 Colgate-Palmolive instant savings.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Purex Laundry Detergent",
      "price_each": null,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Purex detergent (similar price)",
+       "price_each": null,
+       "note": "The $2 Purex digital is on the brand.",
+       "delta": null
+      }
+     ]
     }
    ],
    "coupons": [
@@ -3842,31 +4656,71 @@
      "qty": 1,
      "name": "Nivea Cocoa Butter Body Cream 15.5 oz",
      "price_each": null,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Nivea body cream (similar price)",
+       "price_each": null,
+       "note": "The $2 coupon names Nivea body cream.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Vaseline Almond Smooth Lotion 10 oz",
      "price_each": null,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any 2 Vaseline lotions (similar price)",
+       "price_each": null,
+       "note": "The $4 coupon needs any 2 Vaseline lotions (select accounts — check the app).",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Vaseline Advanced Repair Lotion 10 oz",
      "price_each": null,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any 2 Vaseline lotions (similar price)",
+       "price_each": null,
+       "note": "The $4 coupon needs any 2 Vaseline lotions (select accounts — check the app).",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Dove Bond Strength Shampoo 12 oz",
      "price_each": null,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any 2 Dove hair care items (similar price)",
+       "price_each": null,
+       "note": "The $4 coupon needs any 2 Dove hair care items — shampoo and conditioner can stand in for each other.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Dove Bond Strength Conditioner 12 oz",
      "price_each": null,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any 2 Dove hair care items (similar price)",
+       "price_each": null,
+       "note": "The $4 coupon needs any 2 Dove hair care items — shampoo and conditioner can stand in for each other.",
+       "delta": null
+      }
+     ]
     }
    ],
    "coupons": [
@@ -4561,13 +5415,29 @@
      "qty": 4,
      "name": "Listerine Cool Mint",
      "price_each": 7.49,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Listerine (similar price)",
+       "price_each": null,
+       "note": "The BOGO-half-off is on Listerine, and the poster math includes a $10 Register Reward for spending $20 on Listerine — keep the Listerine total at $20 or more.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 2,
      "name": "Colgate Sensitive toothpaste",
      "price_each": 5.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Colgate toothpaste (similar price)",
+       "price_each": null,
+       "note": "The $4-off-2 digital names Colgate toothpaste.",
+       "delta": null
+      }
+     ]
     }
    ],
    "coupons": [
@@ -4631,37 +5501,85 @@
      "qty": 1,
      "name": "Angel Soft 8=32",
      "price_each": 6.5,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Angel Soft pack (similar price)",
+       "price_each": null,
+       "note": "The $1 coupon is on the Angel Soft brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Sparkle 6 ct",
      "price_each": 8.45,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Sparkle pack (similar price)",
+       "price_each": null,
+       "note": "The $1.50 coupon is on the Sparkle brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Dawn dish soap",
      "price_each": 5.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Dawn dish soap (similar price)",
+       "price_each": null,
+       "note": "The $1 coupon is on the Dawn brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Mr. Clean",
      "price_each": 6.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Mr. Clean product (similar price)",
+       "price_each": null,
+       "note": "The $3 coupon is on the Mr. Clean brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Brawny 6=12",
      "price_each": 11.75,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Brawny pack (similar price)",
+       "price_each": null,
+       "note": "The $2 coupon is on the Brawny brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Snuggle",
      "price_each": 3.75,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Snuggle (similar price)",
+       "price_each": null,
+       "note": "The $1.25 coupon is on the Snuggle brand.",
+       "delta": null
+      }
+     ]
     }
    ],
    "coupons": [
@@ -4745,43 +5663,111 @@
      "qty": 1,
      "name": "Colgate battery toothbrush",
      "price_each": 7.35,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Colgate Total Foaming Clean Medium toothbrush",
+       "price_each": 5.0,
+       "delta": 1.65,
+       "note": "The $4 battery-only digital won't fire on a manual brush, but this one is $2.35 cheaper and still counts toward the $3-off-$9 Colgate group and the $40 basket total (DERIVED). Swap, don't drop — dropping the brush entirely costs about $7: the lost digital plus one lost $3 instant-savings group."
+      },
+      {
+       "name": "Colgate Optic White Soft toothbrush",
+       "price_each": 6.0,
+       "delta": 2.65,
+       "note": "The $4 battery-only digital won't fire on a manual brush; this one is $1.35 cheaper and still counts toward the $3-off-$9 Colgate group and the $40 basket total (DERIVED)."
+      },
+      {
+       "name": "Colgate 360 Deep Clean Toothbrush, 2-pack",
+       "price_each": 6.0,
+       "delta": 2.65,
+       "note": "Same swap math as the Optic White Soft (DERIVED) — the $4 battery digital won't fire, and it still counts toward the $3-off-$9 Colgate group."
+      }
+     ]
     },
     {
      "qty": 2,
      "name": "Colgate toothpaste",
      "price_each": 6.35,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Colgate toothpaste (similar price)",
+       "price_each": null,
+       "note": "The $4-off-2 Colgate toothpaste coupon, the buy-2-get-1 count and the $3-off-$9 group all still work — this basket stacks the group 5 times, so keep the Colgate/Softsoap/Irish Spring total at $45 or more.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Colgate toothpaste",
      "price_each": 4.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Colgate toothpaste (similar price)",
+       "price_each": null,
+       "note": "The $4-off-2 Colgate toothpaste coupon, the buy-2-get-1 count and the $3-off-$9 group all still work — keep the Colgate/Softsoap/Irish Spring total at $45 or more in this basket.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Colgate toothbrush",
      "price_each": 6.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Colgate toothbrush (similar price)",
+       "price_each": null,
+       "note": "The $2 Colgate toothbrush coupon still attaches, and it counts toward the buy-2-get-1 and the $3-off-$9 group (keep the group at $45 or more in this basket).",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 2,
      "name": "Softsoap body wash",
      "price_each": 5.5,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Softsoap body wash (similar price)",
+       "price_each": null,
+       "note": "The $3.50 Softsoap coupon still attaches, and it still counts toward the $3-off-$9 group (keep the group at $45 or more in this basket).",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 2,
      "name": "Irish Spring body wash",
      "price_each": 5.35,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Irish Spring body wash (similar price)",
+       "price_each": null,
+       "note": "The $3.50 Irish Spring coupon still attaches, and it still counts toward the $3-off-$9 group (keep the group at $45 or more in this basket).",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 2,
      "name": "Dove hair care",
      "price_each": 5.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any 2 Dove hair care items (similar price)",
+       "price_each": null,
+       "note": "The $4 coupon needs any 2 Dove hair care items.",
+       "delta": null
+      }
+     ]
     }
    ],
    "coupons": [
@@ -4885,37 +5871,79 @@
      "qty": 1,
      "name": "Angel Soft 8=32",
      "price_each": 6.5,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Angel Soft pack (similar price)",
+       "price_each": null,
+       "note": "The $1 coupon is on the Angel Soft brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Sparkle 6 ct",
      "price_each": 8.45,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Sparkle pack (similar price)",
+       "price_each": null,
+       "note": "The $1.50 coupon is on the Sparkle brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Finish dishwasher tabs",
      "price_each": 5.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Finish dish tabs (similar price)",
+       "price_each": null,
+       "note": "The $2 coupon is on the Finish brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Energizer AA/AAA 4-pack",
      "price_each": 5.5,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Energizer pack (similar price)",
+       "price_each": null,
+       "note": "The $3 coupon is on the Energizer brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Brawny 6=12",
      "price_each": 11.75,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Brawny pack (similar price)",
+       "price_each": null,
+       "note": "The $2 coupon is on the Brawny brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Febreze Small Spaces",
      "price_each": 3.5,
-     "upc": null
+     "upc": null,
+     "subs": [],
+     "no_swap_reason": "The $2 coupon names Febreze Small Spaces — a different Febreze product won't trigger it."
     }
    ],
    "coupons": [
@@ -4999,37 +6027,97 @@
      "qty": 1,
      "name": "Persil detergent, large",
      "price_each": 9.95,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Persil detergent (similar price)",
+       "price_each": null,
+       "note": "The Persil coupons are on the brand, and it still counts toward the spend-$20-on-Persil/Purex $5 store promo (keep Persil/Purex at $20 or more).",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Persil detergent 150-load",
      "price_each": 13.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Persil detergent (similar price)",
+       "price_each": null,
+       "note": "The Persil coupons are on the brand, and it still counts toward the spend-$20-on-Persil/Purex $5 store promo (keep Persil/Purex at $20 or more).",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 2,
      "name": "Irish Spring body wash",
      "price_each": 5.35,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Irish Spring item (similar price)",
+       "price_each": null,
+       "note": "The $3.50 coupon is on the Irish Spring brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Colgate battery toothbrush",
      "price_each": 7.35,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Colgate Total Foaming Clean Medium toothbrush",
+       "price_each": 5.0,
+       "delta": 1.65,
+       "note": "The $4 battery-only digital won't fire on a manual brush, but this one is $2.35 cheaper and still counts toward the $6 Colgate instant savings and the $40 basket total (DERIVED)."
+      },
+      {
+       "name": "Colgate Optic White Soft toothbrush",
+       "price_each": 6.0,
+       "delta": 2.65,
+       "note": "The $4 battery-only digital won't fire on a manual brush; this one is $1.35 cheaper and still counts toward the $6 Colgate instant savings and the $40 basket total (DERIVED)."
+      },
+      {
+       "name": "Colgate 360 Deep Clean Toothbrush, 2-pack",
+       "price_each": 6.0,
+       "delta": 2.65,
+       "note": "Same swap math as the Optic White Soft (DERIVED) — the $4 battery digital won't fire, and it still counts toward the $6 Colgate instant savings."
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Colgate Kids toothbrush",
      "price_each": 6.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Colgate item (similar price)",
+       "price_each": null,
+       "note": "It keeps the $6 Colgate instant savings and the $40 basket total, but the $3 Colgate Kids coupon names kids' toothbrushes and won't fire on a non-kids swap — expect to pay $3 more (DERIVED).",
+       "delta": 3.0
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Energizer AA/AAA",
      "price_each": 5.5,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Energizer pack (similar price)",
+       "price_each": null,
+       "note": "The $3 coupon is on the Energizer brand.",
+       "delta": null
+      }
+     ]
     }
    ],
    "coupons": [
@@ -5125,43 +6213,99 @@
      "qty": 1,
      "name": "Purex detergent 150 oz",
      "price_each": 13.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Purex detergent (similar price)",
+       "price_each": null,
+       "note": "The $4 Purex coupon is on the brand, and it still counts toward the spend-$20-on-Persil/Purex $5 promo (keep the two detergents at $20 or more).",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Persil detergent",
      "price_each": 9.95,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Persil detergent (similar price)",
+       "price_each": null,
+       "note": "The $2 Persil coupon is on the brand, and it still counts toward the spend-$20-on-Persil/Purex $5 promo (keep the two detergents at $20 or more).",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 2,
      "name": "Softsoap body wash",
      "price_each": 5.65,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Softsoap body wash (similar price)",
+       "price_each": null,
+       "note": "The $3.50 Softsoap coupon still attaches, and it still counts toward the $3-off-$9 Colgate/Softsoap/Irish Spring instant savings — stacked 4 times here, so keep the group at $36 or more.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 2,
      "name": "Irish Spring body wash",
      "price_each": 5.35,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Irish Spring body wash (similar price)",
+       "price_each": null,
+       "note": "The $3.50 Irish Spring coupon still attaches, and it still counts toward the $3-off-$9 Colgate/Softsoap/Irish Spring instant savings (keep the group at $36 or more in this basket).",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 3,
      "name": "Colgate Optic White toothpaste",
      "price_each": 6.5,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Colgate Optic White toothpaste (similar price)",
+       "price_each": null,
+       "note": "The $4-off-2 coupon names Colgate Optic White; the buy-2-get-1 and the $3-off-$9 group also still work (keep the group at $36 or more in this basket).",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Colgate Total toothbrush",
      "price_each": 5.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Colgate toothbrush (similar price)",
+       "price_each": null,
+       "note": "The $2 Colgate toothbrush coupon still attaches, and it counts toward the $3-off-$9 group (keep the group at $36 or more in this basket).",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "First Response pregnancy test",
      "price_each": 7.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other First Response test (similar price)",
+       "price_each": null,
+       "note": "The $5 coupon is on the First Response brand.",
+       "delta": null
+      }
+     ]
     }
    ],
    "coupons": [
@@ -5262,31 +6406,53 @@
      "name": "Icy Hot Roll-On",
      "qty": 2,
      "price_each": 10.49,
-     "search": "Icy Hot Roll-On"
+     "search": "Icy Hot Roll-On",
+     "subs": [],
+     "no_swap_reason": "No coupon or offer in the source covers a substitute — the $6 ExtraBucks and the Ibotta/Fetch money are on Icy Hot itself."
     },
     {
      "name": "Colgate Optic White Toothpaste",
      "qty": 2,
      "price_each": 4.99,
-     "search": "Colgate Optic White Toothpaste"
+     "search": "Colgate Optic White Toothpaste",
+     "subs": [
+      {
+       "name": "Any other Colgate toothpaste (similar price)",
+       "price_each": null,
+       "note": "The $2-off-1 store coupon is on Colgate.",
+       "delta": null
+      }
+     ]
     },
     {
      "name": "Honey Bunches of Oats Cereal",
      "qty": 1,
      "price_each": 4.89,
-     "search": "Honey Bunches of Oats Cereal"
+     "search": "Honey Bunches of Oats Cereal",
+     "subs": [],
+     "no_swap_reason": "The $1.99 sale price and the Ibotta/Fetch offers are on this cereal — another cereal won't earn them."
     },
     {
      "name": "Gold Bond Foot Cream",
      "qty": 1,
      "price_each": 6.79,
-     "search": "Gold Bond Foot Cream"
+     "search": "Gold Bond Foot Cream",
+     "subs": [],
+     "no_swap_reason": "The deal is this exact product's price and ExtraBucks — the source names no substitute."
     },
     {
      "name": "Burt's Bees Hydrating Sheet Mask",
      "qty": 2,
      "price_each": 3.49,
-     "search": "Burt's Bees Sheet Mask"
+     "search": "Burt's Bees Sheet Mask",
+     "subs": [
+      {
+       "name": "Any other Burt's Bees item (similar price)",
+       "price_each": null,
+       "note": "The $1-off-1 store coupon is on Burt's Bees.",
+       "delta": null
+      }
+     ]
     }
    ],
    "coupons": [
@@ -5480,73 +6646,145 @@
      "qty": 1,
      "name": "Participating gift cards: Lowe's, Domino's, Fandango, H&M, IHOP, L.L.Bean, Burlington, Ace Hardware, Under Armour, PetSmart, Firehouse Subs",
      "price_each": 75.0,
-     "upc": null
+     "upc": null,
+     "subs": [],
+     "no_swap_reason": "The $15 ExtraBucks is earned on the participating gift cards listed — a non-participating card earns nothing, and the whole roll starts here."
     },
     {
      "qty": 1,
      "name": "Gain In-Wash Scent Beads, 10.7–12.2 oz",
      "price_each": 9.99,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other P&G laundry item (similar price)",
+       "price_each": null,
+       "note": "It keeps the spend-$30 P&G basket total and the $10 ExtraBucks, but the $5 Gain scent-beads digital names this product and won't fire on the swap — expect to pay $5 more (DERIVED).",
+       "delta": 5.0
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Downy Unlimited Scent Beads, 4.8 oz",
      "price_each": 5.49,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other P&G laundry item (similar price)",
+       "price_each": null,
+       "note": "It keeps the spend-$30 P&G basket total and the $10 ExtraBucks, but the $2.50 Downy scent-beads digital names this product and won't fire on the swap — expect to pay $2.50 more (DERIVED).",
+       "delta": 2.5
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Gain Flings, 42 ct",
      "price_each": 9.99,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other P&G laundry item (similar price)",
+       "price_each": null,
+       "note": "It keeps the spend-$30 P&G basket total and the $10 ExtraBucks, but the $3 Gain Flings digital names this product and won't fire on the swap — expect to pay $3 more (DERIVED).",
+       "delta": 3.0
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Tide Liquid Laundry Detergent",
      "price_each": 5.99,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other P&G laundry item (similar price)",
+       "price_each": null,
+       "note": "It keeps the spend-$30 P&G basket total and the $10 ExtraBucks, but the $1 Tide digital names this product and won't fire on the swap — expect to pay $1 more (DERIVED).",
+       "delta": 1.0
+      }
+     ]
     },
     {
      "qty": 2,
      "name": "Colgate Toothpaste (Optic White Stain Fighter, Max, Total or 2in1)",
      "price_each": 4.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Colgate Max, Total or 2in1 toothpaste",
+       "price_each": 4.0,
+       "note": "The item itself names the working variants — Optic White Stain Fighter is the first choice; Max, Total or 2in1 at the same $4 shelf price keep the $2 Colgate coupon and this checkout's math.",
+       "delta": 0.0
+      }
+     ]
     },
     {
      "qty": 2,
      "name": "Holiday greeting cards",
      "price_each": 1.99,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other greeting cards (similar price)",
+       "price_each": null,
+       "note": "The cards are here for this checkout's shelf total — similar-price cards keep the roll-in math working ($11.98 shelf, $10 rolled in).",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 2,
      "name": "Nivea Body Wash",
      "price_each": 5.99,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Nivea body wash (similar price)",
+       "price_each": null,
+       "note": "The $2 digital is on Nivea body wash.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 2,
      "name": "Burt's Bees Face Mask",
      "price_each": 3.89,
-     "upc": null
+     "upc": null,
+     "subs": [],
+     "no_swap_reason": "The $3 ExtraBucks is earned on this buy — the source names no substitute product."
     },
     {
      "qty": 2,
      "name": "Ajax Dish Soap",
      "price_each": 3.79,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Ajax dish soap (similar price)",
+       "price_each": null,
+       "note": "The second-bottle-50%-off in this checkout is on Ajax dish soap.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 3,
      "name": "Old Spice Classic Deodorant, 3.25 oz",
      "price_each": 5.59,
-     "upc": null
+     "upc": null,
+     "subs": [],
+     "no_swap_reason": "The $6-off-3 coupon names Old Spice and needs all 3 — another brand won't trigger it, and the BOGO-50% is on Old Spice too."
     },
     {
      "qty": 2,
      "name": "Honey Bunches of Oats Cereal",
      "price_each": 1.99,
-     "upc": null
+     "upc": null,
+     "subs": [],
+     "no_swap_reason": "The $1 back is an Ibotta offer on Honey Bunches of Oats — another cereal won't earn it."
     }
    ],
    "coupons": [
@@ -5613,7 +6851,9 @@
        "qty": 1,
        "name": "Participating gift cards: Lowe's, Domino's, Fandango, H&M, IHOP, L.L.Bean, Burlington, Ace Hardware, Under Armour, PetSmart, Firehouse Subs",
        "price_each": 75.0,
-       "upc": null
+       "upc": null,
+       "subs": [],
+       "no_swap_reason": "The $15 ExtraBucks is earned on the participating gift cards listed — a non-participating card earns nothing, and the whole roll starts here."
       }
      ],
      "coupons": [],
@@ -5631,25 +6871,57 @@
        "qty": 1,
        "name": "Gain In-Wash Scent Beads, 10.7–12.2 oz",
        "price_each": 9.99,
-       "upc": null
+       "upc": null,
+       "subs": [
+        {
+         "name": "Any other P&G laundry item (similar price)",
+         "price_each": null,
+         "note": "It keeps the spend-$30 P&G basket total and the $10 ExtraBucks, but the $5 Gain scent-beads digital names this product and won't fire on the swap — expect to pay $5 more (DERIVED).",
+         "delta": 5.0
+        }
+       ]
       },
       {
        "qty": 1,
        "name": "Downy Unlimited Scent Beads, 4.8 oz",
        "price_each": 5.49,
-       "upc": null
+       "upc": null,
+       "subs": [
+        {
+         "name": "Any other P&G laundry item (similar price)",
+         "price_each": null,
+         "note": "It keeps the spend-$30 P&G basket total and the $10 ExtraBucks, but the $2.50 Downy scent-beads digital names this product and won't fire on the swap — expect to pay $2.50 more (DERIVED).",
+         "delta": 2.5
+        }
+       ]
       },
       {
        "qty": 1,
        "name": "Gain Flings, 42 ct",
        "price_each": 9.99,
-       "upc": null
+       "upc": null,
+       "subs": [
+        {
+         "name": "Any other P&G laundry item (similar price)",
+         "price_each": null,
+         "note": "It keeps the spend-$30 P&G basket total and the $10 ExtraBucks, but the $3 Gain Flings digital names this product and won't fire on the swap — expect to pay $3 more (DERIVED).",
+         "delta": 3.0
+        }
+       ]
       },
       {
        "qty": 1,
        "name": "Tide Liquid Laundry Detergent",
        "price_each": 5.99,
-       "upc": null
+       "upc": null,
+       "subs": [
+        {
+         "name": "Any other P&G laundry item (similar price)",
+         "price_each": null,
+         "note": "It keeps the spend-$30 P&G basket total and the $10 ExtraBucks, but the $1 Tide digital names this product and won't fire on the swap — expect to pay $1 more (DERIVED).",
+         "delta": 1.0
+        }
+       ]
       }
      ],
      "coupons": [
@@ -5694,13 +6966,29 @@
        "qty": 2,
        "name": "Colgate Toothpaste (Optic White Stain Fighter, Max, Total or 2in1)",
        "price_each": 4.0,
-       "upc": null
+       "upc": null,
+       "subs": [
+        {
+         "name": "Colgate Max, Total or 2in1 toothpaste",
+         "price_each": 4.0,
+         "note": "The item itself names the working variants — Optic White Stain Fighter is the first choice; Max, Total or 2in1 at the same $4 shelf price keep the $2 Colgate coupon and this checkout's math.",
+         "delta": 0.0
+        }
+       ]
       },
       {
        "qty": 2,
        "name": "Holiday greeting cards",
        "price_each": 1.99,
-       "upc": null
+       "upc": null,
+       "subs": [
+        {
+         "name": "Any other greeting cards (similar price)",
+         "price_each": null,
+         "note": "The cards are here for this checkout's shelf total — similar-price cards keep the roll-in math working ($11.98 shelf, $10 rolled in).",
+         "delta": null
+        }
+       ]
       }
      ],
      "coupons": [
@@ -5727,7 +7015,15 @@
        "qty": 2,
        "name": "Nivea Body Wash",
        "price_each": 5.99,
-       "upc": null
+       "upc": null,
+       "subs": [
+        {
+         "name": "Any other Nivea body wash (similar price)",
+         "price_each": null,
+         "note": "The $2 digital is on Nivea body wash.",
+         "delta": null
+        }
+       ]
       }
      ],
      "coupons": [
@@ -5754,7 +7050,9 @@
        "qty": 2,
        "name": "Burt's Bees Face Mask",
        "price_each": 3.89,
-       "upc": null
+       "upc": null,
+       "subs": [],
+       "no_swap_reason": "The $3 ExtraBucks is earned on this buy — the source names no substitute product."
       }
      ],
      "coupons": [],
@@ -5774,7 +7072,15 @@
        "qty": 2,
        "name": "Ajax Dish Soap",
        "price_each": 3.79,
-       "upc": null
+       "upc": null,
+       "subs": [
+        {
+         "name": "Any other Ajax dish soap (similar price)",
+         "price_each": null,
+         "note": "The second-bottle-50%-off in this checkout is on Ajax dish soap.",
+         "delta": null
+        }
+       ]
       }
      ],
      "coupons": [
@@ -5801,7 +7107,9 @@
        "qty": 3,
        "name": "Old Spice Classic Deodorant, 3.25 oz",
        "price_each": 5.59,
-       "upc": null
+       "upc": null,
+       "subs": [],
+       "no_swap_reason": "The $6-off-3 coupon names Old Spice and needs all 3 — another brand won't trigger it, and the BOGO-50% is on Old Spice too."
       }
      ],
      "coupons": [
@@ -5834,7 +7142,9 @@
        "qty": 2,
        "name": "Honey Bunches of Oats Cereal",
        "price_each": 1.99,
-       "upc": null
+       "upc": null,
+       "subs": [],
+       "no_swap_reason": "The $1 back is an Ibotta offer on Honey Bunches of Oats — another cereal won't earn it."
       }
      ],
      "coupons": [],
@@ -6176,7 +7486,15 @@
      "qty": 11,
      "name": "Downy or Gain Dryer Sheets",
      "price_each": 2.94,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any Downy or Gain dryer sheets (similar price)",
+       "price_each": null,
+       "note": "The $2 digital names Downy and Gain dryer sheets and comes off every box; the boxes also carry the $5-off-$30 basket coupon — keep the basket at $30 or more.",
+       "delta": null
+      }
+     ]
     }
    ],
    "coupons": [
@@ -6230,7 +7548,9 @@
      "qty": 1,
      "name": "Klondike Ice Cream Sandwiches or Bars, 6 ct",
      "price_each": 3.97,
-     "upc": null
+     "upc": null,
+     "subs": [],
+     "no_swap_reason": "The $3.50 back is Ibotta and Fetch offers on Klondike bars/sandwiches — another ice cream won't earn them."
     }
    ],
    "coupons": [],
@@ -6277,7 +7597,9 @@
      "qty": 2,
      "name": "Post Honey Bunches of Oats",
      "price_each": 2.97,
-     "upc": null
+     "upc": null,
+     "subs": [],
+     "no_swap_reason": "The $2-off-2 digital names Post Honey Bunches of Oats — a different cereal won't trigger it."
     }
    ],
    "coupons": [
@@ -6326,13 +7648,23 @@
      "qty": 1,
      "name": "Glad Trash Bags, 80 ct",
      "price_each": 15.49,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Glad trash bags at $15 or more",
+       "price_each": null,
+       "note": "The $5-off-$15 Glad basket coupon keys off a $15-or-more Glad purchase, and the free Clorox cleaner combo keys off buying the Glad bags.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Clorox Multi-Surface Cleaner",
      "price_each": 5.26,
-     "upc": null
+     "upc": null,
+     "subs": [],
+     "no_swap_reason": "This is the free Combo Loco item — it has to be the Clorox cleaner the combo names; a different cleaner is not free."
     }
    ],
    "coupons": [
@@ -6386,13 +7718,23 @@
      "qty": 1,
      "name": "Suave Body Wash",
      "price_each": 2.97,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Suave body wash (similar price)",
+       "price_each": null,
+       "note": "The 25%-off digital is on Suave body wash, and buying it is what makes the poof free.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Echo Tools Poof",
      "price_each": 2.98,
-     "upc": null
+     "upc": null,
+     "subs": [],
+     "no_swap_reason": "This is the free Combo Loco item — it has to be the Echo Tools poof the combo names."
     }
    ],
    "coupons": [
@@ -6446,31 +7788,71 @@
      "qty": 2,
      "name": "Head & Shoulders 2-in-1 Shampoo & Conditioner",
      "price_each": 7.5,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any 2 Head & Shoulders items (similar price)",
+       "price_each": null,
+       "note": "The $5 coupon needs any 2 Head & Shoulders items.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 2,
      "name": "Irish Spring Body Wash",
      "price_each": 5.35,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Irish Spring body wash (similar price)",
+       "price_each": null,
+       "note": "The $3.50-off-2 Irish Spring coupon still attaches, and it counts toward the $3-off-$9 Softsoap/Irish Spring instant savings — stacked twice here, so keep the two brands' total at $18 or more.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 2,
      "name": "Softsoap Exfoliating Scrub Body Wash",
      "price_each": 5.5,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Softsoap body wash (similar price)",
+       "price_each": null,
+       "note": "The $3.50-off-2 Softsoap coupon still attaches, and it counts toward the $3-off-$9 Softsoap/Irish Spring instant savings (keep the two brands' total at $18 or more).",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "First Response Pregnancy Test",
      "price_each": 7.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other First Response test (similar price)",
+       "price_each": null,
+       "note": "The $5 coupon is on the First Response brand.",
+       "delta": null
+      }
+     ]
     },
     {
      "qty": 1,
      "name": "Air Wick Advanced Plug-In Warmer",
      "price_each": 4.0,
-     "upc": null
+     "upc": null,
+     "subs": [
+      {
+       "name": "Any other Air Wick warmer (similar price)",
+       "price_each": null,
+       "note": "The $3 coupon is on Air Wick warmers.",
+       "delta": null
+      }
+     ]
     }
    ],
    "coupons": [

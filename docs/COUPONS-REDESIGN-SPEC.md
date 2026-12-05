@@ -459,6 +459,46 @@ Owner's Saturday flow needs in-store product matching to be foolproof:
 
 ---
 
+### 2.7 Substitutions — "If out of stock" (owner rules, Dec 5, 2026)
+
+Every scenario item carries substitution guidance, because a basket that
+breaks when one item is out of stock is a wasted trip. The item field is
+`subs`: an array of `{name, price_each, note, delta}` (`price_each` and
+`delta` may be null; `delta` is the signed change the swap makes to the
+deal's board total). Each sub renders as one compact line under the item
+in the What-to-buy table: "↳ If out of stock: <name> (<price>) — <note>",
+plus the net-change sentence when `delta` is set. An item whose coupon
+names that exact product carries `subs: []` and a `no_swap_reason`,
+rendered muted as "No swap: <reason>".
+
+Rules:
+
+- **A swap is stated only where the coupon/promo terms already in the
+  data support it. Never invent eligibility** — no swap is claimed for a
+  coupon whose terms are not in the week's sources.
+- **Spend-threshold group members** (DG's $3-off-$9 Colgate/Softsoap/
+  Irish Spring instant savings, a CVS spend-X-get-Y basket, a Walgreens
+  threshold offer) get the group note: any other item in the same promo
+  group at a similar price keeps the deal working, with the group total
+  to hold named (e.g. "keep the group at $45 or more" where the basket
+  stacks the group five times). Where the swap keeps the group but loses
+  a product-specific coupon on the original item, the note says so and
+  the lost amount is the `delta` (marked DERIVED).
+- **Brand-level coupons** ("$5 off Neutrogena", "any 2 Head &
+  Shoulders") swap within the brand/line the coupon names.
+- **Item-specific coupons** (a digital naming one product, size or
+  variant, with no group to fall back on) get the no-swap note — the
+  honest answer is that a different product won't trigger it.
+- **Named swaps** (a specific replacement product with a price) are
+  stated only with a price grounded in the week's sources — a creator's
+  post, the store's own page/app, or the owner's account — and derived
+  deltas are marked DERIVED in the note. Dropping an item is never
+  presented as a swap; where dropping is materially worse than swapping
+  (a lost coupon plus a lost threshold group), the note says what
+  dropping costs.
+- Transaction-sequence deals carry the subs on the transaction items;
+  the deal-level `items` mirror them.
+
 *End of spec. Implementation is a development change (structure), not a
 Friday-run edit: page restructure + `validate.py` / DEVELOPMENT.md /
 UX-REDESIGN.md marker updates + cache bump in one push, per DEVELOPMENT.md

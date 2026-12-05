@@ -103,6 +103,18 @@ earlier transaction spent as payment in this one — its own math line;
 a reward is never spent in the transaction that earns it), and
 `get_back_suffix` (overrides the math block's default "— for a future
 trip" wording, e.g. "— spend it in Transaction 2" inside a sequence).
+Item-level substitutions (owner request, 2026-12-05; spec §2.7): a
+scenario item may carry `subs` — an array of `{name, price_each, note,
+delta}` swaps rendered as "↳ If out of stock: …" lines under the item in
+the What-to-buy table (`price_each` / `delta` null when not applicable;
+`delta` is the signed change to the deal's board total) — or `subs: []`
+with `no_swap_reason` (one line, rendered muted as "No swap: …") when
+the coupon names that exact item and no swap keeps the deal working. A
+swap may be stated ONLY where the coupon/promo terms already in the
+data support it: spend-threshold group members get the group note with
+the threshold named; a named swap needs a grounded price from the
+week's sources; derived figures are marked DERIVED in the note. Never
+invent eligibility.
 `store_tips`: max 3 one-line shopper instructions per store, sourced
 from the standing notes; source commentary and run metadata never
 appear on the board.
