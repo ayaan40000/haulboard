@@ -88,6 +88,16 @@ Exactly three lines, in this order, nothing else:
 The whole header is the tap target (min-height 56px). Tapping expands in
 place; the chevron rotates. No page jump, no reload.
 
+**Collapse controls are tab-sized (owner, Dec 5, 2026):** every collapse
+chevron in the Coupons view renders as a visible tab chip — at least
+48×48px hit area, 22px glyph, bordered pill on a filled surface — never a
+bare small glyph. The Clip first toggle is a full tab: filled surface,
+border with a 3px accent bottom edge, min-height 60px, near-full-width,
+with a text action label next to the count ("Show coupons" / "Hide
+coupons", swapped by `aria-expanded`). Group headers are min-height
+56px. The persisted open/closed behaviour (`haulboard-coupons-ui-v1`,
+`clipOpen`) is unchanged.
+
 ### 2.2 Expanded card — fixed order
 
 0. **Scenario lead-in** (scenario cards only, §5 `kind`): a **Reference
@@ -140,6 +150,8 @@ place; the chevron rotates. No page jump, no reload.
 
 - **Collapsible** (owner, Dec 5, 2026): the block is headed by a toggle
   button showing the coupon count ("Clip first — N coupons · M apps").
+  The toggle is the tab-sized control specified in §2.1 (filled tab,
+  "Show coupons" / "Hide coupons" action label, 48px chevron chip).
   Default: **collapsed** — the checklist no longer eats the top of the
   view. The open/closed choice persists on-device in the
   `haulboard-coupons-ui-v1` state (`clipOpen`), the same store as the
