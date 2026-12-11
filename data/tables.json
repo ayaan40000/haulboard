@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-04",
+ "as_of": "2026-12-11",
  "stores": [
   "Al Aqsa Bangla Bazaar",
   "Al Madina Supermarket",
@@ -7,25 +7,17 @@
   "Big Basket",
   "Big Basket Stafford",
   "Buddhist Tzu Chi Foundation",
-  "CCSC Emergency Aid Southwest",
-  "CVS",
-  "Dollar General",
   "East Fort Bend Human Needs Ministry",
   "H-E-B",
   "Hala Market",
-  "Houston Food Bank",
   "ICNA Relief Halal Food Pantry",
-  "India House Houston",
   "Kroger",
   "Mamie George Community Center",
   "Meat Grinder Market",
-  "My Brother's Keeper Outreach Center",
   "Papa Mart",
   "Prime Bazaar",
   "Second Mile Mission Center",
   "Streams of Joy Houston",
-  "The Meat Grinder Market",
-  "Walgreens",
   "Walmart",
   "World Food Warehouse"
  ],
@@ -54,26 +46,6 @@
     "best": 1.99,
     "worst": 5.99,
     "save": 4.0,
-    "n": 2
-   },
-   {
-    "item": "ground beef",
-    "basis": "lb",
-    "stores": {
-     "Prime Bazaar": {
-      "ppu": 5.99,
-      "pack": "Fresh Zabiha Halal ground beef 80/20, 1 lb",
-      "bulk": []
-     },
-     "The Meat Grinder Market": {
-      "ppu": 2.99,
-      "pack": "Was $4.99/lb, limit 2 trays per person; spoken in reel DggN-rsh7Ph [23.5-26.8]",
-      "bulk": []
-     }
-    },
-    "best": 2.99,
-    "worst": 5.99,
-    "save": 3.0,
     "n": 2
    },
    {
@@ -177,26 +149,6 @@
     "n": 2
    },
    {
-    "item": "ground beef, 80/20, 3 lb roll",
-    "basis": "lb",
-    "stores": {
-     "Kroger": {
-      "ppu": 5.99,
-      "pack": "Ad Dec 2-8; $5.99/lb",
-      "bulk": []
-     },
-     "Walmart": {
-      "ppu": 5.48,
-      "pack": "walmart.com online price Dec 4; $5.48/lb; varies by store, spot-check in app",
-      "bulk": []
-     }
-    },
-    "best": 5.48,
-    "worst": 5.99,
-    "save": 0.51,
-    "n": 2
-   },
-   {
     "item": "ground beef, 80/20",
     "basis": "lb",
     "stores": {
@@ -287,7 +239,7 @@
     "stores": {
      "Prime Bazaar": {
       "ppu": 11.2,
-      "pack": "daily counter price; 5 lb pack \u2014 $11.20/lb",
+      "pack": "daily counter price Dec 11, primebazaartx.com; $11.20/lb",
       "bulk": []
      }
     },
@@ -347,7 +299,7 @@
     "stores": {
      "Prime Bazaar": {
       "ppu": 6.0,
-      "pack": "daily counter price; 10 lb pack \u2014 $6.00/lb; DOWN from $61.99 on Nov 30",
+      "pack": "daily counter price Dec 11, primebazaartx.com; $6.00/lb",
       "bulk": []
      }
     },
@@ -383,6 +335,21 @@
     },
     "best": 7.49,
     "worst": 7.49,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "beef chuck roast, seasoned",
+    "basis": "lb",
+    "stores": {
+     "Aldi": {
+      "ppu": 6.99,
+      "pack": "Ad Dec 9-15 transcription",
+      "bulk": []
+     }
+    },
+    "best": 6.99,
+    "worst": 6.99,
     "save": 0.0,
     "n": 1
    },
@@ -462,6 +429,21 @@
     "n": 1
    },
    {
+    "item": "beef pastrami deli meat, sliced",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 9.99,
+      "pack": "daily counter price Dec 11, primebazaartx.com",
+      "bulk": []
+     }
+    },
+    "best": 9.99,
+    "worst": 9.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "beef paya",
     "basis": "lb",
     "stores": {
@@ -483,6 +465,21 @@
      "Prime Bazaar": {
       "ppu": 6.0,
       "pack": "daily counter price; 10 lb pack, as-is \u2014 $6.00/lb",
+      "bulk": []
+     }
+    },
+    "best": 6.0,
+    "worst": 6.0,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "beef peeled knuckle, 10 lb, as-is",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 6.0,
+      "pack": "daily counter price Dec 11, primebazaartx.com; $6.00/lb",
       "bulk": []
      }
     },
@@ -522,12 +519,57 @@
     "n": 1
    },
    {
+    "item": "beef ribeye roast, bone-in, USDA Choice",
+    "basis": "lb",
+    "stores": {
+     "Aldi": {
+      "ppu": 8.99,
+      "pack": "Ad Dec 9-15 transcription; limit 1",
+      "bulk": []
+     }
+    },
+    "best": 8.99,
+    "worst": 8.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "beef ribeye steak, boneless, 16 oz",
+    "basis": "each",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 17.99,
+      "pack": "daily counter price Dec 11, primebazaartx.com",
+      "bulk": []
+     }
+    },
+    "best": 17.99,
+    "worst": 17.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "beef ribeye steak, boneless, 8 oz",
+    "basis": "each",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 10.99,
+      "pack": "daily counter price Dec 11, primebazaartx.com",
+      "bulk": []
+     }
+    },
+    "best": 10.99,
+    "worst": 10.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "beef ribeye, boneless, 10 lb",
     "basis": "lb",
     "stores": {
      "Prime Bazaar": {
       "ppu": 13.0,
-      "pack": "daily counter price; 10 lb pack \u2014 $13.00/lb",
+      "pack": "daily counter price Dec 11, primebazaartx.com; $13.00/lb",
       "bulk": []
      }
     },
@@ -597,6 +639,36 @@
     "n": 1
    },
    {
+    "item": "beef shank, boneless (nihari), 15 lb, custom cut",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 7.13,
+      "pack": "daily counter price Dec 11, primebazaartx.com; $7.13/lb",
+      "bulk": []
+     }
+    },
+    "best": 7.13,
+    "worst": 7.13,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "beef shank, boneless (nihari), whole 15 lb, as-is",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 6.33,
+      "pack": "daily counter price Dec 11, primebazaartx.com; $6.33/lb",
+      "bulk": []
+     }
+    },
+    "best": 6.33,
+    "worst": 6.33,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "beef shank, boneless, 15 lb, as-is",
     "basis": "lb",
     "stores": {
@@ -642,17 +714,17 @@
     "n": 1
    },
    {
-    "item": "beef shoulder roast",
+    "item": "beef shoulder roast, boneless, Wagyu",
     "basis": "lb",
     "stores": {
      "H-E-B": {
-      "ppu": 4.99,
-      "pack": "Ad price Dec 2-8, USDA Select; confirmed on heb.com sale page",
+      "ppu": 6.97,
+      "pack": "Ad Dec 9-15; American Style Wagyu, sale on heb.com",
       "bulk": []
      }
     },
-    "best": 4.99,
-    "worst": 4.99,
+    "best": 6.97,
+    "worst": 6.97,
     "save": 0.0,
     "n": 1
    },
@@ -722,12 +794,27 @@
     "stores": {
      "Prime Bazaar": {
       "ppu": 6.0,
-      "pack": "daily counter price; 20 lb pack \u2014 $6.00/lb",
+      "pack": "daily counter price Dec 11, primebazaartx.com; $6.00/lb",
       "bulk": []
      }
     },
     "best": 6.0,
     "worst": 6.0,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "beef strip steaks, boneless, value pack",
+    "basis": "lb",
+    "stores": {
+     "Kroger": {
+      "ppu": 11.99,
+      "pack": "Ad Dec 9-15; with coupon - clip in Kroger app, limit 5; UNVERIFIED digital",
+      "bulk": []
+     }
+    },
+    "best": 11.99,
+    "worst": 11.99,
     "save": 0.0,
     "n": 1
    },
@@ -762,6 +849,21 @@
     "n": 1
    },
    {
+    "item": "beef tenderloin, whole, USDA Choice",
+    "basis": "lb",
+    "stores": {
+     "Aldi": {
+      "ppu": 12.99,
+      "pack": "Ad Dec 9-15 transcription",
+      "bulk": []
+     }
+    },
+    "best": 12.99,
+    "worst": 12.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "beef top inside round",
     "basis": "lb",
     "stores": {
@@ -773,6 +875,21 @@
     },
     "best": 4.49,
     "worst": 4.49,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "beef top sirloin steak, center cut, Prime 1, value pack",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 6.97,
+      "pack": "Ad Dec 9-15; USDA Prime, sale on heb.com",
+      "bulk": []
+     }
+    },
+    "best": 6.97,
+    "worst": 6.97,
     "save": 0.0,
     "n": 1
    },
@@ -818,21 +935,6 @@
     },
     "best": 5.99,
     "worst": 5.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "beef, qurbani-style",
-    "basis": "lb",
-    "stores": {
-     "Al Aqsa Bangla Bazaar": {
-      "ppu": 5.49,
-      "pack": "Minimum 10 lb; shoulder, leg & cena meat, liver, heart, tongue, paya; Sat & Sun Dec 5-6",
-      "bulk": []
-     }
-    },
-    "best": 5.49,
-    "worst": 5.49,
     "save": 0.0,
     "n": 1
    },
@@ -912,6 +1014,21 @@
     "n": 1
    },
    {
+    "item": "chicken breast cubes (khowsuey), 40 lb",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 2.82,
+      "pack": "daily counter price Dec 11, primebazaartx.com; $2.82/lb",
+      "bulk": []
+     }
+    },
+    "best": 2.82,
+    "worst": 2.82,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "chicken breast cubes, 40 lb box",
     "basis": "lb",
     "stores": {
@@ -927,12 +1044,42 @@
     "n": 1
    },
    {
+    "item": "chicken breast tenders, boneless skinless, Hill Country Fare",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 2.99,
+      "pack": "heb.com list Dec 11; price cut, avg 2.0 lb",
+      "bulk": []
+     }
+    },
+    "best": 2.99,
+    "worst": 2.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "chicken breast, 10 lb box, custom cut",
     "basis": "lb",
     "stores": {
      "Prime Bazaar": {
       "ppu": 3.0,
       "pack": "daily counter price; 10 lb box, custom cut \u2014 $3.00/lb",
+      "bulk": []
+     }
+    },
+    "best": 3.0,
+    "worst": 3.0,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken breast, 10 lb, custom cut",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 3.0,
+      "pack": "daily counter price Dec 11, primebazaartx.com; $3.00/lb",
       "bulk": []
      }
     },
@@ -972,6 +1119,36 @@
     "n": 1
    },
    {
+    "item": "chicken breast, 40 lb, as-is",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 2.0,
+      "pack": "daily counter price Dec 11, primebazaartx.com; $2.00/lb",
+      "bulk": []
+     }
+    },
+    "best": 2.0,
+    "worst": 2.0,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken breast, 40 lb, custom cut",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 2.5,
+      "pack": "daily counter price Dec 11, primebazaartx.com; $2.50/lb",
+      "bulk": []
+     }
+    },
+    "best": 2.5,
+    "worst": 2.5,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "chicken breast, boneless",
     "basis": "lb",
     "stores": {
@@ -987,21 +1164,6 @@
     "n": 1
    },
    {
-    "item": "chicken breast, boneless, Heritage Farm",
-    "basis": "lb",
-    "stores": {
-     "Kroger": {
-      "ppu": 2.29,
-      "pack": "Ad Dec 2-8; or bone-in wings same price",
-      "bulk": []
-     }
-    },
-    "best": 2.29,
-    "worst": 2.29,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "chicken breast, fajita cut",
     "basis": "lb",
     "stores": {
@@ -1013,6 +1175,51 @@
     },
     "best": 5.99,
     "worst": 5.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken breast, tandoori marinated, 2 lb tray",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 4.5,
+      "pack": "daily counter price Dec 11, primebazaartx.com; $4.50/lb",
+      "bulk": []
+     }
+    },
+    "best": 4.5,
+    "worst": 4.5,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken breast, tandoori marinated, 40 lb box",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 3.62,
+      "pack": "daily counter price Dec 11, primebazaartx.com; $3.62/lb",
+      "bulk": []
+     }
+    },
+    "best": 3.62,
+    "worst": 3.62,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken breasts, antibiotic free, family pack",
+    "basis": "lb",
+    "stores": {
+     "Aldi": {
+      "ppu": 3.69,
+      "pack": "Ad Dec 9-15 transcription; price drop",
+      "bulk": []
+     }
+    },
+    "best": 3.69,
+    "worst": 3.69,
     "save": 0.0,
     "n": 1
    },
@@ -1062,6 +1269,21 @@
     "n": 1
    },
    {
+    "item": "chicken breasts, boneless skinless, Natural, value pack",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 3.99,
+      "pack": "Ad Dec 9-15 transcription",
+      "bulk": []
+     }
+    },
+    "best": 3.99,
+    "worst": 3.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "chicken breasts, boneless skinless, Tyson",
     "basis": "lb",
     "stores": {
@@ -1077,6 +1299,21 @@
     "n": 1
    },
    {
+    "item": "chicken breasts, fresh, mega pack",
+    "basis": "lb",
+    "stores": {
+     "Aldi": {
+      "ppu": 1.69,
+      "pack": "Ad Dec 9-15; multiple transcriptions $1.69/lb, aisleofshame $1.59/lb - conflict noted",
+      "bulk": []
+     }
+    },
+    "best": 1.69,
+    "worst": 1.69,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "chicken drumsticks, 40 lb box, custom cut",
     "basis": "lb",
     "stores": {
@@ -1088,6 +1325,21 @@
     },
     "best": 1.77,
     "worst": 1.77,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken drumsticks, 40 lb, custom cut",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 2.0,
+      "pack": "daily counter price Dec 11, primebazaartx.com; $2.00/lb",
+      "bulk": []
+     }
+    },
+    "best": 2.0,
+    "worst": 2.0,
     "save": 0.0,
     "n": 1
    },
@@ -1321,7 +1573,7 @@
     "stores": {
      "Prime Bazaar": {
       "ppu": 1.0,
-      "pack": "daily counter price; 40 lb box, custom cut \u2014 $1.00/lb",
+      "pack": "daily counter price Dec 11, primebazaartx.com; $1.00/lb",
       "bulk": []
      }
     },
@@ -1421,6 +1673,51 @@
     "n": 1
    },
    {
+    "item": "chicken leg quarters, tandoori marinated, 2 lb tray",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 3.75,
+      "pack": "daily counter price Dec 11, primebazaartx.com; $3.75/lb",
+      "bulk": []
+     }
+    },
+    "best": 3.75,
+    "worst": 3.75,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken leg quarters, tandoori marinated, 20 lb wholesale box",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 2.25,
+      "pack": "daily counter price Dec 11, primebazaartx.com; $2.25/lb",
+      "bulk": []
+     }
+    },
+    "best": 2.25,
+    "worst": 2.25,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken leg quarters, tandoori marinated, 40 lb box",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 2.0,
+      "pack": "daily counter price Dec 11, primebazaartx.com; $2.00/lb",
+      "bulk": []
+     }
+    },
+    "best": 2.0,
+    "worst": 2.0,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "chicken liver",
     "basis": "lb",
     "stores": {
@@ -1432,6 +1729,36 @@
     },
     "best": 2.49,
     "worst": 2.49,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken malai boti, ready to cook, 2 lb tray",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 4.5,
+      "pack": "daily counter price Dec 11, primebazaartx.com; $4.50/lb",
+      "bulk": []
+     }
+    },
+    "best": 4.5,
+    "worst": 4.5,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken party wings, 40 lb box, as-is",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 1.87,
+      "pack": "daily counter price Dec 11, primebazaartx.com; $1.87/lb",
+      "bulk": []
+     }
+    },
+    "best": 1.87,
+    "worst": 1.87,
     "save": 0.0,
     "n": 1
    },
@@ -1496,17 +1823,47 @@
     "n": 1
    },
    {
-    "item": "chicken tenderloins",
+    "item": "chicken tender, 40 lb, custom cut",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 2.5,
+      "pack": "daily counter price Dec 11, primebazaartx.com; $2.50/lb",
+      "bulk": []
+     }
+    },
+    "best": 2.5,
+    "worst": 2.5,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken tenderloins, family pack",
     "basis": "lb",
     "stores": {
      "Aldi": {
       "ppu": 1.49,
-      "pack": "Ad Dec 2-8; per apretty's store ad, not in national transcription",
+      "pack": "Ad Dec 9-15 transcription",
       "bulk": []
      }
     },
     "best": 1.49,
     "worst": 1.49,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken tenders, 40 lb",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 1.75,
+      "pack": "daily counter price Dec 11, primebazaartx.com; $1.75/lb",
+      "bulk": []
+     }
+    },
+    "best": 1.75,
+    "worst": 1.75,
     "save": 0.0,
     "n": 1
    },
@@ -1571,12 +1928,27 @@
     "n": 1
    },
    {
+    "item": "chicken thigh, boneless, 10 lb, custom cut",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 3.0,
+      "pack": "daily counter price Dec 11, primebazaartx.com; $3.00/lb",
+      "bulk": []
+     }
+    },
+    "best": 3.0,
+    "worst": 3.0,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "chicken thigh, boneless, 40 lb box",
     "basis": "lb",
     "stores": {
      "Prime Bazaar": {
       "ppu": 2.0,
-      "pack": "daily counter price; 40 lb box \u2014 $2.00/lb",
+      "pack": "daily counter price Dec 11, primebazaartx.com; $2.00/lb",
       "bulk": []
      }
     },
@@ -1592,6 +1964,21 @@
      "Prime Bazaar": {
       "ppu": 2.57,
       "pack": "daily counter price; 40 lb box, custom cut \u2014 $2.57/lb",
+      "bulk": []
+     }
+    },
+    "best": 2.57,
+    "worst": 2.57,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken thigh, boneless, 40 lb, custom cut",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 2.57,
+      "pack": "daily counter price Dec 11, primebazaartx.com; $2.57/lb",
       "bulk": []
      }
     },
@@ -1661,12 +2048,27 @@
     "n": 1
    },
    {
-    "item": "chicken thighs, boneless skinless, family pack",
+    "item": "chicken thighs, boneless skinless, Hill Country Fare",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 3.22,
+      "pack": "heb.com list Dec 11; avg 3.11 lb",
+      "bulk": []
+     }
+    },
+    "best": 3.22,
+    "worst": 3.22,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken thighs, boneless skinless, antibiotic free, family pack",
     "basis": "lb",
     "stores": {
      "Aldi": {
       "ppu": 2.29,
-      "pack": "Ad Dec 2-8; antibiotic free, family pack",
+      "pack": "Ad Dec 9-15 transcription",
       "bulk": []
      }
     },
@@ -1676,32 +2078,17 @@
     "n": 1
    },
    {
-    "item": "chicken wings, 40 oz",
+    "item": "chicken wing sections, frozen, Great Value, 4 lb",
     "basis": "each",
     "stores": {
-     "Aldi": {
-      "ppu": 4.99,
-      "pack": "Ad Dec 2-8; per passionatepennypincher",
+     "Walmart": {
+      "ppu": 12.44,
+      "pack": "walmart.com online price, crawl ~15h before Dec 11; store variance",
       "bulk": []
      }
     },
-    "best": 4.99,
-    "worst": 4.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "chicken wings, bone-in, Heritage Farm",
-    "basis": "lb",
-    "stores": {
-     "Kroger": {
-      "ppu": 2.29,
-      "pack": "Ad Dec 2-8; or boneless chicken breast same price",
-      "bulk": []
-     }
-    },
-    "best": 2.29,
-    "worst": 2.29,
+    "best": 12.44,
+    "worst": 12.44,
     "save": 0.0,
     "n": 1
    },
@@ -1721,32 +2108,17 @@
     "n": 1
    },
    {
-    "item": "chicken, Just Bare frozen, 19.2-24 oz",
+    "item": "chicken, frozen, Tyson, 16-26 oz",
     "basis": "each",
     "stores": {
      "Kroger": {
-      "ppu": 9.99,
-      "pack": "Ad Dec 2-8, with coupon: $1 Super Saver digital, shelf $10.99",
+      "ppu": 5.99,
+      "pack": "Ad Dec 9-15; with coupon - clip in Kroger app; UNVERIFIED digital",
       "bulk": []
      }
     },
-    "best": 9.99,
-    "worst": 9.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "chicken, deli fried/baked, 8-piece",
-    "basis": "each",
-    "stores": {
-     "Kroger": {
-      "ppu": 8.99,
-      "pack": "Ad Dec 2-8; 2 breasts, 2 thighs, 2 wings, 2 drumsticks",
-      "bulk": []
-     }
-    },
-    "best": 8.99,
-    "worst": 8.99,
+    "best": 5.99,
+    "worst": 5.99,
     "save": 0.0,
     "n": 1
    },
@@ -1837,21 +2209,6 @@
     },
     "best": 1.87,
     "worst": 1.87,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "chicken, whole, Heritage Farm, bone-in",
-    "basis": "lb",
-    "stores": {
-     "Kroger": {
-      "ppu": 1.29,
-      "pack": "Ad Dec 2-8",
-      "bulk": []
-     }
-    },
-    "best": 1.29,
-    "worst": 1.29,
     "save": 0.0,
     "n": 1
    },
@@ -1991,6 +2348,21 @@
     "n": 1
    },
    {
+    "item": "goat meat, boneless",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 11.99,
+      "pack": "daily counter price Dec 11, primebazaartx.com",
+      "bulk": []
+     }
+    },
+    "best": 11.99,
+    "worst": 11.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "goat meat, curry cut",
     "basis": "lb",
     "stores": {
@@ -2096,6 +2468,21 @@
     "n": 1
    },
    {
+    "item": "ground beef",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 5.99,
+      "pack": "Fresh Zabiha Halal ground beef 80/20, 1 lb",
+      "bulk": []
+     }
+    },
+    "best": 5.99,
+    "worst": 5.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "ground beef chuck, 80% lean, H-E-B, Texas-Size Pack",
     "basis": "lb",
     "stores": {
@@ -2107,21 +2494,6 @@
     },
     "best": 4.69,
     "worst": 4.69,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "ground beef patties, frozen, Kroger, 73% lean, 2 lb",
-    "basis": "each",
-    "stores": {
-     "Kroger": {
-      "ppu": 9.0,
-      "pack": "Ad Dec 2-8; $4.50/lb",
-      "bulk": []
-     }
-    },
-    "best": 9.0,
-    "worst": 9.0,
     "save": 0.0,
     "n": 1
    },
@@ -2141,6 +2513,66 @@
     "n": 1
    },
    {
+    "item": "ground beef, 73% lean, 10 lb roll",
+    "basis": "lb",
+    "stores": {
+     "Walmart": {
+      "ppu": 3.89,
+      "pack": "walmart.com online price, crawl ~15h before Dec 11; rollback $3.89/lb; store variance",
+      "bulk": []
+     }
+    },
+    "best": 3.89,
+    "worst": 3.89,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "ground beef, 73% lean, 3 lb roll",
+    "basis": "lb",
+    "stores": {
+     "Walmart": {
+      "ppu": 4.81,
+      "pack": "walmart.com online price, crawl ~15h before Dec 11; $4.81/lb; store variance",
+      "bulk": []
+     }
+    },
+    "best": 4.81,
+    "worst": 4.81,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "ground beef, 73% lean, 5 lb",
+    "basis": "lb",
+    "stores": {
+     "Aldi": {
+      "ppu": 4.29,
+      "pack": "Usual price per apretty Dec 9-15 roundup; $4.29/lb",
+      "bulk": []
+     }
+    },
+    "best": 4.29,
+    "worst": 4.29,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "ground beef, 73% lean, Hill Country Fare, 1 lb",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 4.89,
+      "pack": "heb.com list Dec 11; price cut",
+      "bulk": []
+     }
+    },
+    "best": 4.89,
+    "worst": 4.89,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "ground beef, 73% lean, Hill Country Fare, 3 lb",
     "basis": "lb",
     "stores": {
@@ -2152,21 +2584,6 @@
     },
     "best": 4.63,
     "worst": 4.63,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "ground beef, 73%, 5 lb chub",
-    "basis": "lb",
-    "stores": {
-     "Aldi": {
-      "ppu": 2.79,
-      "pack": "Ad Dec 2-8; $2.79/lb",
-      "bulk": []
-     }
-    },
-    "best": 2.79,
-    "worst": 2.79,
     "save": 0.0,
     "n": 1
    },
@@ -2201,6 +2618,51 @@
     "n": 1
    },
    {
+    "item": "ground beef, 80% lean, 3 lb",
+    "basis": "lb",
+    "stores": {
+     "Kroger": {
+      "ppu": 4.99,
+      "pack": "Ad Dec 9-15; $4.99/lb, with card",
+      "bulk": []
+     }
+    },
+    "best": 4.99,
+    "worst": 4.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "ground beef, 80% lean, Hill Country Fare, 1 lb",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 5.99,
+      "pack": "heb.com list Dec 11",
+      "bulk": []
+     }
+    },
+    "best": 5.99,
+    "worst": 5.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "ground beef, 80% lean, Natural Angus, 16 oz",
+    "basis": "each",
+    "stores": {
+     "H-E-B": {
+      "ppu": 5.99,
+      "pack": "Ad Dec 9-15 transcription",
+      "bulk": []
+     }
+    },
+    "best": 5.99,
+    "worst": 5.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "ground beef, 80/20, 1 lb tray",
     "basis": "lb",
     "stores": {
@@ -2221,7 +2683,7 @@
     "stores": {
      "Prime Bazaar": {
       "ppu": 5.0,
-      "pack": "daily counter price; 10 lb pack \u2014 $5.00/lb; DOWN from $53.99 on Nov 30",
+      "pack": "daily counter price Dec 11, primebazaartx.com; $5.00/lb",
       "bulk": []
      }
     },
@@ -2246,6 +2708,21 @@
     "n": 1
    },
    {
+    "item": "ground beef, 80/20, 3 lb roll",
+    "basis": "lb",
+    "stores": {
+     "Walmart": {
+      "ppu": 5.48,
+      "pack": "walmart.com online price Dec 4; $5.48/lb; varies by store, spot-check in app",
+      "bulk": []
+     }
+    },
+    "best": 5.48,
+    "worst": 5.48,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "ground beef, 80/20, 5 lb roll",
     "basis": "lb",
     "stores": {
@@ -2257,6 +2734,21 @@
     },
     "best": 4.99,
     "worst": 4.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "ground beef, 85% lean, organic grass fed",
+    "basis": "lb",
+    "stores": {
+     "Aldi": {
+      "ppu": 5.99,
+      "pack": "Usual price per apretty Dec 9-15 roundup",
+      "bulk": []
+     }
+    },
+    "best": 5.99,
+    "worst": 5.99,
     "save": 0.0,
     "n": 1
    },
@@ -2276,6 +2768,36 @@
     "n": 1
    },
    {
+    "item": "ground beef, 90/10 lean",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 7.99,
+      "pack": "daily counter price Dec 11, primebazaartx.com",
+      "bulk": []
+     }
+    },
+    "best": 7.99,
+    "worst": 7.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "ground beef, 90/10 lean, 10 lb",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 6.5,
+      "pack": "daily counter price Dec 11, primebazaartx.com; $6.50/lb",
+      "bulk": []
+     }
+    },
+    "best": 6.5,
+    "worst": 6.5,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "ground beef, 90/10, 10 lb",
     "basis": "lb",
     "stores": {
@@ -2287,21 +2809,6 @@
     },
     "best": 6.5,
     "worst": 6.5,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "ground beef, 93% lean, 1 lb roll",
-    "basis": "lb",
-    "stores": {
-     "Kroger": {
-      "ppu": 6.99,
-      "pack": "Ad Dec 2-8",
-      "bulk": []
-     }
-    },
-    "best": 6.99,
-    "worst": 6.99,
     "save": 0.0,
     "n": 1
    },
@@ -2326,7 +2833,7 @@
     "stores": {
      "Prime Bazaar": {
       "ppu": 3.0,
-      "pack": "daily counter price; 10 lb pack \u2014 $3.00/lb",
+      "pack": "daily counter price Dec 11, primebazaartx.com; $3.00/lb",
       "bulk": []
      }
     },
@@ -2356,7 +2863,7 @@
     "stores": {
      "Prime Bazaar": {
       "ppu": 3.0,
-      "pack": "daily counter price; 10 lb pack \u2014 $3.00/lb",
+      "pack": "daily counter price Dec 11, primebazaartx.com; $3.00/lb",
       "bulk": []
      }
     },
@@ -2371,7 +2878,7 @@
     "stores": {
      "Prime Bazaar": {
       "ppu": 3.0,
-      "pack": "daily counter price; 40 lb box \u2014 $3.00/lb",
+      "pack": "daily counter price Dec 11, primebazaartx.com; $3.00/lb",
       "bulk": []
      }
     },
@@ -2396,12 +2903,42 @@
     "n": 1
    },
    {
+    "item": "ground goat (keema)",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 10.99,
+      "pack": "daily counter price Dec 11, primebazaartx.com",
+      "bulk": []
+     }
+    },
+    "best": 10.99,
+    "worst": 10.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "ground lamb",
     "basis": "lb",
     "stores": {
      "Prime Bazaar": {
       "ppu": 10.99,
       "pack": "Per lb; daily counter price",
+      "bulk": []
+     }
+    },
+    "best": 10.99,
+    "worst": 10.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "ground lamb (keema)",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 10.99,
+      "pack": "daily counter price Dec 11, primebazaartx.com",
       "bulk": []
      }
     },
@@ -2486,6 +3023,21 @@
     "n": 1
    },
    {
+    "item": "lamb loin chops",
+    "basis": "lb",
+    "stores": {
+     "Aldi": {
+      "ppu": 10.99,
+      "pack": "Ad Dec 9-15 transcription; seasonal",
+      "bulk": []
+     }
+    },
+    "best": 10.99,
+    "worst": 10.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "lamb meat curry cut",
     "basis": "lb",
     "stores": {
@@ -2531,6 +3083,21 @@
     "n": 1
    },
    {
+    "item": "lamb rack, frenched",
+    "basis": "lb",
+    "stores": {
+     "Aldi": {
+      "ppu": 11.99,
+      "pack": "Ad Dec 9-15 transcription; seasonal",
+      "bulk": []
+     }
+    },
+    "best": 11.99,
+    "worst": 11.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "lamb rib",
     "basis": "lb",
     "stores": {
@@ -2557,6 +3124,36 @@
     },
     "best": 10.99,
     "worst": 10.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "lamb, boneless",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 11.99,
+      "pack": "daily counter price Dec 11, primebazaartx.com",
+      "bulk": []
+     }
+    },
+    "best": 11.99,
+    "worst": 11.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "lunch meat, Hillshire Farm, 7-9 oz",
+    "basis": "each",
+    "stores": {
+     "Kroger": {
+      "ppu": 2.99,
+      "pack": "3-day sale Sat-Mon Dec 12-14",
+      "bulk": []
+     }
+    },
+    "best": 2.99,
+    "worst": 2.99,
     "save": 0.0,
     "n": 1
    },
@@ -2696,6 +3293,21 @@
     "n": 1
    },
    {
+    "item": "whole chicken, 40 lb, custom cut",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 2.07,
+      "pack": "daily counter price Dec 11, primebazaartx.com; $2.07/lb",
+      "bulk": []
+     }
+    },
+    "best": 2.07,
+    "worst": 2.07,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "whole chicken, each",
     "basis": "each",
     "stores": {
@@ -2707,6 +3319,21 @@
     },
     "best": 9.99,
     "worst": 9.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "whole chickens, 3 pack, cut your way",
+    "basis": "each",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 9.33,
+      "pack": "daily counter price Dec 11, primebazaartx.com",
+      "bulk": []
+     }
+    },
+    "best": 9.33,
+    "worst": 9.33,
     "save": 0.0,
     "n": 1
    },
@@ -2778,6 +3405,26 @@
     "n": 2
    },
    {
+    "item": "potatoes, russet, 10 lb",
+    "basis": "each",
+    "stores": {
+     "Kroger": {
+      "ppu": 5.0,
+      "pack": "Regular price per apretty Dec 9-15 roundup",
+      "bulk": []
+     },
+     "Aldi": {
+      "ppu": 4.95,
+      "pack": "Usual price per apretty Dec 9-15 roundup",
+      "bulk": []
+     }
+    },
+    "best": 4.95,
+    "worst": 5.0,
+    "save": 0.05,
+    "n": 2
+   },
+   {
     "item": "Park & Pickup food distribution (by appointment)",
     "basis": "each",
     "stores": {
@@ -2793,87 +3440,12 @@
     "n": 1
    },
    {
-    "item": "beet",
-    "basis": "lb",
-    "stores": {
-     "Big Basket": {
-      "ppu": 0.49,
-      "pack": "Weekly Sale Dec 3-7",
-      "bulk": []
-     }
-    },
-    "best": 0.49,
-    "worst": 0.49,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "carrot bags, 1 lb",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 0.5,
-      "pack": "Weekly Sale Dec 3-7, 2 for $1.00, 1 lb bags",
-      "bulk": []
-     }
-    },
-    "best": 0.5,
-    "worst": 0.5,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "carrots, baby, organic, 2 lb",
-    "basis": "each",
-    "stores": {
-     "H-E-B": {
-      "ppu": 2.97,
-      "pack": "Ad Dec 2-8; H-E-B Organics, Texas-Size Pack",
-      "bulk": []
-     }
-    },
-    "best": 2.97,
-    "worst": 2.97,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "catfish fillets",
-    "basis": "lb",
-    "stores": {
-     "H-E-B": {
-      "ppu": 6.97,
-      "pack": "Ad Dec 2-8; Texas catfish fillets, responsibly farmed, save up to $1.30/lb",
-      "bulk": []
-     }
-    },
-    "best": 6.97,
-    "worst": 6.97,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "cilantro",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 0.25,
-      "pack": "Weekly Sale Dec 3-7, 4 for $1.00",
-      "bulk": []
-     }
-    },
-    "best": 0.25,
-    "worst": 0.25,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "client-choice food distribution (appointment, must pre-qualify)",
     "basis": "each",
     "stores": {
      "Mamie George Community Center": {
       "ppu": 0.0,
-      "pack": "Mon Dec 7, 12:00-2:30pm; Tue Dec 8 and Wed Dec 9, 9:00am-2:30pm. 1111 Collins Road, Richmond. Shop for own groceries by appointment; must pre-qualify. Monthly Community Food Fair is Sat Dec 19, 9:30am-12:00pm \u2014 outside this window, confirmed (NOT Dec 12).",
+      "pack": "Mon Dec 14, 12:00-2:30pm; Tue Dec 15 and Wed Dec 16, 9:00am-2:30pm. 1111 Collins Road, Richmond. Appointment and pre-qualify required.",
       "bulk": []
      }
     },
@@ -2898,17 +3470,17 @@
     "n": 1
    },
    {
-    "item": "dudhi, regular",
-    "basis": "lb",
+    "item": "cucumbers, mini seedless, 16 oz",
+    "basis": "each",
     "stores": {
-     "Big Basket": {
-      "ppu": 0.5,
-      "pack": "Weekly Sale Dec 3-7",
+     "H-E-B": {
+      "ppu": 1.47,
+      "pack": "Ad Dec 9-15; sale on heb.com",
       "bulk": []
      }
     },
-    "best": 0.5,
-    "worst": 0.5,
+    "best": 1.47,
+    "worst": 1.47,
     "save": 0.0,
     "n": 1
    },
@@ -2928,21 +3500,6 @@
     "n": 1
    },
    {
-    "item": "ginger, organic",
-    "basis": "lb",
-    "stores": {
-     "Big Basket": {
-      "ppu": 1.49,
-      "pack": "Weekly Sale Dec 3-7, organic ginger",
-      "bulk": []
-     }
-    },
-    "best": 1.49,
-    "worst": 1.49,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "green Thai chili",
     "basis": "lb",
     "stores": {
@@ -2954,6 +3511,21 @@
     },
     "best": 0.99,
     "worst": 0.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "hilsa fish",
+    "basis": "each",
+    "stores": {
+     "Al Aqsa Bangla Bazaar": {
+      "ppu": 5.99,
+      "pack": "End of the Year Sale, fish sale starting from $5.99 each (starting price, size not stated); free hilsa Fri-Sun with in-store purchase $100-$300",
+      "bulk": []
+     }
+    },
+    "best": 5.99,
+    "worst": 5.99,
     "save": 0.0,
     "n": 1
    },
@@ -2988,6 +3560,36 @@
     "n": 1
    },
    {
+    "item": "hilsa fish, free with purchase",
+    "basis": "each",
+    "stores": {
+     "Al Aqsa Bangla Bazaar": {
+      "ppu": 0.0,
+      "pack": "FREE hilsa Fri, Sat & Sun with in-store purchase of $100-$300, End of the Year Sale",
+      "bulk": []
+     }
+    },
+    "best": 0.0,
+    "worst": 0.0,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "katla fish",
+    "basis": "each",
+    "stores": {
+     "Al Aqsa Bangla Bazaar": {
+      "ppu": 5.99,
+      "pack": "End of the Year Sale, fish sale starting from $5.99 each (starting price, size not stated); free hilsa Fri-Sun with in-store purchase $100-$300",
+      "bulk": []
+     }
+    },
+    "best": 5.99,
+    "worst": 5.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "maggi sauce, no onion no garlic",
     "basis": "each",
     "stores": {
@@ -2999,6 +3601,21 @@
     },
     "best": 3.99,
     "worst": 3.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "magur fish",
+    "basis": "each",
+    "stores": {
+     "Al Aqsa Bangla Bazaar": {
+      "ppu": 5.99,
+      "pack": "End of the Year Sale, fish sale starting from $5.99 each (starting price, size not stated); free hilsa Fri-Sun with in-store purchase $100-$300",
+      "bulk": []
+     }
+    },
+    "best": 5.99,
+    "worst": 5.99,
     "save": 0.0,
     "n": 1
    },
@@ -3023,27 +3640,12 @@
     "stores": {
      "Aldi": {
       "ppu": 2.69,
-      "pack": "Ad Dec 2-8",
+      "pack": "Ad Dec 9-15 transcription; price drop",
       "bulk": []
      }
     },
     "best": 2.69,
     "worst": 2.69,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "mandarins, seedless, 5 lb bag",
-    "basis": "each",
-    "stores": {
-     "Kroger": {
-      "ppu": 4.99,
-      "pack": "Ad Dec 2-8; Halos per iHeartKroger, Adorbs per Southern Savers",
-      "bulk": []
-     }
-    },
-    "best": 4.99,
-    "worst": 4.99,
     "save": 0.0,
     "n": 1
    },
@@ -3063,6 +3665,21 @@
     "n": 1
    },
    {
+    "item": "mrigel fish",
+    "basis": "each",
+    "stores": {
+     "Al Aqsa Bangla Bazaar": {
+      "ppu": 5.99,
+      "pack": "End of the Year Sale, fish sale starting from $5.99 each (starting price, size not stated); free hilsa Fri-Sun with in-store purchase $100-$300",
+      "bulk": []
+     }
+    },
+    "best": 5.99,
+    "worst": 5.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "naan, garlic",
     "basis": "each",
     "stores": {
@@ -3074,21 +3691,6 @@
     },
     "best": 5.99,
     "worst": 5.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "onion, yellow",
-    "basis": "lb",
-    "stores": {
-     "Big Basket": {
-      "ppu": 0.39,
-      "pack": "Weekly Sale Dec 3-7, loose",
-      "bulk": []
-     }
-    },
-    "best": 0.39,
-    "worst": 0.39,
     "save": 0.0,
     "n": 1
    },
@@ -3108,17 +3710,32 @@
     "n": 1
    },
    {
-    "item": "plum tomatoes",
-    "basis": "lb",
+    "item": "potatoes, baby gold, 1.5 lb bag",
+    "basis": "each",
     "stores": {
-     "Big Basket": {
-      "ppu": 1.49,
-      "pack": "Weekly Sale Dec 3-7, Roma tomato",
+     "H-E-B": {
+      "ppu": 1.97,
+      "pack": "Ad Dec 9-15; sale on heb.com",
       "bulk": []
      }
     },
-    "best": 1.49,
-    "worst": 1.49,
+    "best": 1.97,
+    "worst": 1.97,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "potatoes, bite-size medley, 24 oz",
+    "basis": "each",
+    "stores": {
+     "Aldi": {
+      "ppu": 2.79,
+      "pack": "Ad Dec 9-15 transcription",
+      "bulk": []
+     }
+    },
+    "best": 2.79,
+    "worst": 2.79,
     "save": 0.0,
     "n": 1
    },
@@ -3126,14 +3743,14 @@
     "item": "potatoes, russet, 5 lb bag",
     "basis": "each",
     "stores": {
-     "H-E-B": {
-      "ppu": 1.97,
-      "pack": "Ad Dec 2-8; H-E-B Texas Roots, 5 lb bag, less than 40c/lb",
+     "Walmart": {
+      "ppu": 2.47,
+      "pack": "walmart.com online price, crawl ~15h before Dec 11; rollback; store variance",
       "bulk": []
      }
     },
-    "best": 1.97,
-    "worst": 1.97,
+    "best": 2.47,
+    "worst": 2.47,
     "save": 0.0,
     "n": 1
    },
@@ -3153,47 +3770,17 @@
     "n": 1
    },
    {
-    "item": "red onion",
-    "basis": "lb",
+    "item": "rohu fish",
+    "basis": "each",
     "stores": {
-     "Big Basket": {
-      "ppu": 0.69,
-      "pack": "Weekly Sale Dec 3-7, loose",
+     "Al Aqsa Bangla Bazaar": {
+      "ppu": 5.99,
+      "pack": "End of the Year Sale, fish sale starting from $5.99 each (starting price, size not stated); free hilsa Fri-Sun with in-store purchase $100-$300",
       "bulk": []
      }
     },
-    "best": 0.69,
-    "worst": 0.69,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "red potato",
-    "basis": "lb",
-    "stores": {
-     "Big Basket": {
-      "ppu": 0.79,
-      "pack": "Weekly Sale Dec 3-7, loose",
-      "bulk": []
-     }
-    },
-    "best": 0.79,
-    "worst": 0.79,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "small green chillies",
-    "basis": "lb",
-    "stores": {
-     "Big Basket": {
-      "ppu": 1.49,
-      "pack": "Weekly Sale Dec 3-7, small chilli",
-      "bulk": []
-     }
-    },
-    "best": 1.49,
-    "worst": 1.49,
+    "best": 5.99,
+    "worst": 5.99,
     "save": 0.0,
     "n": 1
    },
@@ -3213,17 +3800,17 @@
     "n": 1
    },
    {
-    "item": "squash, butternut or spaghetti",
-    "basis": "lb",
+    "item": "tilapia fish",
+    "basis": "each",
     "stores": {
-     "Aldi": {
-      "ppu": 0.89,
-      "pack": "Ad Dec 2-8",
+     "Al Aqsa Bangla Bazaar": {
+      "ppu": 5.99,
+      "pack": "End of the Year Sale, fish sale starting from $5.99 each (starting price, size not stated); free hilsa Fri-Sun with in-store purchase $100-$300",
       "bulk": []
      }
     },
-    "best": 0.89,
-    "worst": 0.89,
+    "best": 5.99,
+    "worst": 5.99,
     "save": 0.0,
     "n": 1
    },
@@ -3258,6 +3845,21 @@
     "n": 1
    },
    {
+    "item": "tomatoes, Campari, 16 oz",
+    "basis": "each",
+    "stores": {
+     "H-E-B": {
+      "ppu": 1.97,
+      "pack": "Ad Dec 9-15; sale on heb.com",
+      "bulk": []
+     }
+    },
+    "best": 1.97,
+    "worst": 1.97,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "tomatoes, diced, 14.5 oz can",
     "basis": "each",
     "stores": {
@@ -3284,21 +3886,6 @@
     },
     "best": 0.49,
     "worst": 0.49,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "white potato",
-    "basis": "lb",
-    "stores": {
-     "Big Basket": {
-      "ppu": 0.79,
-      "pack": "Weekly Sale Dec 3-7, loose",
-      "bulk": []
-     }
-    },
-    "best": 0.79,
-    "worst": 0.79,
     "save": 0.0,
     "n": 1
    }
@@ -3376,21 +3963,6 @@
     },
     "best": 4.99,
     "worst": 4.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "oil, canola, Kroger, 48 oz",
-    "basis": "each",
-    "stores": {
-     "Kroger": {
-      "ppu": 3.99,
-      "pack": "Ad Dec 2-8",
-      "bulk": []
-     }
-    },
-    "best": 3.99,
-    "worst": 3.99,
     "save": 0.0,
     "n": 1
    },
@@ -3513,6 +4085,21 @@
     "worst": 1.02,
     "save": 0.0,
     "n": 1
+   },
+   {
+    "item": "vegetable oil, Hill Country Fare, 48 oz",
+    "basis": "each",
+    "stores": {
+     "H-E-B": {
+      "ppu": 3.2,
+      "pack": "heb.com list Dec 11; price cut",
+      "bulk": []
+     }
+    },
+    "best": 3.2,
+    "worst": 3.2,
+    "save": 0.0,
+    "n": 1
    }
   ],
   "Dairy, frozen & breads": [
@@ -3582,17 +4169,17 @@
     "n": 1
    },
    {
-    "item": "cheese, Kroger, 12-16 oz",
+    "item": "cheese, Kroger, 32 oz",
     "basis": "each",
     "stores": {
      "Kroger": {
-      "ppu": 2.99,
-      "pack": "Ad Dec 2-8",
+      "ppu": 4.99,
+      "pack": "Ad Dec 9-15; with coupon - clip in Kroger app; UNVERIFIED digital",
       "bulk": []
      }
     },
-    "best": 2.99,
-    "worst": 2.99,
+    "best": 4.99,
+    "worst": 4.99,
     "save": 0.0,
     "n": 1
    },
@@ -3612,21 +4199,6 @@
     "n": 1
    },
    {
-    "item": "cheese, natural chunk, Hill Country Fare, 16 oz",
-    "basis": "each",
-    "stores": {
-     "H-E-B": {
-      "ppu": 2.99,
-      "pack": "Ad Dec 2-8",
-      "bulk": []
-     }
-    },
-    "best": 2.99,
-    "worst": 2.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "coffee, Nescafe Gold Blend 95 g",
     "basis": "each",
     "stores": {
@@ -3642,12 +4214,12 @@
     "n": 1
    },
    {
-    "item": "cream cheese, Happy Farms, 8 oz",
+    "item": "cream cheese, 8 oz",
     "basis": "each",
     "stores": {
      "Aldi": {
       "ppu": 1.45,
-      "pack": "Ad Dec 2-8",
+      "pack": "Ad Dec 9-15 transcription",
       "bulk": []
      }
     },
@@ -4137,6 +4709,21 @@
     "n": 1
    },
    {
+    "item": "yogurt, 32 oz",
+    "basis": "each",
+    "stores": {
+     "Aldi": {
+      "ppu": 2.99,
+      "pack": "Usual price per apretty Dec 9-15 roundup",
+      "bulk": []
+     }
+    },
+    "best": 2.99,
+    "worst": 2.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "yogurt, Desi whole milk 4 lb",
     "basis": "each",
     "stores": {
@@ -4157,7 +4744,7 @@
     "stores": {
      "Kroger": {
       "ppu": 1.0,
-      "pack": "Ad Dec 2-8, with coupon: 10/$12 shelf, $2/10 Super Saver digital = $1.00 ea final",
+      "pack": "Ad Dec 9-15; 10/$12 minus $2/10 with coupon - clip in Kroger app; UNVERIFIED digital",
       "bulk": []
      }
     },
@@ -4213,6 +4800,26 @@
    }
   ],
   "Grains, rice & flour": [
+   {
+    "item": "flour, all-purpose, 5 lb",
+    "basis": "each",
+    "stores": {
+     "Walmart": {
+      "ppu": 1.97,
+      "pack": "5 lb bag; APNL local-Walmart regular price, NOT the Sugar Land Hwy 6 store; down from $2.38",
+      "bulk": []
+     },
+     "Aldi": {
+      "ppu": 2.15,
+      "pack": "Usual price per apretty Dec 9-15 roundup",
+      "bulk": []
+     }
+    },
+    "best": 1.97,
+    "worst": 2.15,
+    "save": 0.18,
+    "n": 2
+   },
    {
     "item": "atta, Aashirvaad Select",
     "basis": "each",
@@ -4364,36 +4971,6 @@
     "n": 1
    },
    {
-    "item": "flour, all-purpose, 5 lb",
-    "basis": "each",
-    "stores": {
-     "Walmart": {
-      "ppu": 1.97,
-      "pack": "5 lb bag; APNL local-Walmart regular price, NOT the Sugar Land Hwy 6 store; down from $2.38",
-      "bulk": []
-     }
-    },
-    "best": 1.97,
-    "worst": 1.97,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "flour, all-purpose, Baker's Corner, 5 lb",
-    "basis": "each",
-    "stores": {
-     "Aldi": {
-      "ppu": 1.85,
-      "pack": "Ad Dec 2-8",
-      "bulk": []
-     }
-    },
-    "best": 1.85,
-    "worst": 1.85,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "flour, all-purpose, Great Value, 5 lb",
     "basis": "each",
     "stores": {
@@ -4428,13 +5005,13 @@
     "basis": "each",
     "stores": {
      "Kroger": {
-      "ppu": 2.0,
-      "pack": "Ad Dec 2-8; or brown/powdered sugar 2 lb same price",
+      "ppu": 2.59,
+      "pack": "Regular price per apretty Dec 9-15 roundup",
       "bulk": []
      }
     },
-    "best": 2.0,
-    "worst": 2.0,
+    "best": 2.59,
+    "worst": 2.59,
     "save": 0.0,
     "n": 1
    },
@@ -4621,49 +5198,29 @@
   ],
   "Other groceries": [
    {
-    "item": "free food distribution",
-    "basis": "each",
+    "item": "bananas",
+    "basis": "lb",
     "stores": {
-     "East Fort Bend Human Needs Ministry": {
-      "ppu": 0.0,
-      "pack": "Interfaith Food Pantry, 435 Stafford Run, Stafford \u2014 Tue/Thu/Fri 10:00am-12:30pm (Dec 1, 3, 4, 8, 10 in window); photo ID + proof of address required; once per week; ~3-4 days of food",
+     "Walmart": {
+      "ppu": 0.5,
+      "pack": "APNL local-Walmart regular price, NOT the Sugar Land Hwy 6 store",
       "bulk": []
      },
-     "India House Houston": {
-      "ppu": 0.0,
-      "pack": "Free food distribution, 8888 W Bellfort, Houston \u2014 Wed Dec 9, 10:30-11:30am; first 250 families, arrive early (token may close before 10:30am); food regardless of citizenship/race/status; next Dec 23",
+     "Aldi": {
+      "ppu": 0.44,
+      "pack": "Usual price per apretty, undated",
       "bulk": []
      },
-     "CCSC Emergency Aid Southwest": {
-      "ppu": 0.0,
-      "pack": "Emergency Services Southwest, 6856 Bellaire Blvd, Houston \u2014 Mon/Tue/Thu/Fri 10:00am-2:00pm, Sat 9:00am-12:00pm (Dec 1, 2, 3, 4, 5, 7, 8, 9, 10 in window); 5-day food packages, first-come first-served, daily limit, arrive early; ID requested but not required for USDA foods. CAVEAT: CCSC serves only 29 listed ZIP codes and 77477 is NOT among them \u2014 a Stafford resident may be turned away; call 211 for the nearest pantry that serves 77477",
-      "bulk": []
-     },
-     "Mamie George Community Center": {
-      "ppu": 0.0,
-      "pack": "Catholic Charities Fort Bend, 1111 Collins Rd, Richmond \u2014 drive-through Tue 4:30-6:30pm (Dec 1, 8) and Thu 8:30-11:30am (Dec 3, 10); Client Choice Mon 12:00-2:30pm, Tue/Wed 9:00am-2:30pm by appointment, must pre-qualify; monthly community food fair Sat Dec 19, 9:30am-12pm (outside this window)",
-      "bulk": []
-     },
-     "My Brother's Keeper Outreach Center": {
-      "ppu": 0.0,
-      "pack": "NEW org this run \u2014 Food Pantry, 12621 Bissonnet St, Houston TX 77099 \u2014 Mon/Wed/Fri 10:00am-1:30pm (Dec 2, 4, 7, 9 in window); walk-ins welcome, first-come first-served; proof of Harris or Fort Bend County residency + photo ID required; once per 30 days; also a Houston Food Bank Food for Change market. Christmas outreach enrollment Nov 16-Dec 16, 2026 (in person). Address: most sources list 12621 Bissonnet; Harris County page lists 12713 Bissonnet \u2014 confirm before going",
-      "bulk": []
-     },
-     "Second Mile Mission Center": {
-      "ppu": 0.0,
-      "pack": "Choice Food Pantry, 1135 Highway 90A, Missouri City \u2014 Park & Pickup program and mobile pantry events; NO published pickup schedule \u2014 call first; office Mon-Fri 10am-4pm",
-      "bulk": []
-     },
-     "ICNA Relief Halal Food Pantry": {
-      "ppu": 0.0,
-      "pack": "Halal pantry, 5645 Hillcroft Ave Ste 405, Houston \u2014 hours could NOT be re-confirmed on icnarelief.org this run; secondary listings conflict (Tue-Fri 4:00-6:00pm vs 4:15-6:30pm, Sat 12:00-2:00pm); registration/by-appointment only, registered clients; call first",
+     "Kroger": {
+      "ppu": 0.55,
+      "pack": "Regular price per apretty Dec 9-15 roundup",
       "bulk": []
      }
     },
-    "best": 0.0,
-    "worst": 0.0,
-    "save": 0.0,
-    "n": 7
+    "best": 0.44,
+    "worst": 0.55,
+    "save": 0.11,
+    "n": 3
    },
    {
     "item": "milk, whole, gallon",
@@ -4706,77 +5263,17 @@
     "n": 2
    },
    {
-    "item": "blackberries, 6 oz",
-    "basis": "each",
-    "stores": {
-     "H-E-B": {
-      "ppu": 1.77,
-      "pack": "Ad Dec 2-8; or jumbo round mangos same price",
-      "bulk": []
-     },
-     "Aldi": {
-      "ppu": 1.49,
-      "pack": "Ad Dec 2-8",
-      "bulk": []
-     }
-    },
-    "best": 1.49,
-    "worst": 1.77,
-    "save": 0.28,
-    "n": 2
-   },
-   {
-    "item": "bananas",
-    "basis": "lb",
-    "stores": {
-     "Walmart": {
-      "ppu": 0.5,
-      "pack": "APNL local-Walmart regular price, NOT the Sugar Land Hwy 6 store",
-      "bulk": []
-     },
-     "Aldi": {
-      "ppu": 0.44,
-      "pack": "Usual price per apretty, undated",
-      "bulk": []
-     }
-    },
-    "best": 0.44,
-    "worst": 0.5,
-    "save": 0.06,
-    "n": 2
-   },
-   {
-    "item": "Campbell's soup",
-    "basis": "each",
-    "stores": {
-     "Walmart": {
-      "ppu": 1.0,
-      "pack": "cream of soups; APNL local-Walmart check, NOT Sugar Land",
-      "bulk": []
-     },
-     "Dollar General": {
-      "ppu": 1.0,
-      "pack": "with coupon. Holiday food Spend $15 Save $5 instantly (thru Dec 24); $1.00 sale price, Cream Soup",
-      "bulk": []
-     }
-    },
-    "best": 1.0,
-    "worst": 1.0,
-    "save": 0.0,
-    "n": 2
-   },
-   {
     "item": "drive-through food distribution",
     "basis": "each",
     "stores": {
      "Mamie George Community Center": {
       "ppu": 0.0,
-      "pack": "Tue Dec 8, 4:30-6:30pm. 1111 Collins Road, Richmond. Community Food Distribution, no appointment necessary; one distribution per week per household; fresh produce, bakery, proteins, dairy, shelf-stable.",
+      "pack": "Tue Dec 15, 4:30-6:30pm. 1111 Collins Road, Richmond. No appointment for drive-through; fresh produce, proteins, dairy, shelf-stable.",
       "bulk": []
      },
      "Buddhist Tzu Chi Foundation": {
       "ppu": 0.0,
-      "pack": "NEW FIND this run. Sat Dec 5, 6200 Corporate Dr, Houston 77036. International Management District lists a Tzu Chi drive-through food distribution on Dec 5; Harris County Public Health Nov 2026 resource list gives the standing schedule as 1st and 3rd Saturday, 10:00am, free groceries with Houston Food Bank. UNVERIFIED: time and details not confirmed on Tzu Chi's own page (tzuchi.us) this run \u2014 the IMD page body did not render details. Call-first.",
+      "pack": "Sat Dec 19, 10:00am (standing 1st and 3rd Saturday schedule per county resource list; not confirmed on org page this run - call first). 6200 Corporate Dr, Houston.",
       "bulk": []
      }
     },
@@ -4821,62 +5318,17 @@
     "n": 1
    },
    {
-    "item": "Febreze Bathroom air freshener",
+    "item": "Campbell's soup",
     "basis": "each",
     "stores": {
      "Walmart": {
-      "ppu": 0.94,
-      "pack": "with coupon. Walmart Cash offer, reg $3.44; $2.50 Walmart Cash back",
+      "ppu": 1.0,
+      "pack": "cream of soups; APNL local-Walmart check, NOT Sugar Land",
       "bulk": []
      }
     },
-    "best": 0.94,
-    "worst": 0.94,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "Gain laundry detergent",
-    "basis": "each",
-    "stores": {
-     "Dollar General": {
-      "ppu": 3.33,
-      "pack": "with coupon. 3 for $10 sale, no coupon needed; reg ~$9.95 each, varies by variety",
-      "bulk": []
-     }
-    },
-    "best": 3.33,
-    "worst": 3.33,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "Purex liquid laundry detergent",
-    "basis": "each",
-    "stores": {
-     "Dollar General": {
-      "ppu": 8.0,
-      "pack": "with coupon. $2.00 off Purex digital (manufacturer, exp 12/05/26), shelf $10.00; 128-150 oz",
-      "bulk": []
-     }
-    },
-    "best": 8.0,
-    "worst": 8.0,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "Share Your Holidays holiday food box reservation",
-    "basis": "each",
-    "stores": {
-     "Houston Food Bank": {
-      "ppu": 0.0,
-      "pack": "Reservation window only, not a distribution date: reserve a holiday food box online by Sat Dec 5, 4:00pm (phone bank runs through Fri Dec 4). Pickup is at the nearest participating partner, with date/time assigned on reservation. Anyone experiencing food insecurity can request a box.",
-      "bulk": []
-     }
-    },
-    "best": 0.0,
-    "worst": 0.0,
+    "best": 1.0,
+    "worst": 1.0,
     "save": 0.0,
     "n": 1
    },
@@ -4896,21 +5348,6 @@
     "n": 1
    },
    {
-    "item": "Tide laundry detergent",
-    "basis": "each",
-    "stores": {
-     "Dollar General": {
-      "ppu": 15.95,
-      "pack": "with coupon. $4 DG digital coupon, shelf $19.95; Tide evo 42 ct / Power Pods 45 ct / Liquid 117-125 oz",
-      "bulk": []
-     }
-    },
-    "best": 15.95,
-    "worst": 15.95,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "Vimto sparkling fruit drink",
     "basis": "each",
     "stores": {
@@ -4926,47 +5363,47 @@
     "n": 1
    },
    {
-    "item": "apple, red",
-    "basis": "lb",
-    "stores": {
-     "Big Basket": {
-      "ppu": 0.49,
-      "pack": "Weekly Sale Dec 3-7, red apple",
-      "bulk": []
-     }
-    },
-    "best": 0.49,
-    "worst": 0.49,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "apples, Cosmic Crisp or Pink Lady, 3 lb bag",
+    "item": "apples, Cosmic Crisp, 2 lb bag",
     "basis": "each",
     "stores": {
-     "Kroger": {
-      "ppu": 3.99,
-      "pack": "Ad Dec 2-8",
+     "Aldi": {
+      "ppu": 2.69,
+      "pack": "Ad Dec 9-15 transcription; price drop",
       "bulk": []
      }
     },
-    "best": 3.99,
-    "worst": 3.99,
+    "best": 2.69,
+    "worst": 2.69,
     "save": 0.0,
     "n": 1
    },
    {
-    "item": "apples, Envy",
+    "item": "apples, Cosmic Crisp, organic",
     "basis": "lb",
     "stores": {
-     "H-E-B": {
-      "ppu": 0.97,
-      "pack": "Ad Dec 2-8",
+     "Kroger": {
+      "ppu": 2.49,
+      "pack": "Ad Dec 9-15; with card",
       "bulk": []
      }
     },
-    "best": 0.97,
-    "worst": 0.97,
+    "best": 2.49,
+    "worst": 2.49,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "apples, Cosmic Crisp/Envy/Pink Lady",
+    "basis": "lb",
+    "stores": {
+     "Kroger": {
+      "ppu": 1.49,
+      "pack": "Ad Dec 9-15; with card",
+      "bulk": []
+     }
+    },
+    "best": 1.49,
+    "worst": 1.49,
     "save": 0.0,
     "n": 1
    },
@@ -4986,92 +5423,32 @@
     "n": 1
    },
    {
-    "item": "apples, Gala/Pink Lady/Granny Smith, 5 lb bag",
+    "item": "bacon, Smithfield, 12-16 oz",
     "basis": "each",
     "stores": {
      "Kroger": {
-      "ppu": 5.0,
-      "pack": "Ad Dec 2-8",
+      "ppu": 3.99,
+      "pack": "Ad Dec 9-15; with coupon - clip in Kroger app; UNVERIFIED digital",
       "bulk": []
      }
     },
-    "best": 5.0,
-    "worst": 5.0,
+    "best": 3.99,
+    "worst": 3.99,
     "save": 0.0,
     "n": 1
    },
    {
-    "item": "apples, Granny Smith, Washington, 3 lb bag",
+    "item": "bacon, thick-cut, 16 oz",
     "basis": "each",
     "stores": {
      "Aldi": {
-      "ppu": 2.99,
-      "pack": "Ad Dec 2-8",
+      "ppu": 3.95,
+      "pack": "Ad Dec 9-15 transcription",
       "bulk": []
      }
     },
-    "best": 2.99,
-    "worst": 2.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "avocados, 4 ct bag",
-    "basis": "each",
-    "stores": {
-     "Kroger": {
-      "ppu": 4.99,
-      "pack": "Ad Dec 2-8",
-      "bulk": []
-     }
-    },
-    "best": 4.99,
-    "worst": 4.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "avocados, large",
-    "basis": "each",
-    "stores": {
-     "H-E-B": {
-      "ppu": 0.97,
-      "pack": "Ad Dec 2-8",
-      "bulk": []
-     }
-    },
-    "best": 0.97,
-    "worst": 0.97,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "bacon, Hill Country Fare, 12 oz",
-    "basis": "each",
-    "stores": {
-     "H-E-B": {
-      "ppu": 3.0,
-      "pack": "Ad Dec 2-8: 2 for $6 ($3.00 ea), was $3.89 ea",
-      "bulk": []
-     }
-    },
-    "best": 3.0,
-    "worst": 3.0,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "baking soda, Baker's Corner",
-    "basis": "each",
-    "stores": {
-     "Aldi": {
-      "ppu": 0.99,
-      "pack": "Ad Dec 2-8",
-      "bulk": []
-     }
-    },
-    "best": 0.99,
-    "worst": 0.99,
+    "best": 3.95,
+    "worst": 3.95,
     "save": 0.0,
     "n": 1
    },
@@ -5136,17 +5513,32 @@
     "n": 1
    },
    {
-    "item": "brisket, boneless, untrimmed, whole in bag",
-    "basis": "lb",
+    "item": "bread, white sliced, Hill Country Fare, 20 oz",
+    "basis": "each",
     "stores": {
-     "Kroger": {
-      "ppu": 3.99,
-      "pack": "Ad Dec 2-8; sold whole in bag",
+     "H-E-B": {
+      "ppu": 0.98,
+      "pack": "heb.com list Dec 11",
       "bulk": []
      }
     },
-    "best": 3.99,
-    "worst": 3.99,
+    "best": 0.98,
+    "worst": 0.98,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "broccoli crowns",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 1.47,
+      "pack": "Ad Dec 9-15; $0.88 ea avg 0.6 lb, sale on heb.com",
+      "bulk": []
+     }
+    },
+    "best": 1.47,
+    "worst": 1.47,
     "save": 0.0,
     "n": 1
    },
@@ -5181,6 +5573,21 @@
     "n": 1
    },
    {
+    "item": "butter quarters, 16 oz",
+    "basis": "each",
+    "stores": {
+     "Aldi": {
+      "ppu": 1.99,
+      "pack": "Ad Dec 9-15 transcription; price drop, limit 6 per one source",
+      "bulk": []
+     }
+    },
+    "best": 1.99,
+    "worst": 1.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "butter, 16 oz, Aldi",
     "basis": "each",
     "stores": {
@@ -5192,6 +5599,21 @@
     },
     "best": 3.19,
     "worst": 3.19,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "butter, Kroger, 16 oz",
+    "basis": "each",
+    "stores": {
+     "Kroger": {
+      "ppu": 3.29,
+      "pack": "Regular price per apretty Dec 9-15 roundup",
+      "bulk": []
+     }
+    },
+    "best": 3.29,
+    "worst": 3.29,
     "save": 0.0,
     "n": 1
    },
@@ -5241,36 +5663,6 @@
     "n": 1
    },
    {
-    "item": "cabbage",
-    "basis": "lb",
-    "stores": {
-     "Big Basket": {
-      "ppu": 0.49,
-      "pack": "Weekly Sale Dec 3-7",
-      "bulk": []
-     }
-    },
-    "best": 0.49,
-    "worst": 0.49,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "cake mix, Betty Crocker, 13.25-16.3 oz",
-    "basis": "each",
-    "stores": {
-     "Kroger": {
-      "ppu": 0.99,
-      "pack": "Ad Dec 2-8, with coupon: $1 Super Saver digital, shelf $1.99",
-      "bulk": []
-     }
-    },
-    "best": 0.99,
-    "worst": 0.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "cake rusk, Malka 300 g",
     "basis": "each",
     "stores": {
@@ -5282,21 +5674,6 @@
     },
     "best": 2.99,
     "worst": 2.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "cereal, Chex, General Mills, 12-14 oz",
-    "basis": "each",
-    "stores": {
-     "Kroger": {
-      "ppu": 1.99,
-      "pack": "Ad Dec 2-8, with coupon: $2.30 Super Saver digital, shelf $4.29",
-      "bulk": []
-     }
-    },
-    "best": 1.99,
-    "worst": 1.99,
     "save": 0.0,
     "n": 1
    },
@@ -5316,42 +5693,12 @@
     "n": 1
    },
    {
-    "item": "chips, Mr. Asaly",
-    "basis": "each",
-    "stores": {
-     "The Meat Grinder Market": {
-      "ppu": 4.99,
-      "pack": "Whole box $4.99; spoken in reel DggN-rsh7Ph [9.3-11.2]; Kaybars potato chips / Farfosh sweet corn in frames 07-08",
-      "bulk": []
-     }
-    },
-    "best": 4.99,
-    "worst": 4.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "chole puri combo",
     "basis": "each",
     "stores": {
      "Big Basket": {
       "ppu": 7.99,
       "pack": "Delicious Desi Meal Deal: fluffy puri, chole, pulav, gulab jamun. Ready meal, in-store.",
-      "bulk": []
-     }
-    },
-    "best": 7.99,
-    "worst": 7.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "chuck roast, boneless, USDA Choice",
-    "basis": "lb",
-    "stores": {
-     "Kroger": {
-      "ppu": 7.99,
-      "pack": "Ad Dec 2-8, with digital coupon; per weeklyadhunters price list + ad video transcription",
       "bulk": []
      }
     },
@@ -5396,7 +5743,7 @@
     "stores": {
      "Streams of Joy Houston": {
       "ppu": 0.0,
-      "pack": "NEW FIND this run. Sat Dec 5, 12:00-3:00pm. 2703 Highway 6 South, Suite 175, Houston 77082. With Houston Food Bank; free groceries, everyone welcome, no appointment stated. Also every Wed 3:00-6:00pm and Sat 12:00-3:00pm.",
+      "pack": "Sat Dec 12, 12:00-3:00pm. 2703 Highway 6 South, Suite 175, Houston 77082. With Houston Food Bank; free groceries, everyone welcome, no appointment stated.",
       "bulk": []
      }
     },
@@ -5436,21 +5783,6 @@
     "n": 1
    },
    {
-    "item": "crab clusters, snow, frozen",
-    "basis": "lb",
-    "stores": {
-     "Kroger": {
-      "ppu": 11.99,
-      "pack": "Ad Dec 2-8, with coupon: $3 digital on 2-lb box, shelf $14.99/lb",
-      "bulk": []
-     }
-    },
-    "best": 11.99,
-    "worst": 11.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "cranberry sauce, canned, 14 oz",
     "basis": "each",
     "stores": {
@@ -5481,17 +5813,32 @@
     "n": 1
    },
    {
-    "item": "edo",
-    "basis": "lb",
+    "item": "eggs, 12 ct",
+    "basis": "dozen",
     "stores": {
-     "Big Basket": {
-      "ppu": 0.89,
-      "pack": "Weekly Sale Dec 3-7, arvi (eddo)",
+     "Aldi": {
+      "ppu": 1.85,
+      "pack": "Usual price per apretty Dec 9-15 roundup",
       "bulk": []
      }
     },
-    "best": 0.89,
-    "worst": 0.89,
+    "best": 1.85,
+    "worst": 1.85,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "eggs, Kroger, 12 ct",
+    "basis": "dozen",
+    "stores": {
+     "Kroger": {
+      "ppu": 1.79,
+      "pack": "Regular price per apretty Dec 9-15 roundup",
+      "bulk": []
+     }
+    },
+    "best": 1.79,
+    "worst": 1.79,
     "save": 0.0,
     "n": 1
    },
@@ -5507,6 +5854,66 @@
     },
     "best": 2.76,
     "worst": 2.76,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "eggs, large white, Great Value, 18 ct",
+    "basis": "each",
+    "stores": {
+     "Walmart": {
+      "ppu": 2.92,
+      "pack": "walmart.com online price, crawl ~15h before Dec 11; store variance",
+      "bulk": []
+     }
+    },
+    "best": 2.92,
+    "worst": 2.92,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "eggs, large white, Great Value, 60 ct",
+    "basis": "each",
+    "stores": {
+     "Walmart": {
+      "ppu": 9.56,
+      "pack": "walmart.com online price, crawl ~15h before Dec 11; store variance",
+      "bulk": []
+     }
+    },
+    "best": 9.56,
+    "worst": 9.56,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "eggs, large white, Hill Country Fare, 12 ct",
+    "basis": "dozen",
+    "stores": {
+     "H-E-B": {
+      "ppu": 1.97,
+      "pack": "heb.com list Dec 11",
+      "bulk": []
+     }
+    },
+    "best": 1.97,
+    "worst": 1.97,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "eggs, large white, Hill Country Fare, 18 ct",
+    "basis": "each",
+    "stores": {
+     "H-E-B": {
+      "ppu": 2.92,
+      "pack": "heb.com list Dec 11; 18 ct",
+      "bulk": []
+     }
+    },
+    "best": 2.92,
+    "worst": 2.92,
     "save": 0.0,
     "n": 1
    },
@@ -5586,21 +5993,6 @@
     "n": 1
    },
    {
-    "item": "eggs, large, 18 ct, Kroger",
-    "basis": "each",
-    "stores": {
-     "Kroger": {
-      "ppu": 1.77,
-      "pack": "Ad Dec 2-8, with coupon: $0.88 Super Saver digital, shelf $2.65, limit 5",
-      "bulk": []
-     }
-    },
-    "best": 1.77,
-    "worst": 1.77,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "fava beans, plain, California Garden 450 g",
     "basis": "each",
     "stores": {
@@ -5616,27 +6008,27 @@
     "n": 1
    },
    {
-    "item": "flat valor",
-    "basis": "lb",
-    "stores": {
-     "Big Basket": {
-      "ppu": 1.99,
-      "pack": "Weekly Sale Dec 3-7",
-      "bulk": []
-     }
-    },
-    "best": 1.99,
-    "worst": 1.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "food pantry distribution",
     "basis": "each",
     "stores": {
      "East Fort Bend Human Needs Ministry": {
       "ppu": 0.0,
-      "pack": "Fri Dec 4, 10:00am-12:30pm. 435 Stafford Run, Stafford. Interfaith Food Pantry; once per week per household; bring photo ID and proof of address. Next sessions in window: Tue Dec 8, Thu Dec 10, Fri Dec 11, same hours.",
+      "pack": "Fri Dec 11, 10:00am-12:30pm. 435 Stafford Run, Stafford. Once per week per household; bring photo ID and proof of address. No Wednesday evening session in this window; next one is Wed Dec 16, 6:00-8:00pm. No Food Fair in December (4th-Thursday fair runs Jan-Oct only).",
+      "bulk": []
+     }
+    },
+    "best": 0.0,
+    "worst": 0.0,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "food pantry distribution (evening)",
+    "basis": "each",
+    "stores": {
+     "East Fort Bend Human Needs Ministry": {
+      "ppu": 0.0,
+      "pack": "Wed Dec 16, 6:00-8:00pm. 435 Stafford Run, Stafford. Select Wednesday evening session listed on org page; once per week per household; photo ID + proof of address required.",
       "bulk": []
      }
     },
@@ -5751,6 +6143,51 @@
     "n": 1
    },
    {
+    "item": "grapefruit, large, Texas Roots",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 0.97,
+      "pack": "Ad Dec 9-15; sale on heb.com",
+      "bulk": []
+     }
+    },
+    "best": 0.97,
+    "worst": 0.97,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "grapes, red, California",
+    "basis": "lb",
+    "stores": {
+     "Aldi": {
+      "ppu": 1.49,
+      "pack": "Ad Dec 9-15 transcription; price drop",
+      "bulk": []
+     }
+    },
+    "best": 1.49,
+    "worst": 1.49,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "grapes, seedless, 3 lb",
+    "basis": "each",
+    "stores": {
+     "Kroger": {
+      "ppu": 6.0,
+      "pack": "3-day sale Sat-Mon Dec 12-14; $2.00/lb",
+      "bulk": []
+     }
+    },
+    "best": 6.0,
+    "worst": 6.0,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "green beans, canned, 14.5 oz",
     "basis": "each",
     "stores": {
@@ -5766,6 +6203,36 @@
     "n": 1
    },
    {
+    "item": "ham, portioned, hickory smoked",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 0.87,
+      "pack": "Ad Dec 9-15; avg 8.65 lb, sale on heb.com (Houston/Katy edition; Dallas edition $0.89)",
+      "bulk": []
+     }
+    },
+    "best": 0.87,
+    "worst": 0.87,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "ham, spiral sliced",
+    "basis": "lb",
+    "stores": {
+     "Aldi": {
+      "ppu": 2.19,
+      "pack": "Ad Dec 9-15 transcription",
+      "bulk": []
+     }
+    },
+    "best": 2.19,
+    "worst": 2.19,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "ham, spiral sliced, bone-in",
     "basis": "lb",
     "stores": {
@@ -5777,6 +6244,36 @@
     },
     "best": 2.48,
     "worst": 2.48,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "ham, spiral sliced, bone-in, fully cooked",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 0.97,
+      "pack": "Ad Dec 9-15; avg 10 lb, sale on heb.com",
+      "bulk": []
+     }
+    },
+    "best": 0.97,
+    "worst": 0.97,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "ham, spiral sliced, bone-in, hickory smoked",
+    "basis": "lb",
+    "stores": {
+     "Kroger": {
+      "ppu": 0.89,
+      "pack": "Ad Dec 9-15; with card, limit 2; apretty lists $0.99/lb - conflict noted",
+      "bulk": []
+     }
+    },
+    "best": 0.89,
+    "worst": 0.89,
     "save": 0.0,
     "n": 1
    },
@@ -5886,17 +6383,32 @@
     "n": 1
    },
    {
-    "item": "jameed, liquid",
+    "item": "kale greens, organic, 12 oz",
     "basis": "each",
     "stores": {
-     "The Meat Grinder Market": {
-      "ppu": 5.99,
-      "pack": "Was $8.99; spoken in reel DggN-rsh7Ph [12.6-14.4]",
+     "H-E-B": {
+      "ppu": 2.97,
+      "pack": "Ad Dec 9-15 transcription",
       "bulk": []
      }
     },
-    "best": 5.99,
-    "worst": 5.99,
+    "best": 2.97,
+    "worst": 2.97,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "kiwi, 2 lb",
+    "basis": "each",
+    "stores": {
+     "Aldi": {
+      "ppu": 3.99,
+      "pack": "Ad Dec 9-15 transcription; price drop",
+      "bulk": []
+     }
+    },
+    "best": 3.99,
+    "worst": 3.99,
     "save": 0.0,
     "n": 1
    },
@@ -5912,36 +6424,6 @@
     },
     "best": 1.99,
     "worst": 1.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "maftoul",
-    "basis": "each",
-    "stores": {
-     "The Meat Grinder Market": {
-      "ppu": 1.99,
-      "pack": "700 g bag, was $8.99; spoken in reel DggN-rsh7Ph [15.8-17.8]; brand uncertain (transcript 'Muftul Khalil')",
-      "bulk": []
-     }
-    },
-    "best": 1.99,
-    "worst": 1.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "mangos, round, jumbo",
-    "basis": "each",
-    "stores": {
-     "H-E-B": {
-      "ppu": 1.77,
-      "pack": "Ad Dec 2-8; or blackberries 6 oz same price",
-      "bulk": []
-     }
-    },
-    "best": 1.77,
-    "worst": 1.77,
     "save": 0.0,
     "n": 1
    },
@@ -5991,6 +6473,21 @@
     "n": 1
    },
    {
+    "item": "milk, 1 gal",
+    "basis": "each",
+    "stores": {
+     "Aldi": {
+      "ppu": 3.95,
+      "pack": "Usual price per apretty Dec 9-15 roundup",
+      "bulk": []
+     }
+    },
+    "best": 3.95,
+    "worst": 3.95,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "milk, Almarai Treats chocolate 200ml",
     "basis": "each",
     "stores": {
@@ -6021,6 +6518,21 @@
     "n": 1
    },
    {
+    "item": "milk, Kroger, 1 gal",
+    "basis": "each",
+    "stores": {
+     "Kroger": {
+      "ppu": 2.49,
+      "pack": "3-day sale Sat-Mon Dec 12-14; excludes chocolate, per iHeartKroger transcription",
+      "bulk": []
+     }
+    },
+    "best": 2.49,
+    "worst": 2.49,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "milk, evaporated",
     "basis": "each",
     "stores": {
@@ -6032,6 +6544,36 @@
     },
     "best": 1.0,
     "worst": 1.0,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "milk, whole, Great Value, 1 gal",
+    "basis": "each",
+    "stores": {
+     "Walmart": {
+      "ppu": 3.69,
+      "pack": "walmart.com online price, crawl ~15h before Dec 11; other crawls showed $2.32 - store variance, check in app",
+      "bulk": []
+     }
+    },
+    "best": 3.69,
+    "worst": 3.69,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "milk, whole, Hill Country Fare, 1 gal",
+    "basis": "each",
+    "stores": {
+     "H-E-B": {
+      "ppu": 3.78,
+      "pack": "heb.com list Dec 11",
+      "bulk": []
+     }
+    },
+    "best": 3.78,
+    "worst": 3.78,
     "save": 0.0,
     "n": 1
    },
@@ -6171,12 +6713,27 @@
     "n": 1
    },
    {
-    "item": "mooli with leaves",
-    "basis": "lb",
+    "item": "monthly Community Food Fair",
+    "basis": "each",
     "stores": {
-     "Big Basket": {
+     "Mamie George Community Center": {
+      "ppu": 0.0,
+      "pack": "Sat Dec 19, 9:30am-12:00pm. 1111 Collins Road, Richmond. Monthly fair date listed on Catholic Charities page.",
+      "bulk": []
+     }
+    },
+    "best": 0.0,
+    "worst": 0.0,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "mushrooms, sliced white, 8 oz",
+    "basis": "each",
+    "stores": {
+     "Aldi": {
       "ppu": 0.99,
-      "pack": "Weekly Sale Dec 3-7",
+      "pack": "Ad Dec 9-15; apretty lists baby bella $0.95 - conflict noted",
       "bulk": []
      }
     },
@@ -6186,17 +6743,32 @@
     "n": 1
    },
    {
-    "item": "oranges, navel, California, 4 lb bag",
+    "item": "oranges, navel, 4 lb bag",
     "basis": "each",
     "stores": {
-     "Aldi": {
-      "ppu": 2.69,
-      "pack": "Ad Dec 2-8",
+     "Kroger": {
+      "ppu": 3.99,
+      "pack": "Ad Dec 9-15; with card; apretty lists $2.99 - conflict noted",
       "bulk": []
      }
     },
-    "best": 2.69,
-    "worst": 2.69,
+    "best": 3.99,
+    "worst": 3.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "oranges, navel, large",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 0.97,
+      "pack": "Ad Dec 9-15; sale on heb.com",
+      "bulk": []
+     }
+    },
+    "best": 0.97,
+    "worst": 0.97,
     "save": 0.0,
     "n": 1
    },
@@ -6291,32 +6863,32 @@
     "n": 1
    },
    {
-    "item": "pork loin chops, boneless, Texas Style BBQ seasoned",
+    "item": "pork loin chops, boneless, thick cut, Texas-Size Pack",
     "basis": "lb",
     "stores": {
      "H-E-B": {
-      "ppu": 3.99,
-      "pack": "Ad Dec 2-8; Simply Seasoned boneless pork loin or ribeye chops, your choice",
+      "ppu": 2.47,
+      "pack": "Ad Dec 9-15 transcription; or pork tenderloin whole in bag same price, save up to $1.10/lb",
       "bulk": []
      }
     },
-    "best": 3.99,
-    "worst": 3.99,
+    "best": 2.47,
+    "worst": 2.47,
     "save": 0.0,
     "n": 1
    },
    {
-    "item": "pork shoulder roast, bone-in",
+    "item": "pork loin roast, boneless, whole, Texas-Size Pack",
     "basis": "lb",
     "stores": {
-     "Kroger": {
-      "ppu": 0.99,
-      "pack": "Ad Dec 2-8; 3-day sale Sat-Mon Dec 5-7, limit 2",
+     "H-E-B": {
+      "ppu": 1.47,
+      "pack": "Ad Dec 9-15; avg 7.75 lb, sale on heb.com weekly ad page",
       "bulk": []
      }
     },
-    "best": 0.99,
-    "worst": 0.99,
+    "best": 1.47,
+    "worst": 1.47,
     "save": 0.0,
     "n": 1
    },
@@ -6381,36 +6953,6 @@
     "n": 1
    },
    {
-    "item": "raspberries or blackberries, 12 oz",
-    "basis": "each",
-    "stores": {
-     "Kroger": {
-      "ppu": 3.99,
-      "pack": "Ad Dec 2-8",
-      "bulk": []
-     }
-    },
-    "best": 3.99,
-    "worst": 3.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "red lentils",
-    "basis": "each",
-    "stores": {
-     "The Meat Grinder Market": {
-      "ppu": 2.5,
-      "pack": "2 bags for $5.00, 2 lb bags; spoken in reel DggN-rsh7Ph [20.7-22.7]",
-      "bulk": []
-     }
-    },
-    "best": 2.5,
-    "worst": 2.5,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "rose falooda mix, Gits 200 g",
     "basis": "each",
     "stores": {
@@ -6426,17 +6968,32 @@
     "n": 1
    },
    {
-    "item": "salad bowl, Bistro, Bonduelle",
-    "basis": "each",
+    "item": "salmon fillet, Atlantic, organic",
+    "basis": "lb",
     "stores": {
      "H-E-B": {
-      "ppu": 1.97,
-      "pack": "Ad Dec 2-8; or russet potatoes 5 lb, your choice",
+      "ppu": 12.97,
+      "pack": "Ad Dec 9-15; was $18.97, sale on heb.com",
       "bulk": []
      }
     },
-    "best": 1.97,
-    "worst": 1.97,
+    "best": 12.97,
+    "worst": 12.97,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "salmon fillets, Atlantic, Norwegian",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 10.97,
+      "pack": "Ad Dec 9-15 transcription; save up to $2/lb",
+      "bulk": []
+     }
+    },
+    "best": 10.97,
+    "worst": 10.97,
     "save": 0.0,
     "n": 1
    },
@@ -6460,13 +7017,13 @@
     "basis": "lb",
     "stores": {
      "H-E-B": {
-      "ppu": 8.97,
-      "pack": "Ad Dec 2-8; wild caught jumbo Texas Gulf shrimp, previously frozen, save up to $4/lb",
+      "ppu": 5.97,
+      "pack": "Ad Dec 9-15; shell-on, was $7.97, sale on heb.com",
       "bulk": []
      }
     },
-    "best": 8.97,
-    "worst": 8.97,
+    "best": 5.97,
+    "worst": 5.97,
     "save": 0.0,
     "n": 1
    },
@@ -6666,12 +7223,42 @@
     "n": 1
    },
    {
-    "item": "strawberries, 1 lb",
+    "item": "sour cream, Kroger, 16 oz",
+    "basis": "each",
+    "stores": {
+     "Kroger": {
+      "ppu": 1.67,
+      "pack": "Ad Dec 9-15; 3 for $5",
+      "bulk": []
+     }
+    },
+    "best": 1.67,
+    "worst": 1.67,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "spring mix, organic, 14 oz",
+    "basis": "each",
+    "stores": {
+     "Aldi": {
+      "ppu": 4.29,
+      "pack": "Ad Dec 9-15 transcription; price drop (one source says 16 oz)",
+      "bulk": []
+     }
+    },
+    "best": 4.29,
+    "worst": 4.29,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "strawberries, 16 oz",
     "basis": "each",
     "stores": {
      "Kroger": {
       "ppu": 2.99,
-      "pack": "Ad Dec 2-8, with coupon: $2 Super Saver digital, shelf $4.99",
+      "pack": "Ad Dec 9-15; with coupon - clip in Kroger app; UNVERIFIED digital",
       "bulk": []
      }
     },
@@ -6696,6 +7283,21 @@
     "n": 1
    },
    {
+    "item": "sugar, Smart Way, 4 lb",
+    "basis": "each",
+    "stores": {
+     "Kroger": {
+      "ppu": 2.49,
+      "pack": "Ad Dec 9-15; with coupon - clip in Kroger app; UNVERIFIED digital",
+      "bulk": []
+     }
+    },
+    "best": 2.49,
+    "worst": 2.49,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "sugar, granulated, 4 lb",
     "basis": "each",
     "stores": {
@@ -6707,21 +7309,6 @@
     },
     "best": 2.97,
     "worst": 2.97,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "sugar, granulated, Baker's Corner, 4 lb",
-    "basis": "each",
-    "stores": {
-     "Aldi": {
-      "ppu": 2.79,
-      "pack": "Ad Dec 2-8",
-      "bulk": []
-     }
-    },
-    "best": 2.79,
-    "worst": 2.79,
     "save": 0.0,
     "n": 1
    },
@@ -6741,17 +7328,17 @@
     "n": 1
    },
    {
-    "item": "tomatillos",
-    "basis": "lb",
+    "item": "sugar, granulated, Hill Country Fare, 4 lb",
+    "basis": "each",
     "stores": {
-     "Kroger": {
-      "ppu": 0.99,
-      "pack": "Ad Dec 2-8",
+     "H-E-B": {
+      "ppu": 2.75,
+      "pack": "heb.com list Dec 11; price cut",
       "bulk": []
      }
     },
-    "best": 0.99,
-    "worst": 0.99,
+    "best": 2.75,
+    "worst": 2.75,
     "save": 0.0,
     "n": 1
    },
@@ -6767,21 +7354,6 @@
     },
     "best": 0.96,
     "worst": 0.96,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "turia",
-    "basis": "lb",
-    "stores": {
-     "Big Basket": {
-      "ppu": 1.29,
-      "pack": "Weekly Sale Dec 3-7",
-      "bulk": []
-     }
-    },
-    "best": 1.29,
-    "worst": 1.29,
     "save": 0.0,
     "n": 1
    },
@@ -6876,79 +7448,34 @@
     "n": 1
    },
    {
-    "item": "white pumpkin, cut",
-    "basis": "lb",
-    "stores": {
-     "Big Basket": {
-      "ppu": 0.69,
-      "pack": "Weekly Sale Dec 3-7",
-      "bulk": []
-     }
-    },
-    "best": 0.69,
-    "worst": 0.69,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "yellow pumpkin, cut",
-    "basis": "lb",
-    "stores": {
-     "Big Basket": {
-      "ppu": 0.49,
-      "pack": "Weekly Sale Dec 3-7",
-      "bulk": []
-     }
-    },
-    "best": 0.49,
-    "worst": 0.49,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "zucchini",
+    "item": "zucchini, organic",
     "basis": "lb",
     "stores": {
      "Aldi": {
-      "ppu": 1.39,
-      "pack": "Ad Dec 2-8",
+      "ppu": 2.39,
+      "pack": "Ad Dec 9-15 transcription; price drop",
       "bulk": []
      }
     },
-    "best": 1.39,
-    "worst": 1.39,
+    "best": 2.39,
+    "worst": 2.39,
     "save": 0.0,
     "n": 1
    }
   ],
   "Spices & masalas": [
    {
-    "item": "Colgate toothpaste",
+    "item": "butter sticks, salted, Hill Country Fare, 4 ct",
     "basis": "each",
     "stores": {
-     "CVS": {
-      "ppu": 0.5,
-      "pack": "with coupon. $5/2 Colgate digital + $6 ExtraBucks on 2; pay $7 at checkout; 2 for $12",
+     "H-E-B": {
+      "ppu": 2.78,
+      "pack": "heb.com list Dec 11; price cut, 16 oz total",
       "bulk": []
      }
     },
-    "best": 0.5,
-    "worst": 0.5,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "Crest toothpaste",
-    "basis": "each",
-    "stores": {
-     "Walgreens": {
-      "ppu": 0.66,
-      "pack": "with coupon. $5/3 Crest digital + $5 Register Rewards on 3; pay $7 at checkout; $4 each",
-      "bulk": []
-     }
-    },
-    "best": 0.66,
-    "worst": 0.66,
+    "best": 2.78,
+    "worst": 2.78,
     "save": 0.0,
     "n": 1
    },
@@ -6994,21 +7521,6 @@
     },
     "best": 4.99,
     "worst": 4.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "methi leaves",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 0.99,
-      "pack": "Weekly Sale Dec 3-7, per bunch",
-      "bulk": []
-     }
-    },
-    "best": 0.99,
-    "worst": 0.99,
     "save": 0.0,
     "n": 1
    },
@@ -7174,36 +7686,6 @@
     },
     "best": 0.99,
     "worst": 0.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "sugar, brown or powdered, Kroger, 2 lb",
-    "basis": "each",
-    "stores": {
-     "Kroger": {
-      "ppu": 2.0,
-      "pack": "Ad Dec 2-8; or flour 5 lb same price",
-      "bulk": []
-     }
-    },
-    "best": 2.0,
-    "worst": 2.0,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "sugar, powdered or brown, Baker's Corner, 32 oz",
-    "basis": "each",
-    "stores": {
-     "Aldi": {
-      "ppu": 1.85,
-      "pack": "Ad Dec 2-8",
-      "bulk": []
-     }
-    },
-    "best": 1.85,
-    "worst": 1.85,
     "save": 0.0,
     "n": 1
    }
@@ -7424,8 +7906,7 @@
    "basis": "lb",
    "qty": 2,
    "stores": {
-    "Prime Bazaar": 11.98,
-    "The Meat Grinder Market": 5.98
+    "Prime Bazaar": 11.98
    }
   },
   {
@@ -7434,22 +7915,6 @@
    "qty": 32,
    "stores": {
     "World Food Warehouse": 32.64
-   }
-  },
-  {
-   "item": "white potato",
-   "basis": "lb",
-   "qty": 5,
-   "stores": {
-    "Big Basket": 3.95
-   }
-  },
-  {
-   "item": "ginger, organic",
-   "basis": "lb",
-   "qty": 1,
-   "stores": {
-    "Big Basket": 1.49
    }
   }
  ],
@@ -7473,17 +7938,9 @@
   "Walmart": {
    "total": 1.67,
    "n": 1
-  },
-  "The Meat Grinder Market": {
-   "total": 5.98,
-   "n": 1
-  },
-  "Big Basket": {
-   "total": 5.44,
-   "n": 2
   }
  },
- "basket_split_total": 74.58,
- "basket_items_found": 9,
+ "basket_split_total": 75.14,
+ "basket_items_found": 7,
  "basket_items": 12
 }

@@ -1,1 +1,54 @@
-[{"board_date":"2026-12-04","picks":[{"creator":"Martha Granger","deal_id":"dg-martha-s4","reason":"Biggest saving of the week — $75.25 of laundry and Colgate for $14.00 at the register, no rewards or future-trip money involved.","store":"Dollar General","title":"Saturday scenario 4: laundry + Colgate, $10 off $40"},{"creator":"The Real Deal Dealer","deal_id":"dg-rdd-scenario-3","reason":"$64.20 basket for $10.70 out of pocket — the poster's printed math, every coupon in the DG app.","store":"Dollar General","title":"Saturday scenario 3: $10 off $40 basket"},{"creator":"Martha Granger","deal_id":"dg-martha-colgate-mega","reason":"About $7.75 for $61.75 of Colgate, Softsoap and Irish Spring — total summed from the poster's components, so check it in the DG app first.","store":"Dollar General","title":"Saturday scenario: Colgate mega, $10 off $40"}]}]
+[
+ {
+  "board_date": "2026-12-04",
+  "picks": [
+   {
+    "creator": "Martha Granger",
+    "deal_id": "dg-martha-s4",
+    "reason": "Biggest saving of the week \u2014 $75.25 of laundry and Colgate for $14.00 at the register, no rewards or future-trip money involved.",
+    "store": "Dollar General",
+    "title": "Saturday scenario 4: laundry + Colgate, $10 off $40"
+   },
+   {
+    "creator": "The Real Deal Dealer",
+    "deal_id": "dg-rdd-scenario-3",
+    "reason": "$64.20 basket for $10.70 out of pocket \u2014 the poster's printed math, every coupon in the DG app.",
+    "store": "Dollar General",
+    "title": "Saturday scenario 3: $10 off $40 basket"
+   },
+   {
+    "creator": "Martha Granger",
+    "deal_id": "dg-martha-colgate-mega",
+    "reason": "About $7.75 for $61.75 of Colgate, Softsoap and Irish Spring \u2014 total summed from the poster's components, so check it in the DG app first.",
+    "store": "Dollar General",
+    "title": "Saturday scenario: Colgate mega, $10 off $40"
+   }
+  ]
+ },
+ {
+  "board_date": "2026-12-11",
+  "picks": [
+   {
+    "creator": "DealSeek (Nick / OhioValleyCouponer breakdown, Dec 7)",
+    "deal_id": "cvs-dealseek-six-checkout-roll",
+    "reason": "Only true multi-transaction roll this week (DealSeek); ends Sat Dec 12.",
+    "store": "CVS",
+    "title": "DealSeek 6-checkout roll: $75 gift cards -> 17 items, $3.65 net for products"
+   },
+   {
+    "creator": "Hip2Save scenario; components corroborated by Living Rich With Coupons",
+    "deal_id": "wal-hip2save-weekly-scenario",
+    "reason": "Walgreens 6 items FREE + $1.02 after RR/bonus cash; ends Sat Dec 12.",
+    "store": "Walgreens",
+    "title": "Walgreens weekly scenario: 6 items FREE + $1.02 moneymaker after RR + bonus cash"
+   },
+   {
+    "creator": "DealSeek (Nick / OhioValleyCouponer walkthroughs)",
+    "deal_id": "dg-20261212-dealseek-12item",
+    "reason": "Best DG Saturday $10/$40 basket: 12 items, pay $9.75, net ~$3.59 after Ibotta/Fetch.",
+    "store": "Dollar General",
+    "title": "Sat $10/$40: oral care + Zicam + Tylenol patches + Pedigree (12 items)"
+   }
+  ]
+ }
+]

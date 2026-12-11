@@ -2,6 +2,11 @@
 
 All notable deployments of the public HaulBoard page. Weekly content refreshes (new prices and deals) happen every Friday and are summarised in the commit message; this log tracks structural and feature changes.
 
+## 2026-12-11 — Weekly refresh
+- Al Aqsa End of the Year Fish Sale Dec 11–31 (from $5.99 each, free hilsa Fri–Sun on $100–$300 purchase). WFW/Papa Mart/Desi Brothers had no Dec 11–13 flyer at late-Friday recheck; their Dec 4–6 flyers are database history only. Big Basket grocery sale to Dec 14. Prime Bazaar counter verified Dec 11 (leg quarters 40 lb $34.99).
+- Coupons: 45 deals (website sources + Tsbayless DG paper scenario with SIDFM instant-savings warning + Txfrugalfinds H-E-B BOGOs). Picks: DealSeek DG $10/$40, Hip2Save Walgreens, DealSeek CVS roll. Most drugstore/DG deals end Sat Dec 12.
+- Free food re-verified to Dec 19; events Dec 11–Jan 1 (59, Top 5 regenerated). Database: 2,164 prices. Validation PASS.
+
 ## 2026-12-05 — Coupons: substitutions on every scenario item
 - **Substitution system added** (spec §2.7, owner request): every item in all 34 scenario deals now carries an "If out of stock" line in the What-to-buy table — a named swap where the terms and a grounded price exist, a group note where any same-promo-group item at a similar price keeps the deal working (threshold named), or an honest "No swap" note where the coupon names that exact item. Coverage: 172 scenario items — 4 named swaps, 145 group notes, 23 no-swap notes.
 - **Headline case**: the Colgate battery toothbrush in the three DG baskets (Martha s4, Colgate mega, Brodie laundry) swaps to the Colgate Total Foaming Clean Medium ($5.00, net +$1.65 — the $4 battery-only digital is lost but the brush is $2.35 cheaper; DERIVED) or the Optic White Soft / 360 Deep Clean 2-pack ($6.00, +$2.65); the cards warn that dropping the brush entirely costs about $7 (lost digital + one lost $3-off-$9 group).
