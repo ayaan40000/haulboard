@@ -337,8 +337,21 @@ var order={json.dumps(order)};
 var slot=Math.floor(Date.now()/1800000)%order.length;
 document.getElementById('f').src=order[slot];
 </script>"""
-    body = '<iframe id="f" style="width:748px;height:100%;border:none" src="top-deals.html"></iframe>'
-    return page("HAULBOARD", "rotating", body, stamp, extra_js=js)
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=800">
+<meta http-equiv="refresh" content="1800">
+<title>HaulBoard — Rotator</title>
+<style>*{{margin:0;padding:0}}body{{background:#fff}}iframe{{width:800px;height:480px;border:none;display:block;margin:0 auto}}</style>
+</head>
+<body>
+<iframe id="f" src="top-deals.html"></iframe>
+{js}
+</body>
+</html>
+"""
 
 
 def screen_index(stamp):
