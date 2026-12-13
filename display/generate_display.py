@@ -74,9 +74,12 @@ footer{border-top:3px solid #000;padding-top:5px;font-size:18px;color:#555;displ
 .empty{font-size:26px;font-weight:bold;text-align:center;color:#555;line-height:1.5}
 """
 
-HIDE_JS = """
+HIDE_JS = r"""
 <script>
 (function(){
+  var stage=document.querySelector('.stage');
+  function fit(){var k=Math.min(1,window.innerWidth/800);stage.style.transform='scale('+k+')';stage.style.transformOrigin='top left';document.body.style.height=(480*k)+'px';}
+  fit();window.addEventListener('resize',fit);
   var today=new Date(); today.setHours(0,0,0,0);
   var rows=document.querySelectorAll('[data-exp]');
   rows.forEach(function(r){
@@ -90,6 +93,15 @@ HIDE_JS = """
       if(r.style.display!=='none'){seen++; if(seen>n){r.style.display='none';}}
     });
     if(seen===0){var e=document.getElementById('empty-note'); if(e){e.style.display='block';}}
+    var n=0;
+    cap.querySelectorAll('[data-exp]').forEach(function(r){
+      if(r.style.display!=='none'){n++;var st=r.querySelector('.store');
+        if(st){st.textContent=st.textContent.replace(/^\d+\./,n+'.');}}
+    });
+  } else {
+    var anyVisible=false;
+    rows.forEach(function(r){if(r.style.display!=='none'){anyVisible=true;}});
+    if(!anyVisible){var e2=document.getElementById('empty-note'); if(e2){e2.style.display='block';}}
   }
 })();
 </script>
@@ -101,7 +113,7 @@ def page(title, tag, body, stamp, extra_js=""):
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=800">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="refresh" content="1800">
 <title>HaulBoard — {esc(title)}</title>
 <style>{CSS}</style>
@@ -139,7 +151,7 @@ def deal_row(rank, d):
 
 def screen_top(deals, stamp):
     ranked = sorted(deals, key=lambda d: (d.get("pick") or 99, d.get("rank") or 99))
-    rows = "".join(deal_row(i + 1, d) for i, d in enumerate(ranked[:9]))
+    rows = "".join(deal_row(i + 1, d) for i, d in enumerate(ranked))
     body = f'<div data-cap="5">{rows}</div><div class="empty" id="empty-note" style="display:none">This week\'s top deals have ended.<br>New board lands Friday.</div>'
     return page("TOP DEALS", "best money moves", body, stamp)
 
@@ -148,7 +160,7 @@ def screen_expiring(deals, board_date, stamp):
     soon = [d for d in deals if d.get("valid_to")]
     soon.sort(key=lambda d: (d["valid_to"], d.get("rank") or 99))
     rows = ""
-    for d in soon[:10]:
+    for d in soon:
         rows += f"""<div class="row" data-exp="{esc(d['valid_to'])}">
 <div class="grow"><div class="store">{esc(d.get('store','')).upper()} · ends {esc(d['valid_to'][5:])}</div>
 <div class="nm">{esc(trunc(d.get('title'), 56))}</div></div>
@@ -296,15 +308,17 @@ def screen_weekend(events, board_date, stamp):
     return page("FREE + FAMILY", "next 7 days", body, stamp)
 
 
-def screen_by_store(deals, stamp):
+def screen_by_store(deals, board_date, stamp):
     best = {}
     for d in deals:
         store = d.get("store") or "?"
-        key = d.get("net") if d.get("net") is not None else 999
+        net = d.get("net") if d.get("net") is not None else 999
+        # deals ending after the board weekend win the tile so it survives Sunday
+        key = (0 if (d.get("valid_to") or "") > (board_date + timedelta(days=2)).isoformat() else 1, net)
         if store not in best or key < best[store][0]:
             best[store] = (key, d)
     tiles = ""
-    for store, (_, d) in list(sorted(best.items(), key=lambda kv: kv[1][0]))[:6]:
+    for store, (_, d) in list(sorted(best.items(), key=lambda kv: kv[1][0][1]))[:6]:
         tiles += f"""<div style="border:3px solid #000;padding:10px 14px" data-exp="{esc(d.get('valid_to') or '2999-01-01')}">
 <div class="store">{esc(store).upper()}</div>
 <div style="font-size:21px;font-weight:bold;line-height:1.25;min-height:52px">{esc(trunc(d.get('title'), 62))}</div>
@@ -341,7 +355,7 @@ document.getElementById('f').src=order[slot];
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=800">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="refresh" content="1800">
 <title>HaulBoard — Rotator</title>
 <style>*{{margin:0;padding:0}}body{{background:#fff}}iframe{{width:800px;height:480px;border:none;display:block;margin:0 auto}}</style>
@@ -393,7 +407,7 @@ def main():
         "expiring.html": screen_expiring(deals, board_date, stamp),
         "budget.html": screen_budget(inventory, deals, prices, board_date, stamp),
         "weekend.html": screen_weekend(events, board_date, stamp),
-        "by-store.html": screen_by_store(deals, stamp),
+        "by-store.html": screen_by_store(deals, board_date, stamp),
         "rotator.html": screen_rotator(stamp),
         "index.html": screen_index(stamp),
     }
