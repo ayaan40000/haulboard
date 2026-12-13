@@ -80,7 +80,7 @@ HIDE_JS = r"""
   var stage=document.querySelector('.stage');
   function fit(){var k=Math.min(1,window.innerWidth/800);stage.style.transform='scale('+k+')';stage.style.transformOrigin='top left';document.body.style.height=(480*k)+'px';}
   fit();window.addEventListener('resize',fit);
-  var today=new Date(); today.setHours(0,0,0,0);
+  var today=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})); today.setHours(0,0,0,0);
   var rows=document.querySelectorAll('[data-exp]');
   rows.forEach(function(r){
     var exp=new Date(r.getAttribute('data-exp')+'T23:59:59');
