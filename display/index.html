@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=800">
+<meta http-equiv="refresh" content="1800">
+<title>HaulBoard — DISPLAY SCREENS</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:#fff}
+body{font-family:Arial,Helvetica,sans-serif;color:#000}
+.stage{width:800px;height:480px;margin:0 auto;padding:14px 26px 10px;display:flex;flex-direction:column;overflow:hidden;background:#fff}
+header{display:flex;justify-content:space-between;align-items:baseline;border-bottom:4px solid #000;padding-bottom:6px}
+h1{font-size:31px;letter-spacing:.5px;white-space:nowrap}
+.tag{font-size:18px;color:#555;font-weight:bold;text-align:right;white-space:nowrap}
+main{flex:1;display:flex;flex-direction:column;justify-content:space-evenly;min-height:0}
+footer{border-top:3px solid #000;padding-top:5px;font-size:18px;color:#555;display:flex;justify-content:space-between}
+.row{display:flex;align-items:center;border-bottom:2px solid #aaa;padding:3px 0}
+.row:last-child{border-bottom:none}
+.grow{flex:1;min-width:0}
+.rt{flex:none;text-align:right;margin-left:14px}
+.nm{font-size:24px;font-weight:bold;white-space:nowrap;overflow:hidden}
+.sub{font-size:19px;color:#555;margin-top:1px;white-space:nowrap;overflow:hidden}
+.price{font-size:34px;font-weight:bold;white-space:nowrap}
+.chip{display:inline-block;background:#000;color:#fff;font-weight:bold;padding:2px 10px;border-radius:4px}
+.store{font-size:19px;font-weight:bold;color:#555;letter-spacing:1px}
+.empty{font-size:26px;font-weight:bold;text-align:center;color:#555;line-height:1.5}
+</style>
+</head>
+<body>
+<div class="stage">
+<header><h1>DISPLAY SCREENS</h1><div class="tag">E1001 · 800×480</div></header>
+<main><div class="row"><div class="grow">
+<div class="nm" style="font-size:22px"><a href="top-deals.html" style="color:#000">Top Deals</a></div>
+<div class="sub">The five best money moves this week, net price big.</div></div></div><div class="row"><div class="grow">
+<div class="nm" style="font-size:22px"><a href="meat-board.html" style="color:#000">Meat &amp; Staples</a></div>
+<div class="sub">Best price per staple, runner-up in gray.</div></div></div><div class="row"><div class="grow">
+<div class="nm" style="font-size:22px"><a href="coupon-run.html" style="color:#000">Coupon Run</a></div>
+<div class="sub">The week&#x27;s top scenario: buy list, clip list, pay price.</div></div></div><div class="row"><div class="grow">
+<div class="nm" style="font-size:22px"><a href="coupon-dg.html" style="color:#000">Coupon Run — Dollar General</a></div>
+<div class="sub">Best DG scenario card.</div></div></div><div class="row"><div class="grow">
+<div class="nm" style="font-size:22px"><a href="coupon-cvs.html" style="color:#000">Coupon Run — CVS</a></div>
+<div class="sub">Best CVS scenario card.</div></div></div><div class="row"><div class="grow">
+<div class="nm" style="font-size:22px"><a href="coupon-walgreens.html" style="color:#000">Coupon Run — Walgreens</a></div>
+<div class="sub">Best Walgreens scenario card.</div></div></div><div class="row"><div class="grow">
+<div class="nm" style="font-size:22px"><a href="expiring.html" style="color:#000">Expiring Soon</a></div>
+<div class="sub">Deals ending first, soonest at top.</div></div></div><div class="row"><div class="grow">
+<div class="nm" style="font-size:22px"><a href="budget.html" style="color:#000">Budget Pulse</a></div>
+<div class="sub">Food $250 / household $100 bars + wishlist hits.</div></div></div><div class="row"><div class="grow">
+<div class="nm" style="font-size:22px"><a href="weekend.html" style="color:#000">Free + Family</a></div>
+<div class="sub">Free and family events, next 7 days.</div></div></div><div class="row"><div class="grow">
+<div class="nm" style="font-size:22px"><a href="by-store.html" style="color:#000">Best by Store</a></div>
+<div class="sub">One hero deal per store.</div></div></div><div class="row"><div class="grow">
+<div class="nm" style="font-size:22px"><a href="rotator.html" style="color:#000">Rotator (recommended)</a></div>
+<div class="sub">Cycles the screens every 30 minutes, Top Deals twice as often.</div></div></div></main>
+<footer><span>HaulBoard · Stafford TX</span><span>Board 2026-12-11 · new one Friday</span></footer>
+</div>
+
+<script>
+(function(){
+  var today=new Date(); today.setHours(0,0,0,0);
+  var rows=document.querySelectorAll('[data-exp]');
+  rows.forEach(function(r){
+    var exp=new Date(r.getAttribute('data-exp')+'T23:59:59');
+    if(exp<today){r.style.display='none';}
+  });
+  var cap=document.querySelector('[data-cap]');
+  if(cap){
+    var n=parseInt(cap.getAttribute('data-cap'),10),seen=0;
+    cap.querySelectorAll('[data-exp]').forEach(function(r){
+      if(r.style.display!=='none'){seen++; if(seen>n){r.style.display='none';}}
+    });
+    if(seen===0){var e=document.getElementById('empty-note'); if(e){e.style.display='block';}}
+  }
+})();
+</script>
+
+</body>
+</html>

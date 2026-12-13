@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=800">
+<meta http-equiv="refresh" content="1800">
+<title>HaulBoard — COUPON RUN</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:#fff}
+body{font-family:Arial,Helvetica,sans-serif;color:#000}
+.stage{width:800px;height:480px;margin:0 auto;padding:14px 26px 10px;display:flex;flex-direction:column;overflow:hidden;background:#fff}
+header{display:flex;justify-content:space-between;align-items:baseline;border-bottom:4px solid #000;padding-bottom:6px}
+h1{font-size:31px;letter-spacing:.5px;white-space:nowrap}
+.tag{font-size:18px;color:#555;font-weight:bold;text-align:right;white-space:nowrap}
+main{flex:1;display:flex;flex-direction:column;justify-content:space-evenly;min-height:0}
+footer{border-top:3px solid #000;padding-top:5px;font-size:18px;color:#555;display:flex;justify-content:space-between}
+.row{display:flex;align-items:center;border-bottom:2px solid #aaa;padding:3px 0}
+.row:last-child{border-bottom:none}
+.grow{flex:1;min-width:0}
+.rt{flex:none;text-align:right;margin-left:14px}
+.nm{font-size:24px;font-weight:bold;white-space:nowrap;overflow:hidden}
+.sub{font-size:19px;color:#555;margin-top:1px;white-space:nowrap;overflow:hidden}
+.price{font-size:34px;font-weight:bold;white-space:nowrap}
+.chip{display:inline-block;background:#000;color:#fff;font-weight:bold;padding:2px 10px;border-radius:4px}
+.store{font-size:19px;font-weight:bold;color:#555;letter-spacing:1px}
+.empty{font-size:26px;font-weight:bold;text-align:center;color:#555;line-height:1.5}
+</style>
+</head>
+<body>
+<div class="stage">
+<header><h1>COUPON RUN</h1><div class="tag">ends 12-12</div></header>
+<main><div style="display:flex;gap:22px;flex:1;min-height:0" data-exp="2026-12-12">
+<div style="flex:1.15"><div class="store">DOLLAR GENERAL · BUY</div><div class="sub" style="font-size:22px;color:#000">1 × Colgate Kids battery toothbrush</div><div class="sub" style="font-size:22px;color:#000">1 × Colgate 360 battery toothbrush</div><div class="sub" style="font-size:22px;color:#000">2 × Colgate 360 Advanced or Optic Whi…</div><div class="sub" style="font-size:22px;color:#000">2 × Colgate Total Active Prevention o…</div><div class="sub" style="font-size:22px;color:#000">1 × Zicam Chewable Melts 12ct</div><div class="sub" style="font-size:22px;color:#000">1 × Tylenol Precise Pain Relieving Pa…</div><div class="sub" style="font-size:22px;color:#000">4 × Pedigree Drizzlers pouch</div></div>
+<div style="flex:1;background:#000;color:#fff;padding:14px 18px">
+<div style="font-size:20px;font-weight:bold;letter-spacing:1px">CLIP FIRST</div><div style="font-size:20px;margin-top:4px">▸ $10 off $40 Saturday Dec 12</div><div style="font-size:20px;margin-top:4px">▸ $3 off Colgate Kids battery brush</div><div style="font-size:20px;margin-top:4px">▸ $4 off Colgate 360 battery brush</div><div style="font-size:20px;margin-top:4px">▸ $3 off one manual brush</div>
+<div style="margin-top:14px;font-size:20px">PAY ≈</div>
+<div style="font-size:56px;font-weight:bold">$9.75</div>
+<div style="font-size:20px">net $3.59 after rewards</div>
+</div></div>
+<div class="empty" id="empty-note" style="display:none">This run has ended. New board Friday.</div></main>
+<footer><span>HaulBoard · Stafford TX</span><span>Board 2026-12-11 · new one Friday</span></footer>
+</div>
+
+<script>
+(function(){
+  var today=new Date(); today.setHours(0,0,0,0);
+  var rows=document.querySelectorAll('[data-exp]');
+  rows.forEach(function(r){
+    var exp=new Date(r.getAttribute('data-exp')+'T23:59:59');
+    if(exp<today){r.style.display='none';}
+  });
+  var cap=document.querySelector('[data-cap]');
+  if(cap){
+    var n=parseInt(cap.getAttribute('data-cap'),10),seen=0;
+    cap.querySelectorAll('[data-exp]').forEach(function(r){
+      if(r.style.display!=='none'){seen++; if(seen>n){r.style.display='none';}}
+    });
+    if(seen===0){var e=document.getElementById('empty-note'); if(e){e.style.display='block';}}
+  }
+})();
+</script>
+
+</body>
+</html>

@@ -33,8 +33,12 @@ Every Friday (~9:37 AM CT) an automated run:
 2. Pulls the big retailers' weekly ads and coupon sources
 3. Re-verifies free-food distributions and refreshes the Events tab (rolling 21-day lookahead)
 4. Files **every** captured price into the price database (deals, coupon prices, and regular flyer prices; expired prices stay as history). Undated flyer prices are closed when a later flyer supersedes them, so a stale price never shows as current
-5. Rebuilds the price-compare and category tables, refreshes this page, sets both header dates from one value, greys out shortlist rows whose deals have ended, and runs the pre-push validator (`validate.py` — marker integrity, header dates, privacy scan, Add-button formats, page size; a failure blocks the push) before pushing to this repo — GitHub Pages then redeploys automatically
+5. Rebuilds the price-compare and category tables, refreshes this page, sets both header dates from one value, greys out shortlist rows whose deals have ended, regenerates the e-paper display screens (`python3 display/generate_display.py`), and runs the pre-push validator (`validate.py` — marker integrity, header dates, privacy scan, Add-button formats, page size; a failure blocks the push) before pushing to this repo — GitHub Pages then redeploys automatically
 6. Posts a short Friday summary (best deals, coupon finds, free distributions) in the owner's chat
+
+## E-paper display screens
+
+Static 800×480 monochrome screens for the reTerminal E1001 kitchen display, regenerated from the same weekly data on every publish (`display/generate_display.py`) and served from `display/`: Top Deals, Meat & Staples, Coupon Run (plus per-store DG/CVS/Walgreens cards), Expiring Soon, Budget Pulse, Free + Family, Best by Store, an index, and a rotator that cycles them every 30 minutes. Point SenseCraft HMI at `https://ayaan40000.github.io/haulboard/display/rotator.html` (or any single screen). Rows whose deal has expired since the board was built hide themselves, so the wall never shows a dead price as live.
 
 Every item is tagged **VERIFIED** (seen on the store/org's own post, flyer, or page that run) or **UNVERIFIED**. Prices are never invented.
 

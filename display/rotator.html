@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=800">
+<meta http-equiv="refresh" content="1800">
+<title>HaulBoard — HAULBOARD</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:#fff}
+body{font-family:Arial,Helvetica,sans-serif;color:#000}
+.stage{width:800px;height:480px;margin:0 auto;padding:14px 26px 10px;display:flex;flex-direction:column;overflow:hidden;background:#fff}
+header{display:flex;justify-content:space-between;align-items:baseline;border-bottom:4px solid #000;padding-bottom:6px}
+h1{font-size:31px;letter-spacing:.5px;white-space:nowrap}
+.tag{font-size:18px;color:#555;font-weight:bold;text-align:right;white-space:nowrap}
+main{flex:1;display:flex;flex-direction:column;justify-content:space-evenly;min-height:0}
+footer{border-top:3px solid #000;padding-top:5px;font-size:18px;color:#555;display:flex;justify-content:space-between}
+.row{display:flex;align-items:center;border-bottom:2px solid #aaa;padding:3px 0}
+.row:last-child{border-bottom:none}
+.grow{flex:1;min-width:0}
+.rt{flex:none;text-align:right;margin-left:14px}
+.nm{font-size:24px;font-weight:bold;white-space:nowrap;overflow:hidden}
+.sub{font-size:19px;color:#555;margin-top:1px;white-space:nowrap;overflow:hidden}
+.price{font-size:34px;font-weight:bold;white-space:nowrap}
+.chip{display:inline-block;background:#000;color:#fff;font-weight:bold;padding:2px 10px;border-radius:4px}
+.store{font-size:19px;font-weight:bold;color:#555;letter-spacing:1px}
+.empty{font-size:26px;font-weight:bold;text-align:center;color:#555;line-height:1.5}
+</style>
+</head>
+<body>
+<div class="stage">
+<header><h1>HAULBOARD</h1><div class="tag">rotating</div></header>
+<main><iframe id="f" style="width:748px;height:100%;border:none" src="top-deals.html"></iframe></main>
+<footer><span>HaulBoard · Stafford TX</span><span>Board 2026-12-11 · new one Friday</span></footer>
+</div>
+
+<script>
+(function(){
+  var today=new Date(); today.setHours(0,0,0,0);
+  var rows=document.querySelectorAll('[data-exp]');
+  rows.forEach(function(r){
+    var exp=new Date(r.getAttribute('data-exp')+'T23:59:59');
+    if(exp<today){r.style.display='none';}
+  });
+  var cap=document.querySelector('[data-cap]');
+  if(cap){
+    var n=parseInt(cap.getAttribute('data-cap'),10),seen=0;
+    cap.querySelectorAll('[data-exp]').forEach(function(r){
+      if(r.style.display!=='none'){seen++; if(seen>n){r.style.display='none';}}
+    });
+    if(seen===0){var e=document.getElementById('empty-note'); if(e){e.style.display='block';}}
+  }
+})();
+</script>
+
+<script>
+var order=["top-deals.html", "meat-board.html", "coupon-run.html", "top-deals.html", "budget.html", "weekend.html", "expiring.html"];
+var slot=Math.floor(Date.now()/1800000)%order.length;
+document.getElementById('f').src=order[slot];
+</script>
+</body>
+</html>

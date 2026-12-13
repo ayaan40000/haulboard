@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=800">
+<meta http-equiv="refresh" content="1800">
+<title>HaulBoard — TOP DEALS</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:#fff}
+body{font-family:Arial,Helvetica,sans-serif;color:#000}
+.stage{width:800px;height:480px;margin:0 auto;padding:14px 26px 10px;display:flex;flex-direction:column;overflow:hidden;background:#fff}
+header{display:flex;justify-content:space-between;align-items:baseline;border-bottom:4px solid #000;padding-bottom:6px}
+h1{font-size:31px;letter-spacing:.5px;white-space:nowrap}
+.tag{font-size:18px;color:#555;font-weight:bold;text-align:right;white-space:nowrap}
+main{flex:1;display:flex;flex-direction:column;justify-content:space-evenly;min-height:0}
+footer{border-top:3px solid #000;padding-top:5px;font-size:18px;color:#555;display:flex;justify-content:space-between}
+.row{display:flex;align-items:center;border-bottom:2px solid #aaa;padding:3px 0}
+.row:last-child{border-bottom:none}
+.grow{flex:1;min-width:0}
+.rt{flex:none;text-align:right;margin-left:14px}
+.nm{font-size:24px;font-weight:bold;white-space:nowrap;overflow:hidden}
+.sub{font-size:19px;color:#555;margin-top:1px;white-space:nowrap;overflow:hidden}
+.price{font-size:34px;font-weight:bold;white-space:nowrap}
+.chip{display:inline-block;background:#000;color:#fff;font-weight:bold;padding:2px 10px;border-radius:4px}
+.store{font-size:19px;font-weight:bold;color:#555;letter-spacing:1px}
+.empty{font-size:26px;font-weight:bold;text-align:center;color:#555;line-height:1.5}
+</style>
+</head>
+<body>
+<div class="stage">
+<header><h1>TOP DEALS</h1><div class="tag">best money moves</div></header>
+<main><div data-cap="5"><div class="row" data-exp="2026-12-12">
+<div class="grow"><div class="store">1. DOLLAR GENERAL</div>
+<div class="nm">Sat $10/$40: oral care + Zicam + Tylenol patches + Pedigr…</div>
+<div class="sub">pay $9.75 · get back $6.16 · ends 12-12</div></div>
+<div class="rt"><div class="price">$3.59</div><div class="sub">net</div></div></div><div class="row" data-exp="2026-12-12">
+<div class="grow"><div class="store">2. WALGREENS</div>
+<div class="nm">Walgreens weekly scenario: 6 items FREE + $1.02 moneymake…</div>
+<div class="sub">pay $20.98 · get back $22.00 · ends 12-12</div></div>
+<div class="rt"><div class="price">-$1.02</div><div class="sub">net</div></div></div><div class="row" data-exp="2026-12-12">
+<div class="grow"><div class="store">3. CVS</div>
+<div class="nm">DealSeek 6-checkout roll: $75 gift cards -&gt; 17 items, $3.…</div>
+<div class="sub">pay $84.65 · get back $81.00 · ends 12-12</div></div>
+<div class="rt"><div class="price">$3.65</div><div class="sub">net</div></div></div><div class="row" data-exp="2026-12-12">
+<div class="grow"><div class="store">4. CVS</div>
+<div class="nm">Epic Beauty $10/$30: Gold Bond x2 + Neutrogena astringent…</div>
+<div class="sub">pay $9.47 · get back $10.00 · ends 12-12</div></div>
+<div class="rt"><div class="price">-$0.53</div><div class="sub">net</div></div></div><div class="row" data-exp="2026-12-12">
+<div class="grow"><div class="store">5. CVS</div>
+<div class="nm">Colgate toothpaste 50c each (buy 2, get $5 EB)</div>
+<div class="sub">pay $6.00 · get back $5.00 · ends 12-12</div></div>
+<div class="rt"><div class="price">$1.00</div><div class="sub">net</div></div></div><div class="row" data-exp="2026-12-12">
+<div class="grow"><div class="store">6. CVS</div>
+<div class="nm">Crest toothpaste/mouthwash $1.66 each (buy 3, get $5 EB)</div>
+<div class="sub">pay $9.97 · get back $5.00 · ends 12-12</div></div>
+<div class="rt"><div class="price">$4.97</div><div class="sub">net</div></div></div><div class="row" data-exp="2026-12-12">
+<div class="grow"><div class="store">7. CVS</div>
+<div class="nm">Gold Bond Foot Cream FREE + 21c (pay $4.79, get $5 EB)</div>
+<div class="sub">pay $4.79 · get back $5.00 · ends 12-12</div></div>
+<div class="rt"><div class="price">-$0.21</div><div class="sub">net</div></div></div><div class="row" data-exp="2026-12-12">
+<div class="grow"><div class="store">8. CVS</div>
+<div class="nm">Softsoap/Irish Spring body wash $1.75 each (buy 2, get $3…</div>
+<div class="sub">pay $6.50 · get back $3.00 · ends 12-12</div></div>
+<div class="rt"><div class="price">$3.50</div><div class="sub">net</div></div></div><div class="row" data-exp="2026-12-12">
+<div class="grow"><div class="store">9. CVS</div>
+<div class="nm">P&amp;G household spend $30 get $10 EB: Downy Rinse + Gain Fl…</div>
+<div class="sub">pay $23.96 · get back $10.00 · ends 12-12</div></div>
+<div class="rt"><div class="price">$13.96</div><div class="sub">net</div></div></div></div><div class="empty" id="empty-note" style="display:none">This week's top deals have ended.<br>New board lands Friday.</div></main>
+<footer><span>HaulBoard · Stafford TX</span><span>Board 2026-12-11 · new one Friday</span></footer>
+</div>
+
+<script>
+(function(){
+  var today=new Date(); today.setHours(0,0,0,0);
+  var rows=document.querySelectorAll('[data-exp]');
+  rows.forEach(function(r){
+    var exp=new Date(r.getAttribute('data-exp')+'T23:59:59');
+    if(exp<today){r.style.display='none';}
+  });
+  var cap=document.querySelector('[data-cap]');
+  if(cap){
+    var n=parseInt(cap.getAttribute('data-cap'),10),seen=0;
+    cap.querySelectorAll('[data-exp]').forEach(function(r){
+      if(r.style.display!=='none'){seen++; if(seen>n){r.style.display='none';}}
+    });
+    if(seen===0){var e=document.getElementById('empty-note'); if(e){e.style.display='block';}}
+  }
+})();
+</script>
+
+</body>
+</html>

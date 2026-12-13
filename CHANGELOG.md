@@ -2,6 +2,10 @@
 
 All notable deployments of the public HaulBoard page. Weekly content refreshes (new prices and deals) happen every Friday and are summarised in the commit message; this log tracks structural and feature changes.
 
+## 2026-12-12 — E-paper display screens (reTerminal E1001)
+- New `display/` folder: static 800×480 monochrome screens generated from the weekly board data by `display/generate_display.py` — Top Deals, Meat & Staples, Coupon Run (+ DG/CVS/Walgreens cards), Expiring Soon, Budget Pulse, Free + Family, Best by Store, index, and a 30-minute rotator for SenseCraft HMI.
+- Screens are regenerated on every Friday publish before the bulk push; expired-deal rows hide themselves client-side between publishes.
+
 ## 2026-12-11 — Weekly refresh
 - Al Aqsa End of the Year Fish Sale Dec 11–31 (from $5.99 each, free hilsa Fri–Sun on $100–$300 purchase). WFW/Papa Mart/Desi Brothers had no Dec 11–13 flyer at late-Friday recheck; their Dec 4–6 flyers are database history only. Big Basket grocery sale to Dec 14. Prime Bazaar counter verified Dec 11 (leg quarters 40 lb $34.99).
 - Coupons: 45 deals (website sources + Tsbayless DG paper scenario with SIDFM instant-savings warning + Txfrugalfinds H-E-B BOGOs). Picks: DealSeek DG $10/$40, Hip2Save Walgreens, DealSeek CVS roll. Most drugstore/DG deals end Sat Dec 12.
