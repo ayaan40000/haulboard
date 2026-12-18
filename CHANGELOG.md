@@ -2,6 +2,11 @@
 
 All notable deployments of the public HaulBoard page. Weekly content refreshes (new prices and deals) happen every Friday and are summarised in the commit message; this log tracks structural and feature changes.
 
+## 2026-12-18 — Weekly refresh
+- Papa Mart Grand Meat Sale Dec 17-20 (regular keema $4.39/lb, whole chicken cut-up $1.89/lb) + Weekend Mega Sale; WFW Meat Specials Dec 16-20 (regular ground beef $4.49/lb); Meat Grinder weekend deals Sat-Sun Dec 19-20 from reel captions + audio (beef boti $3.99/lb, organic bananas $0.29/lb); Al Aqsa December Perk free hilsa Dec 18-20 on $100+, fish sale to Dec 31. Desi Brothers/Big Basket/Al Madina/Hala: no new priced flyer. Prime Bazaar counter verified Dec 18, unchanged.
+- Coupons: 46 deals (website sources + Tsbayless/Real Deal Dealer DG Saturday graphics, Mama Bear Kroger, Txfrugalfinds H-E-B/Walgreens). DG Saturday public coupon is $5/$25 only, so every DG basket carries exact NEEDS PADDING to the $40 threshold. Picks: Walgreens CoverGirl + Sally Hansen moneymaker, Walgreens Colgate free after RR, Kroger Mega basket. CVS/Walgreens/DG deals end Sat Dec 19.
+- Free food re-verified to Dec 28 (nothing confirmed Christmas Day); events Dec 18-Jan 8 (85, Top 5 regenerated). Database: 2,472 prices. Validation initially failed on a service-worker version mismatch, fixed (cache v24), then PASS.
+
 ## 2026-12-12 — E-paper display screens (reTerminal E1001)
 - New `display/` folder: static 800×480 monochrome screens generated from the weekly board data by `display/generate_display.py` — Top Deals, Meat & Staples, Coupon Run (+ DG/CVS/Walgreens cards), Expiring Soon, Budget Pulse, Free + Family, Best by Store, index, and a 30-minute rotator for SenseCraft HMI.
 - Screens are regenerated on every Friday publish before the bulk push; expired-deal rows hide themselves client-side between publishes.
