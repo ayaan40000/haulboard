@@ -31,10 +31,14 @@ dueTime (HH:MM|null), priority, tags[]}], events:[{title, start (ISO),
 end (ISO|null), allDay}]}`. Hard deadline = priority ≥ 5 or tag
 deadline/money/settlement; routine = tag `system` (hidden).
 
-Newest coupons file discovery: GitHub Contents API listing of `data/`
-(unauthenticated, cached 25 min) → `../data/coupons-latest.json` pointer →
-probe the last 21 days. Keep `coupons-latest.json` updated on each Friday
-publish (same convention as `events-latest.json`).
+Newest coupons/events file discovery, fastest path first:
+`../data/coupons-latest.json` / `events-latest.json` pointer (same-origin)
+→ GitHub Contents API listing of `data/` (unauthenticated, slow —
+fallback only, never on the critical path; SenseCraft screenshots early)
+→ probe the last 21 days. Discovery cached 25 min. Keep both pointers
+updated on each Friday publish. Expiring renders wishlist terms
+immediately and its deal list as soon as coupons land; the 1 MB
+`prices.json` (wishlist last-tracked price only) never gates the slide.
 
 Honest states: loading / empty / couldn't-load; a failed refetch keeps the
 last good data and says so; `e1001.json` older than 1 hour shows a STALE

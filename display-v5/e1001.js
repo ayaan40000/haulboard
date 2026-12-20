@@ -173,12 +173,12 @@ function loadPrices() {
   });
 }
 
-/* Dated-file discovery. Coupons: GitHub Contents API listing of data/
-   (unauthenticated) -> data/coupons-latest.json pointer -> probe the
-   last 21 days. Events: data/events-latest.json pointer first (per
-   spec), Contents API as fallback. Discovery is cached 25 min so the
-   unauthenticated API budget (60/hr/IP) is never approached; the file
-   contents themselves are still refetched every 5 min. */
+/* Dated-file discovery, FASTEST PATH FIRST: same-origin pointer file
+   (data/coupons-latest.json / events-latest.json, updated each Friday
+   run) -> GitHub Contents API listing of data/ (unauthenticated, slow,
+   rate-limited — fallback only, never on the critical path: SenseCraft
+   screenshots before a slow chain settles) -> probe the last 21 days.
+   Discovery is cached 25 min; file contents refetch every 5 min. */
 var discovered = {};   /* kind -> {file, at} */
 function apiNewest(re) {
   return fetch(GH_API_DATA, { headers: { "Accept": "application/vnd.github+json" },
@@ -213,9 +213,8 @@ function probeRecent(prefix, days) {
 function discover(kind, re, pointer, prefix) {
   var hit = discovered[kind];
   if (hit && Date.now() - hit.at < 25 * 60000) return Promise.resolve(hit.file);
-  var first = kind === "events"
-    ? pointerFile(pointer).catch(function () { return apiNewest(re); })
-    : apiNewest(re).catch(function () { return pointerFile(pointer); });
+  var first = pointerFile(pointer)
+    .catch(function () { return apiNewest(re); });
   return first.then(function (file) {
     discovered[kind] = { file: file, at: Date.now() };
     return file;
@@ -961,7 +960,7 @@ function pageLookahead() {
     }
   });
 }
-function dealSection(listId, labId, out, fresh, emptyMsg) {
+function dealSection(listId, labId, out, fresh, emptyMsg, titleN, subN) {
   var box = $(listId); if (!box) return;
   box.innerHTML = "";
   if (!out) {
@@ -973,16 +972,16 @@ function dealSection(listId, labId, out, fresh, emptyMsg) {
     box.appendChild(el("div", "gempty", emptyMsg));
   out.rows.forEach(function (row) {
     box.appendChild(rowCard(row,
-      "lcard deal" + (row.right === "LIVE" ? " hot" : ""), 22, 36));
+      "lcard deal" + (row.right === "LIVE" ? " hot" : ""), titleN || 22, subN || 36));
   });
 }
 function pageHaulboard() {
   var today = todayCT();
   loadCoupons().then(function (r) {
-    var out = r ? couponRows(r.data, today, 3) : null;
+    var out = r ? couponRows(r.data, today, 6) : null;
     dealSection("coupon-list", null, out, r && r.fresh,
                 r ? "No valid coupon deals right now."
-                  : "Couldn't load coupon deals just now.");
+                  : "Couldn't load coupon deals just now.", 27, 40);
     setText("coupon-lab", out
       ? "· " + out.stamp.replace("HaulBoard coupons · ", "")
                  .replace("week of ", "wk ") + " · " +
@@ -994,7 +993,7 @@ function pageHaulboard() {
     var out = r ? meatRows(r.data, today, 3) : null;
     dealSection("meat-list", null, out, r && r.fresh,
                 r ? "No halal meat prices on file."
-                  : "Couldn't load meat prices just now.");
+                  : "Couldn't load meat prices just now.", 27, 40);
     setText("meat-lab", out
       ? "· " + out.stamp.replace("HaulBoard prices · ", "") + " · " +
         out.note + (r.fresh ? "" : " · couldn't refresh")
@@ -1032,51 +1031,70 @@ function pageMeat() {
             "meat prices");
 }
 function pageGrocery() { loadGrocery().then(renderGrocery); }
+function renderWish(checks, checking) {
+  var wish = $("wish-list"); wish.innerHTML = "";
+  if (!checks.length)
+    wish.appendChild(el("div", "wishsub", "Wishlist is empty."));
+  checks.forEach(function (w) {
+    var row = el("div", "wishrow");
+    var title = w.term.replace(/\b\w/g, function (ch) {
+      return ch.toUpperCase();
+    });
+    row.appendChild(el("div", "wishtitle", title));
+    var sub;
+    if (checking) sub = "Checking this week's deals\u2026";
+    else if (w.hits.length) sub = "Deal hit: " + trunc(w.hits[0].title, 40);
+    else if (w.tracked) {
+      var t = w.tracked;
+      sub = "No deal this week. Last tracked " + money(t.price) +
+        (t.basis ? "/" + t.basis : "") + " at " + t.store +
+        ", captured " + fmtDate(t.captured) +
+        (t.valid_to ? " (flyer ended " + fmtDate(t.valid_to) + ")" : "") + ".";
+    } else if (w.unchecked) sub = "Couldn't check just now.";
+    else sub = "No deal this week, nothing tracked yet.";
+    row.appendChild(el("div", "wishsub", sub));
+    wish.appendChild(row);
+  });
+}
 function pageExpiring() {
   var today = todayCT();
-  Promise.all([loadCoupons(), loadPrices(), loadWishlistTerms()])
-    .then(function (res) {
-      var cr = res[0], pr = res[1], terms = res[2];
-      var box = $("exp-list"); box.innerHTML = "";
-      if (!cr) {
-        setText("stamp", "Couldn't refresh — retrying every 5 min");
-        box.appendChild(el("div", "gempty",
-          "Couldn't load coupon deals just now."));
-      } else {
-        var out = expiringRows(cr.data, today, 5);
-        setText("stamp", out.stamp + (cr.fresh ? "" : " · couldn't refresh"));
-        setText("note", out.note);
-        if (!out.rows.length)
-          box.appendChild(el("div", "gempty", "Nothing expiring soon."));
-        out.rows.forEach(function (row) {
-          box.appendChild(rowCard(row, "lcard deal", 22, 36));
-        });
-      }
-      var wish = $("wish-list"); wish.innerHTML = "";
-      var checks = wishlistCheck(terms, cr ? cr.data : null,
-                                 pr ? pr.data : null, today);
-      if (!checks.length)
-        wish.appendChild(el("div", "wishsub", "Wishlist is empty."));
-      checks.forEach(function (w) {
-        var row = el("div", "wishrow");
-        var title = w.term.replace(/\b\w/g, function (ch) {
-          return ch.toUpperCase();
-        });
-        row.appendChild(el("div", "wishtitle", title));
-        var sub;
-        if (!cr && !pr) sub = "Couldn't check just now.";
-        else if (w.hits.length) sub = "Deal hit: " + trunc(w.hits[0].title, 40);
-        else if (w.tracked) {
-          var t = w.tracked;
-          sub = "No deal this week. Last tracked " + money(t.price) +
-            (t.basis ? "/" + t.basis : "") + " at " + t.store +
-            ", captured " + fmtDate(t.captured) +
-            (t.valid_to ? " (flyer ended " + fmtDate(t.valid_to) + ")" : "") + ".";
-        } else sub = "No deal this week, nothing tracked yet.";
-        row.appendChild(el("div", "wishsub", sub));
-        wish.appendChild(row);
+  /* Never gate the whole slide on the slowest fetch (SenseCraft
+     screenshots early): wishlist terms render immediately from the
+     local fallback, the expiring list renders as soon as coupons
+     land, and the wishlist verdict fills in when coupons + prices
+     (1 MB, only needed for last-tracked price) settle. */
+  renderWish(WISHLIST_FALLBACK.map(function (t) {
+    return { term: t, hits: [], tracked: null };
+  }), true);
+  var cr, pr, terms, settled = 0;
+  function wishVerdict() {
+    if (++settled < 3) return;
+    var checks = wishlistCheck(terms, cr ? cr.data : null,
+                               pr ? pr.data : null, today);
+    if (!cr && !pr) checks.forEach(function (w) { w.unchecked = true; });
+    renderWish(checks, false);
+  }
+  loadCoupons().then(function (r) {
+    cr = r;
+    var box = $("exp-list"); box.innerHTML = "";
+    if (!cr) {
+      setText("stamp", "Couldn't refresh \u2014 retrying every 5 min");
+      box.appendChild(el("div", "gempty",
+        "Couldn't load coupon deals just now."));
+    } else {
+      var out = expiringRows(cr.data, today, 5);
+      setText("stamp", out.stamp + (cr.fresh ? "" : " \u00b7 couldn't refresh"));
+      setText("note", out.note);
+      if (!out.rows.length)
+        box.appendChild(el("div", "gempty", "Nothing expiring soon."));
+      out.rows.forEach(function (row) {
+        box.appendChild(rowCard(row, "lcard deal", 22, 36));
       });
-    });
+    }
+    wishVerdict();
+  });
+  loadPrices().then(function (r) { pr = r; wishVerdict(); });
+  loadWishlistTerms().then(function (t) { terms = t; wishVerdict(); });
 }
 function pageWeather() {
   var today = todayCT();

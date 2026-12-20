@@ -86,6 +86,15 @@
 .b .deal .rv{right:14px;top:6px;width:96px}
 .b .deal .rv .big{font-size:22px}
 .b .deal .rv .small{font-size:13px}
+.b .hb .deal{height:34px;margin-bottom:4px;border-radius:12px}
+.b .hb .deal .lv{top:3px}
+.b .hb .deal .lv .big{font-size:18px}
+.b .hb .deal .lv .small{font-size:10px}
+.b .hb .deal .lt{left:108px;top:2px;width:272px;font-size:18px;line-height:1}
+.b .hb .deal .ls{left:108px;top:21px;width:272px;font-size:12px;line-height:1}
+.b .hb .deal .rv{top:3px}
+.b .hb .deal .rv .big{font-size:18px}
+.b .hb .deal .rv .small{font-size:11px}
 .b .qrcard{background:#fff;border-radius:20px;padding:4px 0;text-align:center}
 .b .qrcard svg{display:block;margin:0 auto}
 .b .qrlabel{font-size:17px;font-weight:800;margin-top:3px;line-height:20px}
