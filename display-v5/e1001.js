@@ -1174,10 +1174,41 @@ function pageWeather() {
   });
 }
 
+function pageQuran() {
+  var tries = 0;
+  function fit(id, text, sizes) {
+    var e = $(id); e.textContent = text;
+    var n = text.length;
+    e.style.fontSize = (n < sizes[0] ? sizes[3] : n < sizes[1] ? sizes[4] : sizes[5]) + "px";
+  }
+  function attempt() {
+    tries++;
+    fetchJSON("https://api.alquran.cloud/v1/ayah/random/editions/quran-uthmani,en.transliteration,en.asad")
+    .then(function (r) {
+      var d = r && r.data;
+      if (!d || d.length < 3) throw new Error("shape");
+      var ar = d[0], tr = d[1], en = d[2];
+      /* Very long verses overflow 800x480: re-roll a few times. */
+      if ((en.text.length > 430 || ar.text.length > 260) && tries < 6) { attempt(); return; }
+      setText("q-ref", "Surah " + ar.surah.englishName + " (" +
+        ar.surah.englishNameTranslation + ") · " + ar.surah.number +
+        ":" + ar.numberInSurah);
+      fit("q-ar", ar.text, [70, 150, 0, 44, 36, 29]);
+      fit("q-tr", tr.text, [110, 220, 0, 23, 20, 17]);
+      fit("q-en", "\u201c" + en.text + "\u201d", [170, 300, 0, 23, 20, 17]);
+      setText("q-src", "Random verse each refresh \u00b7 AlQuran Cloud \u00b7 Asad translation \u00b7 " + clockCT() + " CT");
+    }).catch(function () {
+      if (tries < 3) { attempt(); return; }
+      setText("q-ref", "Couldn\u2019t load a verse \u2014 retrying every 5 min");
+    });
+  }
+  attempt();
+}
+
 var PAGES = { today: pageToday, deadlines: pageDeadlines, events: pageEvents,
   calendar: pageCalendar, lookahead: pageLookahead, haulboard: pageHaulboard,
   couponing: pageCouponing, meat: pageMeat, grocery: pageGrocery,
-  expiring: pageExpiring, weather: pageWeather };
+  expiring: pageExpiring, weather: pageWeather, quran: pageQuran };
 window.E1001 = {
   page: function (name) {
     var fn = PAGES[name];
