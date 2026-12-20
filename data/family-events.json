@@ -1,0 +1,21 @@
+{
+  "picks": [],
+  "schema": {
+    "description": "Family event picks ('interested' toggles) written by family.html via the GitHub Contents API. Each save is one git commit. One record per event: the pick is shared, so either person toggling it off removes the record.",
+    "picks[]": {
+      "address": "string, copied from source event",
+      "cost": "string, copied from source event",
+      "date": "string, YYYY-MM-DD copied from source event",
+      "eventId": "string, same value as id (kept explicit for readers)",
+      "id": "string, stable id derived from event identity: 'ev-' + date + '-' + slug(title) + '-' + base36 hash of date|title|venue|time (lowercased). Same event always derives the same id, so toggles dedupe across weekly events files.",
+      "pickedAt": "string, ISO 8601 timestamp with timezone offset",
+      "pickedBy": "string, 'Nayab' or 'Ayaan' who first toggled it on",
+      "source": "string, organiser/venue URL copied from source event",
+      "time": "string, copied from source event (display text, e.g. '4:00 PM-8:00 PM')",
+      "title": "string, copied from source event 'name'",
+      "venue": "string, copied from source event"
+    }
+  },
+  "updatedAt": null,
+  "version": 1
+}

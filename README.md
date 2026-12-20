@@ -42,15 +42,38 @@ Static 800×480 monochrome screens for the reTerminal E1001 kitchen display, reg
 
 Every item is tagged **VERIFIED** (seen on the store/org's own post, flyer, or page that run) or **UNVERIFIED**. Prices are never invented.
 
+## E1001 auto-update sync
+
+`data/e1001.json` (TickTick task titles/dates + Google Calendar event titles/dates for the E1001 display; descriptions, locations and attendees are never published) is refreshed by the `E1001 sync` GitHub Actions workflow (`.github/workflows/e1001-sync.yml`, cron every 15 minutes + manual dispatch) running `tools/update_e1001.py` (stdlib only). The same run syncs family-page grocery items and event picks into TickTick one-way, deduped by `data/family-sync-state.json`. It needs two repo secrets (`TICKTICK_TOKEN`, `GCAL_ICAL_URL`) — setup steps, cadence caveats and the exact schema are in `docs/E1001-SYNC.md`. Note this repo is public, so task/event titles in `data/e1001.json` are world-readable; keep sensitive detail in descriptions, which the pipeline never reads.
+
 ## Phone web app
 
 The site is a progressive web app: open the live link in your phone browser and choose **Add to Home Screen**. It launches full-screen, keeps the current board available offline, and refreshes to the new board each Friday after the push.
+
+## Family page (shared grocery list + event picks)
+
+**Live:** https://ayaan40000.github.io/haulboard/family.html — reached by QR code on the fridge; Nayab is the main user, Ayaan occasional. One mobile-first page, same design language as the board, with three sections:
+
+- **Grocery list** — add an item with optional quantity/note, tagged with who added it (Nayab/Ayaan selector, remembered per phone), check items off, remove them, clear the checked-off pile
+- **Family events** — upcoming events from the newest dated `data/events-YYYY-MM-DD.json` (the page discovers it itself: GitHub Contents API listing of `data/` first, then the `data/events-latest.json` pointer, then a probe of recent Fridays), with Free / Weekend / Interested-only filters, search, and an **Interested** toggle per event
+- **Our calendar** — the Interested picks grouped by day, soonest first (list-by-date, not a month grid — it reads better on a phone)
+
+**How writes work.** There is no server and no token in the page, the QR code, or this repo. Each phone asks once for a GitHub fine-grained personal access token and keeps it in that phone's browser `localStorage` only. With a token, the page writes directly to this repo through the GitHub Contents API (`GET` the JSON file for its `sha`, edit, `PUT` it back with the `sha`; on a 409 clash it refetches and retries once). Every save is one small git commit to `data/family-list.json` or `data/family-events.json`, so the other phone sees the change in about a minute (GitHub Pages/raw propagation). Without a token the page is read-only: it reads the same JSON from `raw.githubusercontent.com` (cache-busted, same-origin fallback) and shows a clear read-only banner with editing disabled.
+
+**One-time token setup (Ayaan).**
+
+1. Create a fine-grained PAT at https://github.com/settings/personal-access-tokens/new — resource owner `ayaan40000`, **Repository access: Only select repositories → `haulboard`**, **Permissions → Contents: Read and write**, expiry of your choice (a year is reasonable; renew when it lapses). Nothing else.
+2. Open `family.html` on each phone (scan the QR), scroll to **Phone setup**, paste the token, tap **Save token on this phone**. The page checks the token against GitHub before storing it and shows the connection status there; **Clear token** removes it from that phone.
+3. Same token on both phones, or one token each — either works. If a phone is lost or the token leaks, revoke it in GitHub Settings → Developer settings → Fine-grained tokens and issue a new one; the old token stops working everywhere.
+
+**Data shapes** (also documented inside each file's `schema` field): list items are `{id (uuid), text, qty, note, addedBy, addedAt, done, doneAt, doneBy}`; event picks are `{id, eventId, title, date, time, venue, address, cost, source, pickedBy, pickedAt}` where `id` is derived deterministically from the event's date/title/venue/time (source events carry no id), so the same event in next week's file toggles the same pick instead of duplicating it. A pick is shared: either person toggling Interested off removes the record. The Friday run should keep `data/events-latest.json` pointing at the newest events file as the discovery fallback.
 
 ## Repo layout
 
 | Path | Purpose |
 | --- | --- |
 | `index.html` | The board itself — one self-contained file (inline CSS/JS, no external fonts or scripts; the only external images are product photos from the saved, preflighted library — policy in `docs/DEVELOPMENT.md`) |
+| `family.html` | Family page — shared grocery list, event Interested toggles and calendar; writes `data/family-list.json` / `data/family-events.json` via the GitHub Contents API with a per-phone fine-grained PAT kept in `localStorage` (no token in code, QR, or repo); read-only without one |
 | `manifest.webmanifest` | Web app manifest (name, colors, icons) for Add to Home Screen |
 | `icon.svg` | App icon (the "Tag H" mark; also shown in the page header) |
 | `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`, `icon-maskable-512.png` | PNG home-screen icons (iPhone needs a PNG touch icon) |
@@ -75,9 +98,9 @@ The site is a progressive web app: open the live link in your phone browser and 
 
 This repo is public because free GitHub Pages requires it. Therefore:
 
-- No personal names, home addresses, or phone numbers are ever published here — only "Stafford, TX 77477" and public store addresses already shown on the board
-- Every push is preceded by a privacy scan for name / street / phone-number patterns; a hit stops the push
-- "My list" data never leaves the device it was created on
+- No personal names, home addresses, or phone numbers are ever published here — only "Stafford, TX 77477" and public store addresses already shown on the board. **One owner-approved exception (2026-12-20):** the family page's grocery list and event picks carry first names only ("Nayab" / "Ayaan" as added-by / picked-by) in `data/family-list.json` and `data/family-events.json`, because the shared list needs to say who added what. Nothing else personal goes in those files — groceries and events only
+- Every push is preceded by a privacy scan for name / street / phone-number patterns; a hit stops the push (the family files' first-name fields above are the scanned-for exception, not a loophole)
+- "My list" data never leaves the device it was created on. The family page's access token likewise never leaves the phone it was pasted into — it lives in that browser's `localStorage` and is sent only to `api.github.com`
 
 ## Status
 

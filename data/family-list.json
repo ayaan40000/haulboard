@@ -1,0 +1,19 @@
+{
+  "items": [],
+  "schema": {
+    "description": "Shared family grocery list written by family.html via the GitHub Contents API. Each save is one git commit.",
+    "items[]": {
+      "addedAt": "string, ISO 8601 timestamp with timezone offset",
+      "addedBy": "string, 'Nayab' or 'Ayaan'",
+      "done": "boolean, true once checked off",
+      "doneAt": "string|null, ISO 8601 timestamp when checked off, null while open",
+      "doneBy": "string|null, 'Nayab' or 'Ayaan' who checked it off, null while open",
+      "id": "string, stable uuid (crypto.randomUUID), never reused",
+      "note": "string, optional note (brand, store, ripeness, ...); empty string when not given",
+      "qty": "string, optional quantity as typed (e.g. '2', '1 kg', 'a dozen'); empty string when not given",
+      "text": "string, item name as typed"
+    }
+  },
+  "updatedAt": null,
+  "version": 1
+}

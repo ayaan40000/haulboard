@@ -12,6 +12,13 @@ The data behind the board, published with it every week. All files are plain tex
 | `coupons-YYYY-MM-DD.json` | Dated coupon shortlists (added per research round) — couponer-identified deals with the posters' math preserved, tagged VERIFIED / UNVERIFIED |
 | `coupon-outcomes.json` | Register-check log for shortlist deals (expected final price vs register total) + per-source reliability scores (Phase B2) |
 | `essentials.json` | Track C taxonomy v2: essentials category tree (Paper goods / Laundry / Cleaning / Health & beauty), stock-up prices with the deal that set them, best tracked prices, and per-store clearance notes |
+| `events-YYYY-MM-DD.json` | Dated family-events sweep (`{as_of, lookahead_days, events[]}`; each event: name, date, time, venue, address, cost, ages, drive_minutes, notes, source, verified) |
+| `events-latest.json` | Pointer (`{file, as_of}`) to the newest dated events file; `family.html` discovery fallback — update on each Friday run |
+| `family-list.json` | Shared family grocery list written by `family.html` (Contents API, one commit per save); schema documented in the file |
+| `family-events.json` | Family event Interested picks written by `family.html` (Contents API, one commit per save); schema documented in the file |
+| `e1001.json` | E1001 display feed: TickTick task titles/dates + Google Calendar event titles/dates only (no descriptions/locations/attendees), refreshed ~every 15 min by `.github/workflows/e1001-sync.yml` running `tools/update_e1001.py`; schema + setup in `docs/E1001-SYNC.md` |
+| `family-sync-state.json` | Dedupe state for family-page → TickTick sync (ids already created as tasks) |
+| `coupons-latest.json` | Pointer (`{file, as_of}`) to newest dated coupons-deals file; display-v5 fallback discovery — update each Friday run |
 
 ## Why there is no `prices.db` file here
 
@@ -28,5 +35,5 @@ Expired prices are kept — they are the history the price-trend features (Roadm
 ## Rules
 
 - Every price traces to a source: a store's own flyer post/ad, or a labelled UNVERIFIED secondary source
-- No personal data is stored in these files — no names, no home address, no phone numbers; locations are store addresses and "Stafford, TX 77477"
+- No personal data is stored in these files — no names, no home address, no phone numbers; locations are store addresses and "Stafford, TX 77477". Exceptions (owner-approved 2026-12-20): `family-list.json` / `family-events.json` carry first names only ("Nayab" / "Ayaan") as added-by / picked-by; `e1001.json` carries task/event titles and dates only for the E1001 display — world-readable, so sensitive detail belongs in descriptions, which the pipeline never reads
 - Updated on the Friday run, in the same commit as the refreshed board whenever data changed

@@ -1,0 +1,628 @@
+{
+ "generatedAt": "2026-12-20T13:54:42.040298-06:00",
+ "tasks": [
+  {
+   "title": "Back exercise regimen (BackForge)",
+   "due": "2026-12-20",
+   "dueTime": null,
+   "priority": 3,
+   "tags": [
+    "sampson",
+    "health"
+   ]
+  },
+  {
+   "title": "Parents' B1/B2 visa slot watch (Mumbai priority)",
+   "due": "2026-12-20",
+   "dueTime": null,
+   "priority": 3,
+   "tags": [
+    "system",
+    "sampson",
+    "family"
+   ]
+  },
+  {
+   "title": "Daily weigh-in 9 AM (habit, until TickTick habit set)",
+   "due": "2026-12-20",
+   "dueTime": "09:00",
+   "priority": 1,
+   "tags": [
+    "system",
+    "sampson",
+    "health"
+   ]
+  },
+  {
+   "title": "Assurant cancellation: send draft, cover Dec 18 charge too",
+   "due": "2026-12-21",
+   "dueTime": null,
+   "priority": 5,
+   "tags": [
+    "money",
+    "sampson",
+    "waiting-on-ayaan"
+   ]
+  },
+  {
+   "title": "Kroger settlement claim deadline (Ayaan + Nayab)",
+   "due": "2026-12-21",
+   "dueTime": null,
+   "priority": 5,
+   "tags": [
+    "money",
+    "sampson",
+    "deadline"
+   ]
+  },
+  {
+   "title": "TickTick maintenance + daily sync + E1001 dashboard",
+   "due": "2026-12-21",
+   "dueTime": "08:00",
+   "priority": 3,
+   "tags": [
+    "system",
+    "sampson"
+   ]
+  },
+  {
+   "title": "Repo Radar weekly (Mon)",
+   "due": "2026-12-21",
+   "dueTime": "11:40",
+   "priority": 1,
+   "tags": [
+    "system",
+    "sampson"
+   ]
+  },
+  {
+   "title": "$1,000 stock challenge: daily 2:40 PM decision",
+   "due": "2026-12-21",
+   "dueTime": "14:40",
+   "priority": 3,
+   "tags": [
+    "system",
+    "money",
+    "sampson"
+   ]
+  },
+  {
+   "title": "Claude FX strategy paper test $5,000 (Dec 21-28, daily 3:30 PM report)",
+   "due": "2026-12-21",
+   "dueTime": "15:30",
+   "priority": 3,
+   "tags": [
+    "system",
+    "money",
+    "sampson"
+   ]
+  },
+  {
+   "title": "Muse strategy paper test $5,000 (Dec 21-28, daily 3:30 PM report)",
+   "due": "2026-12-21",
+   "dueTime": "15:30",
+   "priority": 3,
+   "tags": [
+    "system",
+    "money",
+    "sampson"
+   ]
+  },
+  {
+   "title": "AYU Studio content production + maintenance",
+   "due": "2026-12-21",
+   "dueTime": "15:37",
+   "priority": 3,
+   "tags": [
+    "system",
+    "sampson",
+    "waiting-on-ayaan"
+   ]
+  },
+  {
+   "title": "Reconnect Robinhood before credential expires",
+   "due": "2026-12-23",
+   "dueTime": null,
+   "priority": 3,
+   "tags": [
+    "money",
+    "sampson",
+    "deadline",
+    "waiting-on-ayaan"
+   ]
+  },
+  {
+   "title": "Houston home watch / HomeBase (Wed publish)",
+   "due": "2026-12-23",
+   "dueTime": "09:37",
+   "priority": 1,
+   "tags": [
+    "system",
+    "sampson"
+   ]
+  },
+  {
+   "title": "CarHunt: reliable car under $15K (Thu publish)",
+   "due": "2026-12-24",
+   "dueTime": "09:37",
+   "priority": 3,
+   "tags": [
+    "system",
+    "sampson"
+   ]
+  },
+  {
+   "title": "Octopus Saving Sessions free electricity Dec 24-25",
+   "due": "2026-12-24",
+   "dueTime": "12:45",
+   "priority": 3,
+   "tags": [
+    "money",
+    "sampson",
+    "waiting-on-ayaan"
+   ]
+  },
+  {
+   "title": "HaulBoard weekly grocery/meat deals (Fri)",
+   "due": "2026-12-25",
+   "dueTime": "09:37",
+   "priority": 3,
+   "tags": [
+    "system",
+    "sampson",
+    "family"
+   ]
+  },
+  {
+   "title": "Monthly look-back report (Dec edition Dec 27, 7 PM)",
+   "due": "2026-12-27",
+   "dueTime": "19:00",
+   "priority": 3,
+   "tags": [
+    "system",
+    "sampson"
+   ]
+  },
+  {
+   "title": "Equifax FCRA settlement deadline",
+   "due": "2026-12-28",
+   "dueTime": null,
+   "priority": 5,
+   "tags": [
+    "money",
+    "sampson",
+    "deadline"
+   ]
+  },
+  {
+   "title": "GoodRx settlement claim deadline (Ayaan + Nayab)",
+   "due": "2026-12-29",
+   "dueTime": null,
+   "priority": 5,
+   "tags": [
+    "money",
+    "sampson",
+    "deadline"
+   ]
+  },
+  {
+   "title": "ICICI Forex excess >$2,000 deadline",
+   "due": "2026-12-31",
+   "dueTime": null,
+   "priority": 3,
+   "tags": [
+    "money",
+    "sampson",
+    "deadline"
+   ]
+  },
+  {
+   "title": "Kobo Forma battery delivery + repair",
+   "due": "2026-12-31",
+   "dueTime": null,
+   "priority": 3,
+   "tags": [
+    "sampson",
+    "deadline"
+   ]
+  },
+  {
+   "title": "Outlook sales-ops system v1.0 (live Dec 31)",
+   "due": "2026-12-31",
+   "dueTime": null,
+   "priority": 3,
+   "tags": [
+    "sampson",
+    "work",
+    "waiting-on-ayaan"
+   ]
+  },
+  {
+   "title": "Outlook email/sales system (duplicate tracker of v1.0)",
+   "due": "2026-12-31",
+   "dueTime": null,
+   "priority": 1,
+   "tags": [
+    "sampson",
+    "work"
+   ]
+  },
+  {
+   "title": "Muse plan ~$10/month watch",
+   "due": "2027-01-01",
+   "dueTime": null,
+   "priority": 1,
+   "tags": [
+    "system",
+    "money",
+    "sampson"
+   ]
+  },
+  {
+   "title": "Izhaan Lifetouch photos: fallback code ends Jan 31",
+   "due": "2027-01-31",
+   "dueTime": null,
+   "priority": 1,
+   "tags": [
+    "sampson",
+    "deadline",
+    "family"
+   ]
+  },
+  {
+   "title": "Class-action settlements: Kroger/GoodRx remain",
+   "due": null,
+   "dueTime": null,
+   "priority": 5,
+   "tags": [
+    "money",
+    "sampson",
+    "deadline"
+   ]
+  },
+  {
+   "title": "2025 tax return: sign pages 1+3, bank details",
+   "due": null,
+   "dueTime": null,
+   "priority": 3,
+   "tags": [
+    "money",
+    "sampson",
+    "waiting-on-ayaan"
+   ]
+  },
+  {
+   "title": "Diversified investment plan: allocation/NRE-NRO/I Bond calls",
+   "due": null,
+   "dueTime": null,
+   "priority": 3,
+   "tags": [
+    "money",
+    "sampson",
+    "waiting-on-ayaan"
+   ]
+  },
+  {
+   "title": "E1001 display slideshows: pick Swiss or Cards v4",
+   "due": null,
+   "dueTime": null,
+   "priority": 3,
+   "tags": [
+    "sampson",
+    "waiting-on-ayaan"
+   ]
+  },
+  {
+   "title": "January India trip: tirzepatide prep",
+   "due": null,
+   "dueTime": null,
+   "priority": 3,
+   "tags": [
+    "sampson",
+    "health",
+    "waiting-on-ayaan"
+   ]
+  },
+  {
+   "title": "Silverbrooke parcel pickup Box M 62",
+   "due": null,
+   "dueTime": null,
+   "priority": 3,
+   "tags": [
+    "sampson",
+    "family",
+    "waiting-on-ayaan"
+   ]
+  },
+  {
+   "title": "Text to Nayab about Huma's money",
+   "due": null,
+   "dueTime": null,
+   "priority": 3,
+   "tags": [
+    "sampson",
+    "family",
+    "waiting-on-ayaan"
+   ]
+  },
+  {
+   "title": "AANGAN family journal: mockup feedback",
+   "due": null,
+   "dueTime": null,
+   "priority": 1,
+   "tags": [
+    "sampson",
+    "waiting-on-ayaan"
+   ]
+  },
+  {
+   "title": "Acoustic guitar purchase: pick from top 5",
+   "due": null,
+   "dueTime": null,
+   "priority": 1,
+   "tags": [
+    "1",
+    "sampson",
+    "waiting-on-ayaan"
+   ]
+  },
+  {
+   "title": "Custom voice creation availability watch",
+   "due": null,
+   "dueTime": null,
+   "priority": 1,
+   "tags": [
+    "system",
+    "sampson"
+   ]
+  },
+  {
+   "title": "Delta DL1276 expense reimbursement",
+   "due": null,
+   "dueTime": null,
+   "priority": 1,
+   "tags": [
+    "money",
+    "sampson",
+    "waiting-on-ayaan"
+   ]
+  },
+  {
+   "title": "Delta DL1601 goodwill miles pushback",
+   "due": null,
+   "dueTime": null,
+   "priority": 1,
+   "tags": [
+    "sampson",
+    "waiting-on-ayaan"
+   ]
+  },
+  {
+   "title": "Dye-sublimation printer deal watch",
+   "due": null,
+   "dueTime": null,
+   "priority": 1,
+   "tags": [
+    "system",
+    "sampson"
+   ]
+  },
+  {
+   "title": "E-reader pick (<= $500, 8-10 inch)",
+   "due": null,
+   "dueTime": null,
+   "priority": 1,
+   "tags": [
+    "sampson",
+    "waiting-on-ayaan"
+   ]
+  },
+  {
+   "title": "HomeBase dashboard maintenance",
+   "due": null,
+   "dueTime": null,
+   "priority": 1,
+   "tags": [
+    "system",
+    "sampson"
+   ]
+  },
+  {
+   "title": "Houston 2028 business: 2027 validation gates",
+   "due": null,
+   "dueTime": null,
+   "priority": 1,
+   "tags": [
+    "money",
+    "sampson"
+   ]
+  },
+  {
+   "title": "Parents' India B1/B2 slots (companion tracker)",
+   "due": null,
+   "dueTime": null,
+   "priority": 1,
+   "tags": [
+    "sampson",
+    "family"
+   ]
+  },
+  {
+   "title": "Perfume store: Elena outreach go-ahead",
+   "due": null,
+   "dueTime": null,
+   "priority": 1,
+   "tags": [
+    "sampson",
+    "waiting-on-ayaan"
+   ]
+  },
+  {
+   "title": "Physio practice app for sister-in-law",
+   "due": null,
+   "dueTime": null,
+   "priority": 1,
+   "tags": [
+    "sampson",
+    "family",
+    "waiting-on-ayaan"
+   ]
+  },
+  {
+   "title": "Pi browser build (argo-pi back online Dec 14)",
+   "due": null,
+   "dueTime": null,
+   "priority": 1,
+   "tags": [
+    "system",
+    "sampson"
+   ]
+  },
+  {
+   "title": "Walking pad pick",
+   "due": null,
+   "dueTime": null,
+   "priority": 1,
+   "tags": [
+    "sampson",
+    "health",
+    "waiting-on-ayaan"
+   ]
+  },
+  {
+   "title": "Notes: Schedule Emails!!!!",
+   "due": null,
+   "dueTime": null,
+   "priority": 0,
+   "tags": []
+  }
+ ],
+ "events": [
+  {
+   "title": "Soham Hundekar's birthday",
+   "start": "2026-12-22T00:00:00-06:00",
+   "end": "2026-12-23T00:00:00-06:00",
+   "allDay": true
+  },
+  {
+   "title": "Hazarat Ali's Birthday",
+   "start": "2026-12-23T00:00:00-06:00",
+   "end": "2026-12-24T00:00:00-06:00",
+   "allDay": true
+  },
+  {
+   "title": "Christmas Eve",
+   "start": "2026-12-24T00:00:00-06:00",
+   "end": "2026-12-25T00:00:00-06:00",
+   "allDay": true
+  },
+  {
+   "title": "Christmas",
+   "start": "2026-12-25T00:00:00-06:00",
+   "end": "2026-12-26T00:00:00-06:00",
+   "allDay": true
+  },
+  {
+   "title": "Saurabh Bane's birthday",
+   "start": "2026-12-28T00:00:00-06:00",
+   "end": "2026-12-29T00:00:00-06:00",
+   "allDay": true
+  },
+  {
+   "title": "HUSAIN...... ßËîNg ©øøL î§ mY §pË©îÅLîYy's birthday",
+   "start": "2026-12-31T00:00:00-06:00",
+   "end": "2027-01-01T00:00:00-06:00",
+   "allDay": true
+  },
+  {
+   "title": "New Year's Day",
+   "start": "2027-01-01T00:00:00-06:00",
+   "end": "2027-01-02T00:00:00-06:00",
+   "allDay": true
+  },
+  {
+   "title": "Salman Yadgir PGT's birthday",
+   "start": "2027-01-01T00:00:00-06:00",
+   "end": "2027-01-02T00:00:00-06:00",
+   "allDay": true
+  },
+  {
+   "title": "Yogesh Atole's birthday",
+   "start": "2027-01-05T00:00:00-06:00",
+   "end": "2027-01-06T00:00:00-06:00",
+   "allDay": true
+  },
+  {
+   "title": "Isra and Mi'raj (tentative)",
+   "start": "2027-01-06T00:00:00-06:00",
+   "end": "2027-01-07T00:00:00-06:00",
+   "allDay": true
+  },
+  {
+   "title": "Siddhanth Shetty's birthday",
+   "start": "2027-01-13T00:00:00-06:00",
+   "end": "2027-01-14T00:00:00-06:00",
+   "allDay": true
+  },
+  {
+   "title": "Makar Sankranti",
+   "start": "2027-01-14T00:00:00-06:00",
+   "end": "2027-01-15T00:00:00-06:00",
+   "allDay": true
+  },
+  {
+   "title": "Guru Govind Singh Jayanti",
+   "start": "2027-01-15T00:00:00-06:00",
+   "end": "2027-01-16T00:00:00-06:00",
+   "allDay": true
+  },
+  {
+   "title": "Harender Dudi's birthday",
+   "start": "2027-01-15T00:00:00-06:00",
+   "end": "2027-01-16T00:00:00-06:00",
+   "allDay": true
+  },
+  {
+   "title": "Pongal",
+   "start": "2027-01-15T00:00:00-06:00",
+   "end": "2027-01-16T00:00:00-06:00",
+   "allDay": true
+  },
+  {
+   "title": "Avanti Pillai's birthday",
+   "start": "2027-01-19T00:00:00-06:00",
+   "end": "2027-01-20T00:00:00-06:00",
+   "allDay": true
+  },
+  {
+   "title": "Saumit Deshpande's birthday",
+   "start": "2027-01-23T00:00:00-06:00",
+   "end": "2027-01-24T00:00:00-06:00",
+   "allDay": true
+  },
+  {
+   "title": "Republic Day",
+   "start": "2027-01-26T00:00:00-06:00",
+   "end": "2027-01-27T00:00:00-06:00",
+   "allDay": true
+  },
+  {
+   "title": "Chan Fern's birthday",
+   "start": "2027-01-27T00:00:00-06:00",
+   "end": "2027-01-28T00:00:00-06:00",
+   "allDay": true
+  },
+  {
+   "title": "Sonia Vinayak's birthday",
+   "start": "2027-01-29T00:00:00-06:00",
+   "end": "2027-01-30T00:00:00-06:00",
+   "allDay": true
+  },
+  {
+   "title": "Pramod Mandhre's birthday",
+   "start": "2027-01-31T00:00:00-06:00",
+   "end": "2027-02-01T00:00:00-06:00",
+   "allDay": true
+  }
+ ]
+}

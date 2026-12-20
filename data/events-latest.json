@@ -1,0 +1,6 @@
+{
+  "as_of": "2026-12-18",
+  "file": "events-2026-12-18.json",
+  "note": "Pointer to the newest dated events file. family.html first asks the GitHub Contents API for the data/ listing and picks the newest events-YYYY-MM-DD.json itself; this pointer is the fallback if that listing is unavailable (e.g. unauthenticated rate limit). Update 'file' and 'as_of' on each Friday run when a new events file is published.",
+  "version": 1
+}
