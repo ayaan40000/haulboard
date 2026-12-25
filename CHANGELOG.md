@@ -2,6 +2,11 @@
 
 All notable deployments of the public HaulBoard page. Weekly content refreshes (new prices and deals) happen every Friday and are summarised in the commit message; this log tracks structural and feature changes.
 
+## 2026-12-25 — Weekly refresh (Friday, Christmas Day delta)
+- Delta after Thursday evening early refresh: no new halal-store flyer at Friday morning sweep (Al Aqsa/WFW/Papa Mart/Desi Brothers/Big Basket/Hala/Meat Grinder unchanged; Al Madina open Christmas Day 8 AM-10 PM, no priced flyer; Jerusalem dormant, Zaina IG empty). WFW Christmas Meat Dec 21-27 and Al Aqsa free hilsa Dec 25-27 stand; Meat Grinder brisket $4.49/lb ends Dec 25. Prime Bazaar counter re-verified unchanged, rotisserie preorders removed. Kroger next ad Dec 30-Jan 5 filed UNVERIFIED (pork loin/shoulder $1.99/lb, eggs 18 ct $2.29).
+- Coupons: 49 deals. No public DG $10/$40 for Sat Dec 26 ($5/$25 only, do not clip); no CVS/Walgreens Dec 27 rolls yet. Added H-E-B $5 off $25 P&G beauty (to Jan 12) and blackeye peas/beans/bacon Combo Locos (to Jan 5); Topo Chico Combo Loco corrected to Jan 5; Walgreens DECPRINT ends Dec 25. CVS/Walgreens/DG/Target end Sat Dec 26, Walmart Cash Sun Dec 27.
+- Free food re-verified (Streams of Joy Sat Dec 26 12-3 PM confirm first; East Fort Bend closed to Jan 3); events Dec 25-Jan 15 (78). Database: 2,836 prices.
+
 ## 2026-12-24 — Weekly refresh (early, Thursday evening)
 - WFW Christmas Meat/Grocery Dec 21-27 (baby goat and lamb mix $6.99/lb, brisket/bone-in beef $4.99/lb) + Produce Dec 22-28; Meat Grinder brisket $4.49/lb Dec 23-25 and ground beef $3.99/lb to Dec 24; Al Aqsa free hilsa final round Dec 25-27, open Christmas Day; Big Basket Christmas Sale to Dec 28. Papa Mart/Desi Brothers: no new weekend flyer at Thursday sweep (their Dec 18-20 flyers filed as history). Prime Bazaar counter verified Dec 24, unchanged + rotisserie preorders.
 - Coupons: 46 deals (website sources + Mama Bear Kroger all/Persil, Tsbayless/Mama Bear DG Dec 24 one-day, Txfrugalfinds Walgreens photo). DG Saturday Dec 26 public coupon is $5/$25 only, so every DG basket carries exact NEEDS PADDING to the $40 threshold. Picks: Walgreens Crest/Oral-B, CVS Colgate, Kroger Kraft Power Mac. CVS/Walgreens/Target deals end Sat Dec 26.

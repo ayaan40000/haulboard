@@ -1440,6 +1440,15 @@ INSERT INTO "items" VALUES(1436,'mashed potatoes, instant, 4 oz','grocery','each
 INSERT INTO "items" VALUES(1437,'mixed vegetables, steamed, 12 oz frozen','produce','each');
 INSERT INTO "items" VALUES(1438,'whole chicken, rotisserie, tandoori, holiday preorder','meat','each');
 INSERT INTO "items" VALUES(1439,'whole chicken, rotisserie, garlic butter, holiday preorder','meat','each');
+INSERT INTO "items" VALUES(1440,'beef chuck roast, boneless, USDA Choice','meat','lb');
+INSERT INTO "items" VALUES(1441,'pork half loin, boneless','meat','lb');
+INSERT INTO "items" VALUES(1442,'pork shoulder, bone-in, whole','meat','lb');
+INSERT INTO "items" VALUES(1443,'mandarins, Sumo Citrus','produce','each');
+INSERT INTO "items" VALUES(1444,'shrimp tray, frozen, 11 oz','meat','each');
+INSERT INTO "items" VALUES(1445,'croissants, butter, large, 4 ct','grocery','each');
+INSERT INTO "items" VALUES(1446,'whole chicken, roasted, fully cooked, 2 lb','meat','each');
+INSERT INTO "items" VALUES(1447,'eggs, large Grade A, 18 ct','dairy','each');
+INSERT INTO "items" VALUES(1448,'soup, 18-19 oz','grocery','each');
 CREATE TABLE prices (
   id INTEGER PRIMARY KEY,
   item_id INTEGER NOT NULL REFERENCES items(id),
@@ -4272,6 +4281,18 @@ INSERT INTO "prices" VALUES(2827,971,30,NULL,'Wed Dec 30, 3:00-6:00pm. 2703 High
 INSERT INTO "prices" VALUES(2828,971,30,NULL,'Sat Jan 2, 12:00-3:00pm. 2703 Highway 6 South, Suite 175, Houston. Free groceries with Houston Food Bank; everyone welcome, no appointment stated. Day after New Year''s Day: org page lists no holiday closure - confirm before going.',0.0,1.0,0.0,'2027-01-02','2027-01-02','https://www.streamsofjoyhouston.org/event/community-food-pantry-free-groceries/',1,'2026-12-24');
 INSERT INTO "prices" VALUES(2829,972,20,NULL,'5645 Hillcroft Ave, Suite 405, Houston. Registration/by-appointment only; current hours and holiday closures not published on org site this run - call/register first and confirm location; do not assume open Fri Dec 25 or Fri Jan 1. Window Dec 24-Jan 3.',0.0,1.0,0.0,'2026-12-24','2027-01-03','https://icnahouston.org/icna-relief/',0,'2026-12-24');
 INSERT INTO "prices" VALUES(2830,1293,31,NULL,'Sat Jan 2, from 10:00am (1st Saturday; standing 1st and 3rd Saturday schedule per Harris County Nov 2026 resource list; not confirmed on org page this run, end time and New Year-week status unconfirmed - call first / arrive early). 6200 Corporate Dr, Houston.',0.0,1.0,0.0,'2027-01-02','2027-01-02','https://publichealth.harriscountytx.gov/Portals/hcph/Documents/Community Resource List_November_ 2026_Final.pdf?ver=bGUV4d71tUii2An1Eg2Anw%3d%3d',0,'2026-12-24');
+INSERT INTO "prices" VALUES(2831,1440,4,NULL,'Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card; limit 5; UNVERIFIED transcription, Houston edition unconfirmed',7.99,1.0,7.99,'2026-12-30','2027-01-05','https://www.couponladydeals.com/weekly-ads/kroger/',0,'2026-12-25');
+INSERT INTO "prices" VALUES(2832,1441,4,NULL,'Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card;  UNVERIFIED transcription, Houston edition unconfirmed',1.99,1.0,1.99,'2026-12-30','2027-01-05','https://www.couponladydeals.com/weekly-ads/kroger/',0,'2026-12-25');
+INSERT INTO "prices" VALUES(2833,1442,4,NULL,'Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card;  UNVERIFIED transcription, Houston edition unconfirmed',1.99,1.0,1.99,'2026-12-30','2027-01-05','https://www.couponladydeals.com/weekly-ads/kroger/',0,'2026-12-25');
+INSERT INTO "prices" VALUES(2834,789,4,NULL,'Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card;  UNVERIFIED transcription, Houston edition unconfirmed',3.99,1.0,3.99,'2026-12-30','2027-01-05','https://www.couponladydeals.com/weekly-ads/kroger/',0,'2026-12-25');
+INSERT INTO "prices" VALUES(2835,700,4,NULL,'Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card; 3 Day Sale Wed-Fri only; UNVERIFIED transcription, Houston edition unconfirmed',0.69,1.0,0.69,'2026-12-30','2027-01-01','https://www.couponladydeals.com/weekly-ads/kroger/',0,'2026-12-25');
+INSERT INTO "prices" VALUES(2836,909,4,NULL,'Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card;  UNVERIFIED transcription, Houston edition unconfirmed',4.99,1.0,4.99,'2026-12-30','2027-01-05','https://www.couponladydeals.com/weekly-ads/kroger/',0,'2026-12-25');
+INSERT INTO "prices" VALUES(2837,1443,4,NULL,'Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card;  UNVERIFIED transcription, Houston edition unconfirmed',2.49,1.0,2.49,'2026-12-30','2027-01-05','https://www.couponladydeals.com/weekly-ads/kroger/',0,'2026-12-25');
+INSERT INTO "prices" VALUES(2838,1444,4,'Kroger','Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card;  UNVERIFIED transcription, Houston edition unconfirmed',5.0,1.0,5.0,'2026-12-30','2027-01-05','https://www.couponladydeals.com/weekly-ads/kroger/',0,'2026-12-25');
+INSERT INTO "prices" VALUES(2839,1445,4,'Private Selection','Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card;  UNVERIFIED transcription, Houston edition unconfirmed',5.0,1.0,5.0,'2026-12-30','2027-01-05','https://www.couponladydeals.com/weekly-ads/kroger/',0,'2026-12-25');
+INSERT INTO "prices" VALUES(2840,1446,4,'Simple Truth','Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card;  UNVERIFIED transcription, Houston edition unconfirmed',9.99,1.0,9.99,'2026-12-30','2027-01-05','https://www.couponladydeals.com/weekly-ads/kroger/',0,'2026-12-25');
+INSERT INTO "prices" VALUES(2841,1447,4,'Kroger','Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card; while supplies last; UNVERIFIED transcription, Houston edition unconfirmed',2.29,1.0,2.29,'2026-12-30','2027-01-05','https://www.couponladydeals.com/weekly-ads/kroger/',0,'2026-12-25');
+INSERT INTO "prices" VALUES(2842,1448,4,'Progresso','Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card;  UNVERIFIED transcription, Houston edition unconfirmed',1.29,1.0,1.29,'2026-12-30','2027-01-05','https://www.couponladydeals.com/weekly-ads/kroger/',0,'2026-12-25');
 CREATE TABLE stores (
   id INTEGER PRIMARY KEY, name TEXT UNIQUE NOT NULL, city TEXT, fb_url TEXT, ig_url TEXT);
 INSERT INTO "stores" VALUES(1,'Al Aqsa Bangla Bazaar','Houston',NULL,NULL);

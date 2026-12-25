@@ -8780,6 +8780,60 @@
    "name": "whole chicken, rotisserie, garlic butter, holiday preorder",
    "category": "meat",
    "basis": "each"
+  },
+  {
+   "id": 1440,
+   "name": "beef chuck roast, boneless, USDA Choice",
+   "category": "meat",
+   "basis": "lb"
+  },
+  {
+   "id": 1441,
+   "name": "pork half loin, boneless",
+   "category": "meat",
+   "basis": "lb"
+  },
+  {
+   "id": 1442,
+   "name": "pork shoulder, bone-in, whole",
+   "category": "meat",
+   "basis": "lb"
+  },
+  {
+   "id": 1443,
+   "name": "mandarins, Sumo Citrus",
+   "category": "produce",
+   "basis": "each"
+  },
+  {
+   "id": 1444,
+   "name": "shrimp tray, frozen, 11 oz",
+   "category": "meat",
+   "basis": "each"
+  },
+  {
+   "id": 1445,
+   "name": "croissants, butter, large, 4 ct",
+   "category": "grocery",
+   "basis": "each"
+  },
+  {
+   "id": 1446,
+   "name": "whole chicken, roasted, fully cooked, 2 lb",
+   "category": "meat",
+   "basis": "each"
+  },
+  {
+   "id": 1447,
+   "name": "eggs, large Grade A, 18 ct",
+   "category": "dairy",
+   "basis": "each"
+  },
+  {
+   "id": 1448,
+   "name": "soup, 18-19 oz",
+   "category": "grocery",
+   "basis": "each"
   }
  ],
  "prices": [
@@ -48318,6 +48372,174 @@
    "verified": 0,
    "source": "https://publichealth.harriscountytx.gov/Portals/hcph/Documents/Community Resource List_November_ 2026_Final.pdf?ver=bGUV4d71tUii2An1Eg2Anw%3d%3d",
    "note": "Sat Jan 2, from 10:00am (1st Saturday; standing 1st and 3rd Saturday schedule per Harris County Nov 2026 resource list; not confirmed on org page this run, end time and New Year-week status unconfirmed - call first / arrive early). 6200 Corporate Dr, Houston."
+  },
+  {
+   "id": 2831,
+   "item_id": 1440,
+   "store_id": 4,
+   "price": 7.99,
+   "qty": 1.0,
+   "price_per_unit": 7.99,
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-01-05",
+   "captured_on": "2026-12-25",
+   "verified": 0,
+   "source": "https://www.couponladydeals.com/weekly-ads/kroger/",
+   "note": "Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card; limit 5; UNVERIFIED transcription, Houston edition unconfirmed"
+  },
+  {
+   "id": 2832,
+   "item_id": 1441,
+   "store_id": 4,
+   "price": 1.99,
+   "qty": 1.0,
+   "price_per_unit": 1.99,
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-01-05",
+   "captured_on": "2026-12-25",
+   "verified": 0,
+   "source": "https://www.couponladydeals.com/weekly-ads/kroger/",
+   "note": "Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card;  UNVERIFIED transcription, Houston edition unconfirmed"
+  },
+  {
+   "id": 2833,
+   "item_id": 1442,
+   "store_id": 4,
+   "price": 1.99,
+   "qty": 1.0,
+   "price_per_unit": 1.99,
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-01-05",
+   "captured_on": "2026-12-25",
+   "verified": 0,
+   "source": "https://www.couponladydeals.com/weekly-ads/kroger/",
+   "note": "Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card;  UNVERIFIED transcription, Houston edition unconfirmed"
+  },
+  {
+   "id": 2834,
+   "item_id": 789,
+   "store_id": 4,
+   "price": 3.99,
+   "qty": 1.0,
+   "price_per_unit": 3.99,
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-01-05",
+   "captured_on": "2026-12-25",
+   "verified": 0,
+   "source": "https://www.couponladydeals.com/weekly-ads/kroger/",
+   "note": "Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card;  UNVERIFIED transcription, Houston edition unconfirmed"
+  },
+  {
+   "id": 2835,
+   "item_id": 700,
+   "store_id": 4,
+   "price": 0.69,
+   "qty": 1.0,
+   "price_per_unit": 0.69,
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-01-01",
+   "captured_on": "2026-12-25",
+   "verified": 0,
+   "source": "https://www.couponladydeals.com/weekly-ads/kroger/",
+   "note": "Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card; 3 Day Sale Wed-Fri only; UNVERIFIED transcription, Houston edition unconfirmed"
+  },
+  {
+   "id": 2836,
+   "item_id": 909,
+   "store_id": 4,
+   "price": 4.99,
+   "qty": 1.0,
+   "price_per_unit": 4.99,
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-01-05",
+   "captured_on": "2026-12-25",
+   "verified": 0,
+   "source": "https://www.couponladydeals.com/weekly-ads/kroger/",
+   "note": "Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card;  UNVERIFIED transcription, Houston edition unconfirmed"
+  },
+  {
+   "id": 2837,
+   "item_id": 1443,
+   "store_id": 4,
+   "price": 2.49,
+   "qty": 1.0,
+   "price_per_unit": 2.49,
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-01-05",
+   "captured_on": "2026-12-25",
+   "verified": 0,
+   "source": "https://www.couponladydeals.com/weekly-ads/kroger/",
+   "note": "Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card;  UNVERIFIED transcription, Houston edition unconfirmed"
+  },
+  {
+   "id": 2838,
+   "item_id": 1444,
+   "store_id": 4,
+   "price": 5.0,
+   "qty": 1.0,
+   "price_per_unit": 5.0,
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-01-05",
+   "captured_on": "2026-12-25",
+   "verified": 0,
+   "source": "https://www.couponladydeals.com/weekly-ads/kroger/",
+   "note": "Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card;  UNVERIFIED transcription, Houston edition unconfirmed"
+  },
+  {
+   "id": 2839,
+   "item_id": 1445,
+   "store_id": 4,
+   "price": 5.0,
+   "qty": 1.0,
+   "price_per_unit": 5.0,
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-01-05",
+   "captured_on": "2026-12-25",
+   "verified": 0,
+   "source": "https://www.couponladydeals.com/weekly-ads/kroger/",
+   "note": "Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card;  UNVERIFIED transcription, Houston edition unconfirmed"
+  },
+  {
+   "id": 2840,
+   "item_id": 1446,
+   "store_id": 4,
+   "price": 9.99,
+   "qty": 1.0,
+   "price_per_unit": 9.99,
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-01-05",
+   "captured_on": "2026-12-25",
+   "verified": 0,
+   "source": "https://www.couponladydeals.com/weekly-ads/kroger/",
+   "note": "Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card;  UNVERIFIED transcription, Houston edition unconfirmed"
+  },
+  {
+   "id": 2841,
+   "item_id": 1447,
+   "store_id": 4,
+   "price": 2.29,
+   "qty": 1.0,
+   "price_per_unit": 2.29,
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-01-05",
+   "captured_on": "2026-12-25",
+   "verified": 0,
+   "source": "https://www.couponladydeals.com/weekly-ads/kroger/",
+   "note": "Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card; while supplies last; UNVERIFIED transcription, Houston edition unconfirmed"
+  },
+  {
+   "id": 2842,
+   "item_id": 1448,
+   "store_id": 4,
+   "price": 1.29,
+   "qty": 1.0,
+   "price_per_unit": 1.29,
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-01-05",
+   "captured_on": "2026-12-25",
+   "verified": 0,
+   "source": "https://www.couponladydeals.com/weekly-ads/kroger/",
+   "note": "Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card;  UNVERIFIED transcription, Houston edition unconfirmed"
   }
  ]
 }

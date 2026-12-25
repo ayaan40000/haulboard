@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-24",
- "file": "coupons-deals-2026-12-24.json",
+ "as_of": "2026-12-25",
+ "file": "coupons-deals-2026-12-25.json",
  "note": "Pointer to the newest dated coupons-deals file. display-v5 pages fetch this pointer FIRST (same-origin, fast); GitHub Contents API listing and recent-date probing are fallbacks only. Update 'file' and 'as_of' on each Friday run when a new coupons-deals file is published.",
  "version": 1
 }
