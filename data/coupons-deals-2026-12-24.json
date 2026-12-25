@@ -1,0 +1,2766 @@
+{
+ "week": "2026-12-24",
+ "store_tips": {
+  "Dollar General": "Your account coupon is $10 off $40. Saturday Dec 26 public digital is $5 off $25 - do not clip it when running a $10/$40 basket, the smallest clipped basket coupon fires first and blocks it. Every DG basket this week is flagged NEEDS PADDING with the exact shortfall to $40 after instant savings. Thu Dec 24 only: Red Bull 8.4 oz 3 for $3 and Frigidaire mini fridge $10. DG closed Christmas Day.",
+  "CVS": "Clip ExtraCare digitals before checkout; ExtraBucks from one transaction spend in the next, never the same one. All CVS deals end Sat Dec 26. No DealSeek roll sequence published for this week - deals are single-transaction.",
+  "Walgreens": "Clip myWalgreens digitals first; Walgreens Cash / Register Rewards earned in one transaction roll into the next. All Walgreens deals end Sat Dec 26; most stores open Christmas Day 8 AM-6 PM, check local store.",
+  "Kroger": "Digital coupons are aggregator/creator transcriptions (UNVERIFIED) - clip and confirm in the Kroger app. Mega Event and all/Persil digital run to Dec 29. Kroger closed Christmas Day.",
+  "H-E-B": "Clip Combo Loco / digital coupons in the My H-E-B app before checkout. New ad Dec 25-31 (stores closed Christmas Day, so effectively Dec 26-31).",
+  "Target": "Save Target Circle offers in the Target app before checkout. Circle deals end Sat Dec 26; Target closed Christmas Day.",
+  "Walmart": "Walmart Cash offers are in-app and account-specific; no coupon gallery exists. Walmart closed Christmas Day."
+ },
+ "deals": [
+  {
+   "id": "wal-pg-pickup-stack",
+   "store": "Walgreens",
+   "title": "P&G pickup stack (Old Spice/Secret/Gillette/Downy/Gain, 8 items) \u2014 free + $1.48 moneymaker after Walgreens Cash & Ibotta",
+   "kind": "scenario",
+   "items": [
+    {
+     "qty": 1,
+     "name": "Old Spice Aluminum Free Deodorant Body Spray 5.1 oz (online price)",
+     "price_each": 8.99
+    },
+    {
+     "qty": 1,
+     "name": "Old Spice Aluminum Free Deodorant Body Spray 5.1 oz, BOGO 50% off (online price)",
+     "price_each": 4.49
+    },
+    {
+     "qty": 1,
+     "name": "Secret Clinical Strength Dry Spray 3.8 oz (online price)",
+     "price_each": 9.99
+    },
+    {
+     "qty": 1,
+     "name": "Secret Clinical Strength Dry Spray 3.8 oz, BOGO 50% off (online price)",
+     "price_each": 4.99
+    },
+    {
+     "qty": 1,
+     "name": "Gillette Satin Care Shave Gel 7.0 oz (online price)",
+     "price_each": 4.99
+    },
+    {
+     "qty": 1,
+     "name": "Gillette Satin Care Shave Gel 7.0 oz, BOGO 50% off (online price)",
+     "price_each": 2.49
+    },
+    {
+     "qty": 1,
+     "name": "Downy Unstopables Fusions beads 10.7 oz",
+     "price_each": 9.99
+    },
+    {
+     "qty": 1,
+     "name": "Gain Rinse Laundry Odor Remover 36.7 oz",
+     "price_each": 9.99
+    }
+   ],
+   "coupons": [
+    {
+     "id": "wal-merry20",
+     "label": "Code MERRY20 (\u2212$2.90 on this basket, as posted)",
+     "type": "promo code",
+     "clip_before": true,
+     "where": "Walgreens app / myWalgreens"
+    },
+    {
+     "id": "wal-booster-50-10",
+     "label": "Earn $10 Walgreens Cash on $50+ tiered booster (clip, exp. 1/1/2027)",
+     "type": "store booster",
+     "clip_before": true,
+     "where": "Walgreens app / myWalgreens"
+    },
+    {
+     "id": "wal-pg-booster-45-15",
+     "label": "Earn $15 Walgreens Cash on $45+ select P&G, online only (clip, exp. 12/26)",
+     "type": "store booster",
+     "clip_before": true,
+     "where": "Walgreens app / myWalgreens"
+    },
+    {
+     "id": "wal-oldspice-spray-4off2",
+     "label": "$4 off 2 Old Spice Dry Spray or Body Spray (exp. 12/26)",
+     "type": "digital manufacturer",
+     "clip_before": true,
+     "where": "Walgreens app / myWalgreens"
+    },
+    {
+     "id": "wal-secret-clinical-6off2",
+     "label": "$6 off 2 Secret Clinical Antiperspirant/Deodorants (exp. 12/26)",
+     "type": "digital manufacturer",
+     "clip_before": true,
+     "where": "Walgreens app / myWalgreens"
+    },
+    {
+     "id": "wal-gillette-venus-gel-3off2",
+     "label": "$3 off 2 Gillette or Venus Shave Gel or Foam (exp. 12/27)",
+     "type": "digital manufacturer",
+     "clip_before": true,
+     "where": "Walgreens app / myWalgreens"
+    },
+    {
+     "id": "wal-downy-beads-5off",
+     "label": "$5 off 1 Downy In-Wash Scent Boosters Fusions 10.7-11.8 oz (exp. 12/26)",
+     "type": "digital manufacturer",
+     "clip_before": true,
+     "where": "Walgreens app / myWalgreens"
+    },
+    {
+     "id": "wal-rinse-5off",
+     "label": "$5 off 1 Downy/Tide/Gain/Dreft Rinse 36.7 oz (exp. 12/26)",
+     "type": "digital manufacturer",
+     "clip_before": true,
+     "where": "Walgreens app / myWalgreens"
+    }
+   ],
+   "pay": 30.02,
+   "get_back": 31.5,
+   "get_back_label": "$4 Walgreens Cash (buy 4 Old Spice/Secret) + $10 Walgreens Cash ($50 booster) + $15 Walgreens Cash ($45 P&G booster) + $2.50 Ibotta (Old Spice Spray)",
+   "net": -1.48,
+   "verified": false,
+   "conditions": "Ends Sat Dec 26, 2026 \u2014 expiring; Christmas Day Fri Dec 25 all Walgreens stores open, most 8am-6pm (24-hour/select regular hours), check local store. myWalgreens required; clip before checkout; prices/coupons vary by store/account \u2014 check your account first. Rewards are for a later transaction, not this one. Pickup/online only as posted; do not pay with Walgreens Cash. Poster math verbatim: subtotal $55.92 \u2212 MERRY20 $2.90 \u2212 coupons $23.00 = pay $30.02; poster states total must be over $50 after promo code, before coupons ($53.02 DERIVED). Single-source (Living Rich With Coupons) and boosters/coupons vary by account \u2014 verified:false; confirm both boosters and all five coupons are clipped in your account before ordering. Paper receipt needed for Ibotta.",
+   "credit": "Living Rich With Coupons",
+   "source_url": "https://www.livingrichwithcoupons.com/2026/12/stacking-deal-at-walgreens-get-71-in-pg-products-for-free-just-use-your-phone-ibotta.html",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "$2.50 back on 1 Old Spice Spray, limit 1, varies by user \u2014 add to your account BEFORE purchase"
+    }
+   ],
+   "transactions": [],
+   "subs": [
+    {
+     "name": "Spend-threshold group swap",
+     "note": "Any other item in the same P&G / booster promo groups at a similar price \u2014 keep the after-promo-code, before-coupon total at/above $50 (and P&G group at/above $45); recheck coupon eligibility before swapping"
+    }
+   ],
+   "valid_from": "2026-12-20",
+   "valid_to": "2026-12-26",
+   "creator": "Living Rich With Coupons",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "wal-pg-pickup-stack",
+   "shelf_total": 55.92,
+   "rank": 1
+  },
+  {
+   "id": "wal-crest-oralb-3",
+   "store": "Walgreens",
+   "title": "Crest / Oral-B dental care, 3 \u2014 33\u00a2 each after Register Rewards",
+   "kind": "deal",
+   "items": [
+    {
+     "qty": 3,
+     "name": "Crest or Oral-B dental care (select, $4 varieties)",
+     "price_each": 4.0
+    }
+   ],
+   "coupons": [
+    {
+     "id": "wal-crest-5off3",
+     "label": "$5 off 3 Crest, Oral-B or Burt's Bees dental care (exp. 12/26)",
+     "type": "digital manufacturer",
+     "clip_before": true,
+     "where": "Walgreens app / myWalgreens"
+    }
+   ],
+   "pay": 7.0,
+   "get_back": 6,
+   "get_back_label": "Register Rewards / in-store rewards (buy 3)",
+   "net": 1.0,
+   "verified": true,
+   "conditions": "Ends Sat Dec 26, 2026 \u2014 expiring; Christmas Day Fri Dec 25 all Walgreens stores open, most 8am-6pm (24-hour/select regular hours), check local store. myWalgreens required; clip before checkout; prices/coupons vary by store/account \u2014 check your account first. Rewards are for a later transaction, not this one. Poster math verbatim (Hip2Save/Passionate Penny Pincher): $12.00 \u2212 $5 coupon = pay $7, get $6 rewards. Krazy Coupon Lady's Oral-B floss-pick variant is 3 \u00d7 $4.50, pay $8.50, get $6, net $2.50.",
+   "credit": "Hip2Save; Passionate Penny Pincher; Krazy Coupon Lady",
+   "source_url": "https://hip2save.com/deals/walgreens-weekly-ad/",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "checked \u2014 Southern Savers lists $1-$2 Ibotta on select Crest toothpaste (limit 1, varies); not counted in poster math \u2014 add BEFORE purchase only if your exact variety qualifies"
+    }
+   ],
+   "transactions": [],
+   "subs": [
+    {
+     "name": "Brand/line swap",
+     "note": "Swap within Crest / Oral-B / Burt's Bees dental care varieties named in the $5-off-3 coupon and buy-3 reward; $4.50 varieties raise pay/net (Krazy Coupon Lady floss variant net $2.50)"
+    }
+   ],
+   "valid_from": "2026-12-20",
+   "valid_to": "2026-12-26",
+   "creator": "Hip2Save; Passionate Penny Pincher; Krazy Coupon Lady",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "wal-crest-oralb-3",
+   "shelf_total": 12.0,
+   "rank": 2,
+   "pick": 1,
+   "pick_reason": "Crest/Oral-B x3 pay $7, get $6 Register Rewards, net $1.00 (33c each); verified, ends Sat Dec 26."
+  },
+  {
+   "id": "cvs-colgate-optic-white-advanced-2",
+   "store": "CVS",
+   "title": "Colgate Optic White Advanced / select toothpaste, 2 tubes \u2014 49\u00a2 each after ExtraBucks",
+   "kind": "deal",
+   "items": [
+    {
+     "qty": 2,
+     "name": "Colgate Optic White Advanced 3.2 oz, Charcoal/Purple/Sensitive 3.8-4.2 oz, Total 3 oz or hello adult toothpaste",
+     "price_each": 5.99
+    }
+   ],
+   "coupons": [
+    {
+     "id": "cvs-colgate-6off2-599",
+     "label": "$6 off 2 Colgate Optic White Advanced (3.2 oz+) / select Colgate toothpaste (exp. 12/26)",
+     "type": "digital manufacturer",
+     "clip_before": true,
+     "where": "CVS app / ExtraCare"
+    }
+   ],
+   "pay": 5.98,
+   "get_back": 5,
+   "get_back_label": "ExtraBucks (buy 2)",
+   "net": 0.98,
+   "verified": true,
+   "conditions": "Ends Sat Dec 26, 2026 \u2014 expiring; Christmas Day Fri Dec 25 many CVS stores reduced hours (about 10am-8pm) and pharmacy may be closed, check local store. ExtraCare required; clip before checkout; prices/coupons vary by store/account \u2014 check your account first. Rewards are for a later transaction, not this one. Poster math verbatim: $11.98 \u2212 $6 coupon = pay $5.98, get $5 ExtraBucks, $0.49 each. Limit 1 ExtraBucks offer per sources.",
+   "credit": "Living Rich With Coupons; Passionate Penny Pincher",
+   "source_url": "https://www.livingrichwithcoupons.com/2026/12/cvs-coupon-deals-week-of-12-20-12-26.html",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "checked \u2014 no Ibotta/Fetch offer in sources for this deal; if one appears in your account, add it BEFORE purchase"
+    }
+   ],
+   "transactions": [],
+   "subs": [
+    {
+     "name": "Brand/line swap",
+     "note": "Swap within the Colgate varieties named in the $6-off-2 coupon terms at the $5.99 sale price; varieties outside those terms will not fire the coupon"
+    }
+   ],
+   "valid_from": "2026-12-20",
+   "valid_to": "2026-12-26",
+   "creator": "Living Rich With Coupons; Passionate Penny Pincher",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "cvs-colgate-optic-white-advanced-2",
+   "shelf_total": 11.98,
+   "rank": 3,
+   "pick": 2,
+   "pick_reason": "Colgate Optic White Advanced x2 pay $5.98, get $5 ExtraBucks, net $0.98 (49c each); verified, ends Sat Dec 26."
+  },
+  {
+   "id": "wal-neutrogena-wipes-2",
+   "store": "Walgreens",
+   "title": "Neutrogena Makeup Remover Wipes 25 ct, 2 packs \u2014 49\u00a2 each after rewards",
+   "kind": "deal",
+   "items": [
+    {
+     "qty": 2,
+     "name": "Neutrogena Makeup Remover Wipes 25 ct",
+     "price_each": 5.99
+    }
+   ],
+   "coupons": [
+    {
+     "id": "wal-neutrogena-wipes-4off2",
+     "label": "$4 off 2 Neutrogena Cleansing Wipes (exp. 12/26)",
+     "type": "digital manufacturer",
+     "clip_before": true,
+     "where": "Walgreens app / myWalgreens"
+    }
+   ],
+   "pay": 7.98,
+   "get_back": 7,
+   "get_back_label": "In-store rewards / Register Rewards (buy 2)",
+   "net": 0.98,
+   "verified": true,
+   "conditions": "Ends Sat Dec 26, 2026 \u2014 expiring; Christmas Day Fri Dec 25 all Walgreens stores open, most 8am-6pm (24-hour/select regular hours), check local store. myWalgreens required; clip before checkout; prices/coupons vary by store/account \u2014 check your account first. Rewards are for a later transaction, not this one. Poster math verbatim (Hip2Save): $11.98 \u2212 $4 coupon = pay $7.98, get $7 rewards. Living Rich With Coupons lists Neutrogena cleansers/towelettes at $5.99 or $6.99 \u2014 pick the $5.99 packs.",
+   "credit": "Hip2Save; Living Rich With Coupons",
+   "source_url": "https://hip2save.com/deals/walgreens-weekly-ad/",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "checked \u2014 no Ibotta/Fetch offer in sources for this deal; if one appears in your account, add it BEFORE purchase"
+    }
+   ],
+   "transactions": [],
+   "subs": [],
+   "valid_from": "2026-12-20",
+   "valid_to": "2026-12-26",
+   "creator": "Hip2Save; Living Rich With Coupons",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "wal-neutrogena-wipes-2",
+   "shelf_total": 11.98,
+   "no_swap_reason": "Item-specific price/coupon/reward in sources; no grounded swap posted.",
+   "rank": 4
+  },
+  {
+   "id": "wal-colgate-dental-2",
+   "store": "Walgreens",
+   "title": "Colgate / hello dental care, 2 \u2014 50\u00a2 each after rewards",
+   "kind": "deal",
+   "items": [
+    {
+     "qty": 2,
+     "name": "Colgate or hello dental care (select, $4 varieties)",
+     "price_each": 4.0
+    }
+   ],
+   "coupons": [
+    {
+     "id": "wal-colgate-3off2",
+     "label": "$3 off 2 Colgate Total / Max Fresh / Sensitive / Optic White Advanced / Stain Fighter / Purple / Charcoal toothpastes 3 oz+ (exp. 12/26)",
+     "type": "digital manufacturer",
+     "clip_before": true,
+     "where": "Walgreens app / myWalgreens"
+    }
+   ],
+   "pay": 5.0,
+   "get_back": 4,
+   "get_back_label": "In-store rewards / Register Rewards (buy 2)",
+   "net": 1.0,
+   "verified": true,
+   "conditions": "Ends Sat Dec 26, 2026 \u2014 expiring; Christmas Day Fri Dec 25 all Walgreens stores open, most 8am-6pm (24-hour/select regular hours), check local store. myWalgreens required; clip before checkout; prices/coupons vary by store/account \u2014 check your account first. Rewards are for a later transaction, not this one. Living Rich With Coupons: Colgate/hello $4 or $5, earn $4 when you buy 2, $3-off-2 coupon, as low as $0.50 each (pay $5 DERIVED from $8.00 \u2212 $3). Passionate Penny Pincher posts pay $5, get $4, 50\u00a2 each but labels the coupon '$2' \u2014 that label is rejected; $3-off-2 (Living Rich) is the coupon that makes its own pay figure work.",
+   "credit": "Living Rich With Coupons; Passionate Penny Pincher",
+   "source_url": "https://www.livingrichwithcoupons.com/2026/12/walgreens-deals-week-of-12-20-1226.html",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "checked \u2014 no Ibotta/Fetch offer in sources for this deal; if one appears in your account, add it BEFORE purchase"
+    }
+   ],
+   "transactions": [],
+   "subs": [
+    {
+     "name": "Brand/line swap",
+     "note": "Swap within Colgate toothpaste varieties named in the $3-off-2 coupon at the $4 sale price; $5 varieties and the separate $5-off-2 select-variety coupon change the math \u2014 recheck before swapping"
+    }
+   ],
+   "valid_from": "2026-12-20",
+   "valid_to": "2026-12-26",
+   "creator": "Living Rich With Coupons; Passionate Penny Pincher",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "wal-colgate-dental-2",
+   "shelf_total": 8.0,
+   "rank": 5
+  },
+  {
+   "id": "cvs-maybelline-eyeshadow-2",
+   "store": "CVS",
+   "title": "Maybelline Expert Wear Eyeshadow, 2 \u2014 79\u00a2 each after ExtraBucks",
+   "kind": "deal",
+   "items": [
+    {
+     "qty": 2,
+     "name": "Maybelline Expert Wear Eyeshadow",
+     "price_each": 4.79
+    }
+   ],
+   "coupons": [
+    {
+     "id": "cvs-maybelline-3off",
+     "label": "$3 off any Maybelline cosmetics (excludes gift sets/trial)",
+     "type": "store ExtraCare",
+     "clip_before": true,
+     "where": "CVS app / ExtraCare"
+    }
+   ],
+   "pay": 6.58,
+   "get_back": 5,
+   "get_back_label": "ExtraBucks (buy 2 Maybelline cosmetics, limit 1)",
+   "net": 1.58,
+   "verified": true,
+   "conditions": "Ends Sat Dec 26, 2026 \u2014 expiring; Christmas Day Fri Dec 25 many CVS stores reduced hours (about 10am-8pm) and pharmacy may be closed, check local store. ExtraCare required; clip before checkout; prices/coupons vary by store/account \u2014 check your account first. Rewards are for a later transaction, not this one. Poster math verbatim (Krazy Coupon Lady): $9.58 \u2212 $3 coupon = pay $6.58, get $5 ExtraBucks, $0.79 each. Living Rich With Coupons confirms buy-2-get-$5 (limit 1) + $3 app coupon, $0.79 each, pickup for lower online price.",
+   "credit": "Krazy Coupon Lady; Living Rich With Coupons",
+   "source_url": "https://thekrazycouponlady.com/2026/12/22/cvs-shopping-haul-pay-8-67-for-34-72-worth-of-items",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "checked \u2014 no Ibotta/Fetch offer in sources for this deal; if one appears in your account, add it BEFORE purchase"
+    }
+   ],
+   "transactions": [],
+   "subs": [
+    {
+     "name": "Brand/line swap",
+     "note": "Swap within Maybelline cosmetics (excludes holiday gift sets/trial) \u2014 keep both items near $4.79 or pay/net rise by the price difference (DERIVED)"
+    }
+   ],
+   "valid_from": "2026-12-20",
+   "valid_to": "2026-12-26",
+   "creator": "Krazy Coupon Lady; Living Rich With Coupons",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "cvs-maybelline-eyeshadow-2",
+   "shelf_total": 9.58,
+   "rank": 6
+  },
+  {
+   "id": "cvs-colgate-399-2",
+   "store": "CVS",
+   "title": "Colgate Optic White Stain Fighter / Max / Total toothpaste, 2 tubes \u2014 99\u00a2 each after ExtraBucks",
+   "kind": "deal",
+   "items": [
+    {
+     "qty": 2,
+     "name": "Colgate Optic White Stain Fighter, Max, Total or 2in1 toothpaste 3.3-6.3 oz",
+     "price_each": 3.99
+    }
+   ],
+   "coupons": [
+    {
+     "id": "cvs-colgate-3off2-399",
+     "label": "$3 off 2 select Colgate toothpaste",
+     "type": "digital manufacturer",
+     "clip_before": true,
+     "where": "CVS app / ExtraCare"
+    }
+   ],
+   "pay": 4.98,
+   "get_back": 3,
+   "get_back_label": "ExtraBucks (buy 2)",
+   "net": 1.98,
+   "verified": true,
+   "conditions": "Ends Sat Dec 26, 2026 \u2014 expiring; Christmas Day Fri Dec 25 many CVS stores reduced hours (about 10am-8pm) and pharmacy may be closed, check local store. ExtraCare required; clip before checkout; prices/coupons vary by store/account \u2014 check your account first. Rewards are for a later transaction, not this one. Poster math: $7.98 \u2212 $3 coupon = pay $4.98, get $3 ExtraBucks, $0.99 each (Hip2Save/Passionate Penny Pincher/Krazy Coupon Lady agree on pay/net). Passionate Penny Pincher prints 'Get $5 ECBs' here \u2014 rejected, its own 99\u00a2-each net only works with $3. Hip2Save also lists a $6-off-2 coupon (free + $1.02 moneymaker) \u2014 NOT boarded: the $6 coupon terms in Living Rich With Coupons name Optic White Advanced/select varieties, so eligibility on these $3.99 varieties is unverified; if it fires in your account, net improves by $3 (DERIVED).",
+   "credit": "Hip2Save; Passionate Penny Pincher; Krazy Coupon Lady",
+   "source_url": "https://hip2save.com/deals/cvs-deals-this-week/",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "checked \u2014 no Ibotta/Fetch offer in sources for this deal; if one appears in your account, add it BEFORE purchase"
+    }
+   ],
+   "transactions": [],
+   "subs": [
+    {
+     "name": "$6-off-2 coupon variant (unverified eligibility)",
+     "note": "Hip2Save posts pay $1.98, get $3, free + $1.02 moneymaker with a $6-off-2 coupon \u2014 only if that coupon's named varieties match your tubes; check the coupon terms in your account first"
+    }
+   ],
+   "valid_from": "2026-12-20",
+   "valid_to": "2026-12-26",
+   "creator": "Hip2Save; Passionate Penny Pincher; Krazy Coupon Lady",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "cvs-colgate-399-2",
+   "shelf_total": 7.98,
+   "rank": 7
+  },
+  {
+   "id": "cvs-crest-oralb-2",
+   "store": "CVS",
+   "title": "Crest toothpaste / Oral-B brush, 2 \u2014 $1 each after ExtraBucks",
+   "kind": "deal",
+   "items": [
+    {
+     "qty": 2,
+     "name": "Crest 3D White / Stain Eraser / Pro-Health / Plus / 3in1 toothpaste 2.4-4.6 oz (or Oral-B Charcoal/Advanced Whitening brush 1 ct), 2/$8",
+     "price_each": 4.0
+    }
+   ],
+   "coupons": [
+    {
+     "id": "cvs-crest-3off2",
+     "label": "$3 off 2 Crest paste 2.4 oz+ / Oral-B adult manual brush (exp. 12/26)",
+     "type": "digital manufacturer",
+     "clip_before": true,
+     "where": "CVS app / ExtraCare"
+    }
+   ],
+   "pay": 5.0,
+   "get_back": 3,
+   "get_back_label": "ExtraBucks (buy 2)",
+   "net": 2.0,
+   "verified": true,
+   "conditions": "Ends Sat Dec 26, 2026 \u2014 expiring; Christmas Day Fri Dec 25 many CVS stores reduced hours (about 10am-8pm) and pharmacy may be closed, check local store. ExtraCare required; clip before checkout; prices/coupons vary by store/account \u2014 check your account first. Rewards are for a later transaction, not this one. Poster math verbatim: $8.00 \u2212 $3 coupon = pay $5, get $3 ExtraBucks, $1 each.",
+   "credit": "Hip2Save; Passionate Penny Pincher; Living Rich With Coupons",
+   "source_url": "https://hip2save.com/deals/cvs-deals-this-week/",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "checked \u2014 no Ibotta/Fetch offer in sources for this deal; if one appears in your account, add it BEFORE purchase"
+    }
+   ],
+   "transactions": [],
+   "subs": [
+    {
+     "name": "Brand/line swap",
+     "note": "Swap within Crest paste / Oral-B brush varieties named in the $3-off-2 coupon at the 2/$8 price"
+    }
+   ],
+   "valid_from": "2026-12-20",
+   "valid_to": "2026-12-26",
+   "creator": "Hip2Save; Passionate Penny Pincher; Living Rich With Coupons",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "cvs-crest-oralb-2",
+   "shelf_total": 8.0,
+   "rank": 8
+  },
+  {
+   "id": "cvs-softsoap-hand-soap-2",
+   "store": "CVS",
+   "title": "Softsoap foaming hand soap, 2 bottles \u2014 $1.29 each after ExtraBucks",
+   "kind": "deal",
+   "items": [
+    {
+     "qty": 2,
+     "name": "Softsoap Velvet Silk / Fresh Citrus foaming hand soap 11.25 oz",
+     "price_each": 3.29
+    }
+   ],
+   "coupons": [],
+   "pay": 6.58,
+   "get_back": 4,
+   "get_back_label": "ExtraBucks (buy 2)",
+   "net": 2.58,
+   "verified": true,
+   "conditions": "Ends Sat Dec 26, 2026 \u2014 expiring; Christmas Day Fri Dec 25 many CVS stores reduced hours (about 10am-8pm) and pharmacy may be closed, check local store. ExtraCare required; clip before checkout; prices/coupons vary by store/account \u2014 check your account first. Rewards are for a later transaction, not this one. No coupon needed. RetailShout math verbatim: 2 \u00d7 $3.29 = $6.58, earn $4 ExtraBucks, net $2.58 ($1.29 each) \u2014 sample-verified against Krazy Coupon Lady (pay $6.58, get $4, $1.29 each; its $7.78 'value' is the $3.89 regular price) and Living Rich With Coupons ($3.29 sale, reg. $3.89, get $4 on 2).",
+   "credit": "RetailShout; Krazy Coupon Lady; Living Rich With Coupons",
+   "source_url": "https://retailshout.com/cvs-deals-couponing-made-easy/",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "checked \u2014 no Ibotta/Fetch offer in sources for this deal; if one appears in your account, add it BEFORE purchase"
+    }
+   ],
+   "transactions": [],
+   "subs": [
+    {
+     "name": "Brand/line swap",
+     "note": "Living Rich With Coupons also lists Irish Spring bar soap 3-packs in the same buy-2-get-$4 group in prior-week terms \u2014 only swap if the shelf tag shows the same reward this week"
+    }
+   ],
+   "valid_from": "2026-12-20",
+   "valid_to": "2026-12-26",
+   "creator": "RetailShout; Krazy Coupon Lady; Living Rich With Coupons",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "cvs-softsoap-hand-soap-2",
+   "shelf_total": 6.58,
+   "rank": 9
+  },
+  {
+   "id": "cvs-oldspice-softsoap-trip",
+   "store": "CVS",
+   "title": "Old Spice stick + spray + 2 Softsoap hand wash (pickup) \u2014 $3.01 net after ExtraBucks & Ibotta",
+   "kind": "scenario",
+   "items": [
+    {
+     "qty": 1,
+     "name": "Old Spice Antiperspirant & Deodorant Stick 2.6 oz (online price)",
+     "price_each": 9.79
+    },
+    {
+     "qty": 1,
+     "name": "Old Spice Swagger Dry Spray 4.3 oz (online price)",
+     "price_each": 9.29
+    },
+    {
+     "qty": 2,
+     "name": "Softsoap Hand Wash Fresh Citrus 11.25 oz",
+     "price_each": 3.29
+    }
+   ],
+   "coupons": [
+    {
+     "id": "cvs-oldspice-bogo50",
+     "label": "Buy 1 get 1 50% off Old Spice/Secret deodorant sale (\u2212$4.65 on this basket)",
+     "type": "store sale",
+     "clip_before": true,
+     "where": "CVS app / ExtraCare"
+    },
+    {
+     "id": "cvs-oldspice-7off2",
+     "label": "$7 off 2 Old Spice Red/Wild/Fresh deodorants & sprays and/or Secret Fresher/Outlast/Aluminum Free (exp. 12/26)",
+     "type": "digital manufacturer",
+     "clip_before": true,
+     "where": "CVS app / ExtraCare"
+    }
+   ],
+   "pay": 14.01,
+   "get_back": 11.0,
+   "get_back_label": "$2 ExtraBucks (2 Old Spice) + $4 ExtraBucks (2 Softsoap) + $5 Ibotta (2 \u00d7 $2.50 Old Spice)",
+   "net": 3.01,
+   "verified": false,
+   "conditions": "Ends Sat Dec 26, 2026 \u2014 expiring; Christmas Day Fri Dec 25 many CVS stores reduced hours (about 10am-8pm) and pharmacy may be closed, check local store. ExtraCare required; clip before checkout; prices/coupons vary by store/account \u2014 check your account first. Rewards are for a later transaction, not this one. Pickup as posted (in-store prices may vary). Poster math verbatim: subtotal $25.66 \u2212 BOGO-50% $4.65 \u2212 $7 coupon = pay $14.01, get $2 + $4 ExtraBucks and $5 Ibotta, final $3.01. Single-source basket (Living Rich With Coupons) and Ibotta offers vary by user \u2014 verified:false; confirm both Ibotta offers are in your account before ordering. Note: this uses the same Softsoap buy-2 reward as the standalone Softsoap deal \u2014 do not double-count it if you run both.",
+   "credit": "Living Rich With Coupons",
+   "source_url": "https://www.livingrichwithcoupons.com/2026/12/cvs-shopping-trip-get-27-worth-of-old-spice-softsoap-for-just-3-just-use-your-phone-ibotta.html",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "$2.50 back on 1 Old Spice Deodorant (stick, limit 1) AND $2.50 back on 1 Old Spice Spray (limit 1), varies by user \u2014 add BOTH to your account BEFORE purchase"
+    }
+   ],
+   "transactions": [],
+   "subs": [],
+   "valid_from": "2026-12-20",
+   "valid_to": "2026-12-26",
+   "creator": "Living Rich With Coupons",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "cvs-oldspice-softsoap-trip",
+   "shelf_total": 25.66,
+   "no_swap_reason": "Item-specific price/coupon/reward in sources; no grounded swap posted.",
+   "rank": 10
+  },
+  {
+   "id": "cvs-lysol-toilet-bowl-2",
+   "store": "CVS",
+   "title": "Lysol toilet bowl cleaner, 2 bottles \u2014 $1.49 each after ExtraBucks",
+   "kind": "deal",
+   "items": [
+    {
+     "qty": 2,
+     "name": "Lysol Power & Free / Power toilet bowl cleaner 24 oz",
+     "price_each": 3.99
+    }
+   ],
+   "coupons": [
+    {
+     "id": "cvs-lysol-bogo50",
+     "label": "Buy 1 get 1 50% off sale (\u2212$2.00 on this basket, as posted)",
+     "type": "store sale",
+     "clip_before": true,
+     "where": "CVS app / ExtraCare"
+    }
+   ],
+   "pay": 5.98,
+   "get_back": 3,
+   "get_back_label": "ExtraBucks (buy 2)",
+   "net": 2.98,
+   "verified": false,
+   "conditions": "Ends Sat Dec 26, 2026 \u2014 expiring; Christmas Day Fri Dec 25 many CVS stores reduced hours (about 10am-8pm) and pharmacy may be closed, check local store. ExtraCare required; clip before checkout; prices/coupons vary by store/account \u2014 check your account first. Rewards are for a later transaction, not this one. RetailShout math verbatim: 2 \u00d7 $3.99 = $7.98 \u2212 BOGO-50% $2.00 = pay $5.98 (DERIVED pay line; RetailShout prints subtotal/coupons/rewards/final), get $3 ExtraBucks, net $2.98 ($1.49 each). Sample-verified: a second public listing posts the same 2-for-$5.98 + $3 ExtraBucks. Still single standing-source \u2014 verified:false.",
+   "credit": "RetailShout",
+   "source_url": "https://retailshout.com/cvs-deals-couponing-made-easy/",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "checked \u2014 no Ibotta/Fetch offer in sources for this deal; if one appears in your account, add it BEFORE purchase"
+    }
+   ],
+   "transactions": [],
+   "subs": [],
+   "valid_from": "2026-12-20",
+   "valid_to": "2026-12-26",
+   "creator": "RetailShout",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "cvs-lysol-toilet-bowl-2",
+   "shelf_total": 7.98,
+   "no_swap_reason": "Item-specific price/coupon/reward in sources; no grounded swap posted.",
+   "rank": 11
+  },
+  {
+   "id": "cvs-neutrogena-wipes-25ct-2",
+   "store": "CVS",
+   "title": "Neutrogena Makeup Remover Wipes 25 ct, 2 packs \u2014 $1.99 each after ExtraBucks",
+   "kind": "deal",
+   "items": [
+    {
+     "qty": 2,
+     "name": "Neutrogena Makeup Remover Cleansing Towelettes 25 ct",
+     "price_each": 6.99
+    }
+   ],
+   "coupons": [
+    {
+     "id": "cvs-neutrogena-wipes-3off2",
+     "label": "$3 off 2 Neutrogena Makeup Remover Wipes",
+     "type": "digital manufacturer",
+     "clip_before": true,
+     "where": "CVS app / ExtraCare"
+    }
+   ],
+   "pay": 10.98,
+   "get_back": 7,
+   "get_back_label": "ExtraBucks (buy 2, excludes 7 ct and 21 ct)",
+   "net": 3.98,
+   "verified": false,
+   "conditions": "Ends Sat Dec 26, 2026 \u2014 expiring; Christmas Day Fri Dec 25 many CVS stores reduced hours (about 10am-8pm) and pharmacy may be closed, check local store. ExtraCare required; clip before checkout; prices/coupons vary by store/account \u2014 check your account first. Rewards are for a later transaction, not this one. Poster math verbatim (Passionate Penny Pincher): $13.98 \u2212 $3 coupon = pay $10.98, get $7 ExtraBucks, $1.99 each. Living Rich With Coupons posts $1.49 each for pickup (lower online price and/or a $4-off-2 coupon) but its fetched text does not show the breakdown \u2014 that $1 difference is unverified, so the $1.99 version is boarded and verified:false; if your account shows $4 off 2, pay $9.98, net $2.98 (DERIVED).",
+   "credit": "Passionate Penny Pincher; Living Rich With Coupons",
+   "source_url": "https://passionatepennypincher.com/cvs-weekly-ad/",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "checked \u2014 no Ibotta/Fetch offer in sources for this deal; if one appears in your account, add it BEFORE purchase"
+    }
+   ],
+   "transactions": [],
+   "subs": [
+    {
+     "name": "$4/2 digital / pickup-price variant",
+     "note": "Pay $9.98 \u2192 get $7 ExtraBucks \u2192 net $2.98 ($1.49 each) if the $4-off-2 coupon or lower pickup price is in your account (Living Rich With Coupons headline)"
+    }
+   ],
+   "valid_from": "2026-12-20",
+   "valid_to": "2026-12-26",
+   "creator": "Passionate Penny Pincher; Living Rich With Coupons",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "cvs-neutrogena-wipes-25ct-2",
+   "shelf_total": 13.98,
+   "rank": 12
+  },
+  {
+   "id": "cvs-loreal-elvive-2",
+   "store": "CVS",
+   "title": "L'Oreal Elvive shampoo/conditioner 12.6 oz, 2 \u2014 $2.49 each after ExtraBucks",
+   "kind": "deal",
+   "items": [
+    {
+     "qty": 2,
+     "name": "L'Oreal Elvive shampoo or conditioner 12.6 oz",
+     "price_each": 5.49
+    }
+   ],
+   "coupons": [
+    {
+     "id": "cvs-elvive-3off2",
+     "label": "$3 off 2 L'Oreal Elvive hair care",
+     "type": "digital manufacturer",
+     "clip_before": true,
+     "where": "CVS app / ExtraCare"
+    }
+   ],
+   "pay": 7.98,
+   "get_back": 3,
+   "get_back_label": "ExtraBucks (buy 2)",
+   "net": 4.98,
+   "verified": true,
+   "conditions": "Ends Sat Dec 26, 2026 \u2014 expiring; Christmas Day Fri Dec 25 many CVS stores reduced hours (about 10am-8pm) and pharmacy may be closed, check local store. ExtraCare required; clip before checkout; prices/coupons vary by store/account \u2014 check your account first. Rewards are for a later transaction, not this one. Poster math verbatim: $10.98 \u2212 $3 coupon = pay $7.98, get $3 ExtraBucks, $2.49 each. Coupon expiry differs by source (Hip2Save exp. 1/10) \u2014 check your account.",
+   "credit": "Hip2Save; Passionate Penny Pincher",
+   "source_url": "https://hip2save.com/deals/cvs-deals-this-week/",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "checked \u2014 no Ibotta/Fetch offer in sources for this deal; if one appears in your account, add it BEFORE purchase"
+    }
+   ],
+   "transactions": [],
+   "subs": [
+    {
+     "name": "Brand/line swap",
+     "note": "Swap within L'Oreal Elvive shampoo/conditioner 12.6 oz varieties at the $5.49 sale price"
+    }
+   ],
+   "valid_from": "2026-12-20",
+   "valid_to": "2026-12-26",
+   "creator": "Hip2Save; Passionate Penny Pincher",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "cvs-loreal-elvive-2",
+   "shelf_total": 10.98,
+   "rank": 13
+  },
+  {
+   "id": "wal-head-shoulders-2",
+   "store": "Walgreens",
+   "title": "Head & Shoulders shampoo, 2 \u2014 $3 each after Register Rewards",
+   "kind": "deal",
+   "items": [
+    {
+     "qty": 2,
+     "name": "Head & Shoulders hair care (select, $7 varieties)",
+     "price_each": 7.0
+    }
+   ],
+   "coupons": [
+    {
+     "id": "wal-hs-4off2",
+     "label": "$4 off 2 Head & Shoulders products (excl. 8.45 oz, Supreme, Clinical, Bare, Scalp Care, trial; exp. 12/26)",
+     "type": "digital manufacturer",
+     "clip_before": true,
+     "where": "Walgreens app / myWalgreens"
+    }
+   ],
+   "pay": 10.0,
+   "get_back": 4,
+   "get_back_label": "Register Rewards / in-store rewards (buy 2)",
+   "net": 6.0,
+   "verified": true,
+   "conditions": "Ends Sat Dec 26, 2026 \u2014 expiring; Christmas Day Fri Dec 25 all Walgreens stores open, most 8am-6pm (24-hour/select regular hours), check local store. myWalgreens required; clip before checkout; prices/coupons vary by store/account \u2014 check your account first. Rewards are for a later transaction, not this one. Poster math verbatim: $14.00 \u2212 $4 coupon = pay $10, get $4 rewards, $3 each. Pick the $7 varieties; select varieties run $7-$13.",
+   "credit": "Krazy Coupon Lady; Passionate Penny Pincher; Living Rich With Coupons",
+   "source_url": "https://thekrazycouponlady.com/2026/12/22/walgreens-in-store-shopping-haul-50-93-value-for-7-99",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "checked \u2014 no Ibotta offer in sources; Living Rich With Coupons lists Fetch $1.80 on a $20 Head & Shoulders purchase, not met by this $14 basket"
+    }
+   ],
+   "transactions": [],
+   "subs": [
+    {
+     "name": "Brand/line swap",
+     "note": "Swap within Head & Shoulders varieties named in the $4-off-2 coupon at the $7 sale price; pricier varieties raise pay/net"
+    }
+   ],
+   "valid_from": "2026-12-20",
+   "valid_to": "2026-12-26",
+   "creator": "Krazy Coupon Lady; Passionate Penny Pincher; Living Rich With Coupons",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "wal-head-shoulders-2",
+   "shelf_total": 14.0,
+   "rank": 14
+  },
+  {
+   "id": "wal-schick-razors-2",
+   "store": "Walgreens",
+   "title": "Schick razors, 2 \u2014 $3.99 each after Walgreens Cash rewards (spend $20)",
+   "kind": "deal",
+   "items": [
+    {
+     "qty": 1,
+     "name": "Schick Hydro men's razor",
+     "price_each": 10.99
+    },
+    {
+     "qty": 1,
+     "name": "Schick Intuition women's razor",
+     "price_each": 10.99
+    }
+   ],
+   "coupons": [
+    {
+     "id": "wal-schick-women-2off",
+     "label": "$2 off 1 Schick Hydro Silk / Intuition / Quattro for Women razor or refill (exp. 1/2)",
+     "type": "digital manufacturer",
+     "clip_before": true,
+     "where": "Walgreens app / myWalgreens"
+    },
+    {
+     "id": "wal-schick-men-2off",
+     "label": "$2 off 1 Schick Hydro / Quattro Titanium razor or refill (exp. 1/2)",
+     "type": "digital manufacturer",
+     "clip_before": true,
+     "where": "Walgreens app / myWalgreens"
+    }
+   ],
+   "pay": 17.98,
+   "get_back": 10,
+   "get_back_label": "Walgreens Cash / in-store rewards (spend $20 on Schick razors)",
+   "net": 7.98,
+   "verified": true,
+   "conditions": "Ends Sat Dec 26, 2026 \u2014 expiring; Christmas Day Fri Dec 25 all Walgreens stores open, most 8am-6pm (24-hour/select regular hours), check local store. myWalgreens required; clip before checkout; prices/coupons vary by store/account \u2014 check your account first. Rewards are for a later transaction, not this one. Poster math verbatim: $21.98 \u2212 $2 \u2212 $2 coupons = pay $17.98, get $10 rewards, $3.99 each. Spend threshold is met by the $21.98 pre-coupon subtotal as posted.",
+   "credit": "Hip2Save; Living Rich With Coupons",
+   "source_url": "https://hip2save.com/deals/walgreens-weekly-ad/",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "checked \u2014 no Ibotta/Fetch offer in sources for this deal; if one appears in your account, add it BEFORE purchase"
+    }
+   ],
+   "transactions": [],
+   "subs": [
+    {
+     "name": "Spend-threshold group swap",
+     "note": "Any other Schick razors/systems/cartridges/waxes in the spend-$20 group at a similar price \u2014 keep the group total at/above $20 and keep one men's + one women's item so both $2 coupons fire"
+    }
+   ],
+   "valid_from": "2026-12-20",
+   "valid_to": "2026-12-26",
+   "creator": "Hip2Save; Living Rich With Coupons",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "wal-schick-razors-2",
+   "shelf_total": 21.98,
+   "rank": 15
+  },
+  {
+   "id": "cvs-tide-downy-spend30",
+   "store": "CVS",
+   "title": "Tide + Downy Rinse + Downy beads \u2014 spend $30, get $10 ExtraBucks",
+   "kind": "scenario",
+   "items": [
+    {
+     "qty": 1,
+     "name": "Tide laundry detergent 73-84 oz",
+     "price_each": 12.99
+    },
+    {
+     "qty": 1,
+     "name": "Downy Rinse 36.7 oz",
+     "price_each": 13.49
+    },
+    {
+     "qty": 1,
+     "name": "Downy Unstopables beads 4.8 oz",
+     "price_each": 5.99
+    }
+   ],
+   "coupons": [
+    {
+     "id": "cvs-tide-3off",
+     "label": "$3 off 1 Tide detergent 73-84 oz (exp. 12/26)",
+     "type": "digital manufacturer",
+     "clip_before": true,
+     "where": "CVS app / ExtraCare"
+    },
+    {
+     "id": "cvs-downy-rinse-5off",
+     "label": "$5 off 1 Downy/Tide/Gain/Dreft Rinse 36.7 oz (exp. 12/26)",
+     "type": "digital manufacturer",
+     "clip_before": true,
+     "where": "CVS app / ExtraCare"
+    },
+    {
+     "id": "cvs-downy-beads-250off",
+     "label": "$2.50 off 1 Downy In-Wash Scent Boosters 4.8-5.7 oz (exp. 12/26)",
+     "type": "digital manufacturer",
+     "clip_before": true,
+     "where": "CVS app / ExtraCare"
+    }
+   ],
+   "pay": 21.97,
+   "get_back": 10,
+   "get_back_label": "ExtraBucks (spend $30 on select P&G: Tide/Downy/Gain/Dawn/Bounce/Dreft/Puffs/Bounty/Charmin)",
+   "net": 11.97,
+   "verified": true,
+   "conditions": "Ends Sat Dec 26, 2026 \u2014 expiring; Christmas Day Fri Dec 25 many CVS stores reduced hours (about 10am-8pm) and pharmacy may be closed, check local store. ExtraCare required; clip before checkout; prices/coupons vary by store/account \u2014 check your account first. Rewards are for a later transaction, not this one. Poster math verbatim (Passionate Penny Pincher): $32.47 \u2212 $3 \u2212 $5 \u2212 $2.50 coupons = pay $21.97, get $10 ExtraBucks, $3.99 each. Sale subtotal $32.47 clears the $30 spend threshold before manufacturer coupons. Living Rich With Coupons corroborates the $12.99/$13.49/$5.99 price tiers, coupon values and spend-$30-get-$10 offer.",
+   "credit": "Passionate Penny Pincher; Living Rich With Coupons",
+   "source_url": "https://passionatepennypincher.com/cvs-weekly-ad/",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "checked \u2014 no Ibotta offer in sources; Living Rich With Coupons lists a P&G 'Score Big' rebate (spend $20 get $5, exp. 2/28/2027) \u2014 not counted in poster math, check eligibility BEFORE purchase"
+    }
+   ],
+   "transactions": [],
+   "subs": [
+    {
+     "name": "Spend-threshold group swap",
+     "note": "Any other item in the same spend-$30 P&G promo group at a similar price \u2014 keep the group total at/above $30; coupon values differ by item, recheck your account before swapping"
+    }
+   ],
+   "valid_from": "2026-12-20",
+   "valid_to": "2026-12-26",
+   "creator": "Passionate Penny Pincher; Living Rich With Coupons",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "cvs-tide-downy-spend30",
+   "shelf_total": 32.47,
+   "rank": 16
+  },
+  {
+   "id": "dg-20261226-kcl-soda-6packs",
+   "title": "6 soda 12-packs Dr Pepper/Sprite (Krazy Coupon Lady) - UNVERIFIED breakdown",
+   "kind": "scenario-needs-padding",
+   "items": [
+    {
+     "qty": 1,
+     "name": "6 soda 12-packs (item/coupon breakdown image/app-only in source; $54.00 total value stated)",
+     "price_each": 54.0
+    }
+   ],
+   "coupons": [
+    {
+     "id": "dg-basket-5off25-sat-20261226",
+     "label": "$5 off $25 Saturday Dec 26 (public basket - DO NOT CLIP if using your account $10 off $40; smallest clipped fires first and hijacks it)",
+     "type": "DG store basket (F-slot)",
+     "clip_before": true,
+     "where": "DG app"
+    }
+   ],
+   "pay": 26.0,
+   "get_back": 1.25,
+   "get_back_label": "DG Cash Back rebate",
+   "valid_from": "2026-12-26",
+   "valid_to": "2026-12-26",
+   "verified": false,
+   "credit": "The Krazy Coupon Lady",
+   "creator": "The Krazy Coupon Lady",
+   "source_url": "https://thekrazycouponlady.com/2026/12/22/dollar-general-saturday-deals-1-08-kelloggs-tide-more",
+   "conditions": "UNVERIFIED breakdown - NOT runnable as-is despite $54.00 stated value: sale/instant/DG-store split is image/app-only, so SIDFM threshold base for your $10/$40 cannot be verified from text; padding unknown (could be $0 if base >=$40 after S+I+D - verify breakdown first). SIDFM: Sales $54.00 stated value -> Instant unknown -> DG store unknown -> F-slot -$5.00 in poster -> Manufacturer unknown = Pay $26.00 + tax, get back $1.25 DG Cash Back, net $24.75, $4.13 each (poster totals verbatim). Do NOT clip the public $5/$25 or it hijacks your $10/$40 (smallest clipped basket coupon fires first; clipped coupons cannot be unclipped). Paper workaround if sourced: a paper basket coupon handed over BEFORE entering phone/digitals (Freebie Guy FAQ for printed $5/$25; RUNBOOK Charlie Brown note for paper $10/$40 from a weekday receipt) - no paper $10/$40 for Dec 26 was sourced this week.",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "Ibotta FIRST before purchase: checked-none in source (DG Cash Back $1.25 stated - clip/activate that before purchase)"
+    }
+   ],
+   "subs": [],
+   "no_swap_reason": "Item list not in source text; no swap can be grounded.",
+   "store": "Dollar General",
+   "transactions": [],
+   "also_posted_by": [],
+   "creator_url": null,
+   "net": 24.75,
+   "shelf_total": 54.0,
+   "dedupe_key": "dg-20261226-kcl-soda-6packs",
+   "rank": 17
+  },
+  {
+   "id": "dg-20261226-kcl-grocery-household-10",
+   "title": "4 grocery + 6 household items Kellogg's/Tide/Kotex (Krazy Coupon Lady) - UNVERIFIED breakdown",
+   "kind": "scenario-needs-padding",
+   "items": [
+    {
+     "qty": 1,
+     "name": "10 items, 4 grocery + 6 household (item list image/app-only in source; $37.85 total value stated)",
+     "price_each": 37.85
+    }
+   ],
+   "coupons": [
+    {
+     "id": "dg-basket-5off25-sat-20261226",
+     "label": "$5 off $25 Saturday Dec 26 (public basket - DO NOT CLIP if using your account $10 off $40; smallest clipped fires first and hijacks it)",
+     "type": "DG store basket (F-slot)",
+     "clip_before": true,
+     "where": "DG app"
+    }
+   ],
+   "pay": 12.45,
+   "get_back": 1.7,
+   "get_back_label": "Fetch Rewards rebate",
+   "valid_from": "2026-12-26",
+   "valid_to": "2026-12-26",
+   "verified": false,
+   "credit": "The Krazy Coupon Lady",
+   "creator": "The Krazy Coupon Lady",
+   "source_url": "https://thekrazycouponlady.com/2026/12/22/dollar-general-saturday-deals-1-08-kelloggs-tide-more",
+   "conditions": "NEEDS PADDING at least $2.15 to $40 on stated $37.85 value before any instant/DG-store coupons (DERIVED minimum; true shortfall larger if any D/instant applies) - UNVERIFIED breakdown, item/coupon split image/app-only. SIDFM: Sales $37.85 stated -> Instant unknown -> DG store unknown -> F-slot -$5.00 in poster -> Manufacturer unknown = Pay $12.45 + tax, get back $1.70 Fetch, net $10.75, $1.08 each (poster totals verbatim). Closest stated basket to $40 this week. Do NOT clip the public $5/$25 or it hijacks your $10/$40 (smallest clipped basket coupon fires first; clipped coupons cannot be unclipped). Paper workaround if sourced: a paper basket coupon handed over BEFORE entering phone/digitals (Freebie Guy FAQ for printed $5/$25; RUNBOOK Charlie Brown note for paper $10/$40 from a weekday receipt) - no paper $10/$40 for Dec 26 was sourced this week.",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "Ibotta FIRST before purchase: checked-none in source (Fetch $1.70 stated - scan receipt after)"
+    }
+   ],
+   "subs": [],
+   "no_swap_reason": "Item list not in source text; no swap can be grounded.",
+   "store": "Dollar General",
+   "transactions": [],
+   "also_posted_by": [],
+   "creator_url": null,
+   "net": 10.75,
+   "shelf_total": 37.85,
+   "dedupe_key": "dg-20261226-kcl-grocery-household-10",
+   "rank": 18
+  },
+  {
+   "id": "dg-20261226-freebieguy-tide-downy-febreze",
+   "title": "Tide 115 oz + Downy 140 oz + Febreze Small Spaces (The Freebie Guy Scenario #2)",
+   "kind": "scenario-needs-padding",
+   "items": [
+    {
+     "qty": 1,
+     "name": "Tide Liquid Laundry Detergent 115 oz",
+     "price_each": 15.95
+    },
+    {
+     "qty": 1,
+     "name": "Downy Fabric Softener 140 oz",
+     "price_each": 12.95
+    },
+    {
+     "qty": 1,
+     "name": "Febreze Small Spaces 1 ct",
+     "price_each": 3.5
+    }
+   ],
+   "coupons": [
+    {
+     "id": "dg-basket-5off25-sat-20261226",
+     "label": "$5 off $25 Saturday Dec 26 (public basket - DO NOT CLIP if using your account $10 off $40; smallest clipped fires first and hijacks it)",
+     "type": "DG store basket (F-slot)",
+     "clip_before": true,
+     "where": "DG app"
+    },
+    {
+     "id": "dg-3off-tide-detergent",
+     "label": "$3 off Tide Laundry Detergent (type unclear in source)",
+     "type": "unknown - verify D vs M in DG app",
+     "clip_before": true,
+     "where": "DG app"
+    },
+    {
+     "id": "dg-3off-downy-softener",
+     "label": "$3 off Downy Fabric Softener (type unclear in source)",
+     "type": "unknown - verify D vs M in DG app",
+     "clip_before": true,
+     "where": "DG app"
+    },
+    {
+     "id": "dg-250off-febreze-smallspaces",
+     "label": "$2.50 off Febreze Small Spaces (type unclear in source)",
+     "type": "unknown - verify D vs M in DG app",
+     "clip_before": true,
+     "where": "DG app"
+    }
+   ],
+   "pay": 18.9,
+   "valid_from": "2026-12-26",
+   "valid_to": "2026-12-26",
+   "verified": false,
+   "credit": "The Freebie Guy",
+   "creator": "The Freebie Guy",
+   "source_url": "https://thefreebieguy.com/dollar-general-saturday-scenarios-list/",
+   "conditions": "NEEDS PADDING $7.60 to $40 assuming product coupons are manufacturer (threshold base $32.40); types unclear in source, verified:false - if any are DG store, shortfall is larger. Closest fully-itemised basket to $40. SIDFM: Sales $32.40 -> Instant -$0.00 = $32.40 -> DG store -$0.00 assumed -> F-slot -$5.00 = $27.40 -> Manufacturer -$8.50 assumed = Pay $18.90 + tax (poster math verbatim). DERIVED: with $7.60 padding carrying no DG-store coupon, F-slot becomes -$10.00 instead of -$5.00. Do NOT clip the public $5/$25 or it hijacks your $10/$40 (smallest clipped basket coupon fires first; clipped coupons cannot be unclipped). Paper workaround if sourced: a paper basket coupon handed over BEFORE entering phone/digitals (Freebie Guy FAQ for printed $5/$25; RUNBOOK Charlie Brown note for paper $10/$40 from a weekday receipt) - no paper $10/$40 for Dec 26 was sourced this week.",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "Ibotta FIRST before purchase: checked-none in source - no Ibotta offer stated for this basket"
+    }
+   ],
+   "subs": [],
+   "no_swap_reason": "Item-specific coupons, no promo group in source; dropping an item loses its coupon and drops the threshold base further.",
+   "store": "Dollar General",
+   "transactions": [],
+   "also_posted_by": [],
+   "creator_url": null,
+   "get_back": 0,
+   "get_back_label": "",
+   "net": 18.9,
+   "shelf_total": 32.4,
+   "dedupe_key": "dg-20261226-freebieguy-tide-downy-febreze",
+   "rank": 19
+  },
+  {
+   "id": "dg-20261226-retailshout-all-snuggle-persil",
+   "title": "2 all Free Clear + 2 Snuggle + Persil (RetailShout Saturday)",
+   "kind": "scenario-needs-padding",
+   "items": [
+    {
+     "qty": 2,
+     "name": "all Free Clear Liquid Laundry Detergent",
+     "price_each": 5.0
+    },
+    {
+     "qty": 1,
+     "name": "Snuggle Fabric Softener (large)",
+     "price_each": 8.0
+    },
+    {
+     "qty": 1,
+     "name": "Snuggle Fabric Softener",
+     "price_each": 3.75
+    },
+    {
+     "qty": 1,
+     "name": "Persil Liquid Laundry Detergent",
+     "price_each": 9.95
+    }
+   ],
+   "coupons": [
+    {
+     "id": "dg-basket-5off25-sat-20261226",
+     "label": "$5 off $25 Saturday Dec 26 (public basket - DO NOT CLIP if using your account $10 off $40; smallest clipped fires first and hijacks it)",
+     "type": "DG store basket (F-slot)",
+     "clip_before": true,
+     "where": "DG app"
+    },
+    {
+     "id": "dg-3off15-henkel-laundry",
+     "label": "$3 off $15 qualifying Henkel laundry products (all/Snuggle/Purex/Persil)",
+     "type": "DG store coupon (D)",
+     "clip_before": true,
+     "where": "DG app"
+    },
+    {
+     "id": "dg-4off2-all-freeclear",
+     "label": "$4 off 2 all Free Clear (type unclear in source)",
+     "type": "unknown - verify D vs M in DG app",
+     "clip_before": true,
+     "where": "DG app"
+    },
+    {
+     "id": "dg-2off-snuggle-large",
+     "label": "$2 off Snuggle Liquid Fabric Softener (type unclear in source)",
+     "type": "unknown - verify D vs M in DG app",
+     "clip_before": true,
+     "where": "DG app"
+    },
+    {
+     "id": "dg-125off-snuggle-purex",
+     "label": "$1.25 off Snuggle/Purex (type unclear in source)",
+     "type": "unknown - verify D vs M in DG app",
+     "clip_before": true,
+     "where": "DG app"
+    },
+    {
+     "id": "dg-2off-persil",
+     "label": "$2 off Persil (type unclear in source)",
+     "type": "unknown - verify D vs M in DG app",
+     "clip_before": true,
+     "where": "DG app"
+    }
+   ],
+   "pay": 14.45,
+   "valid_from": "2026-12-26",
+   "valid_to": "2026-12-26",
+   "verified": false,
+   "credit": "RetailShout",
+   "creator": "RetailShout",
+   "source_url": "https://retailshout.com/top-20-dollar-general-deals-this-week/",
+   "conditions": "NEEDS PADDING $11.30 to $40 after DG store coupon (base $28.70); other coupon types unclear, verified:false. SIDFM: Sales $31.70 -> Instant -$0.00 = $31.70 -> DG store -$3.00 = $28.70 threshold base -> F-slot -$5.00 = $23.70 -> Manufacturer -$9.25 assumed = Pay $14.45 + tax (poster math verbatim; sample-checked $31.70-$17.25=$14.45). Do NOT clip the public $5/$25 or it hijacks your $10/$40 (smallest clipped basket coupon fires first; clipped coupons cannot be unclipped). Paper workaround if sourced: a paper basket coupon handed over BEFORE entering phone/digitals (Freebie Guy FAQ for printed $5/$25; RUNBOOK Charlie Brown note for paper $10/$40 from a weekday receipt) - no paper $10/$40 for Dec 26 was sourced this week.",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "Ibotta FIRST before purchase: checked-none in source - no Ibotta offer stated for this basket"
+    }
+   ],
+   "subs": [
+    {
+     "name": "Henkel laundry group",
+     "note": "Any other qualifying all/Snuggle/Purex/Persil laundry item at a similar price - keep qualifying laundry total at/above $15 for the $3 DG store coupon; recheck threshold base after any price change."
+    }
+   ],
+   "store": "Dollar General",
+   "transactions": [],
+   "also_posted_by": [],
+   "creator_url": null,
+   "get_back": 0,
+   "get_back_label": "",
+   "net": 14.45,
+   "shelf_total": 31.7,
+   "dedupe_key": "dg-20261226-retailshout-all-snuggle-persil",
+   "rank": 20
+  },
+  {
+   "id": "dg-20261226-freebieguy-persil-snuggle-finish",
+   "title": "Persil + Snuggle + Finish x2 + Febreze Small Spaces (The Freebie Guy Scenario #4)",
+   "kind": "scenario-needs-padding",
+   "items": [
+    {
+     "qty": 1,
+     "name": "Persil Liquid Laundry Detergent 63 oz",
+     "price_each": 9.95
+    },
+    {
+     "qty": 1,
+     "name": "Snuggle Fabric Softener 74.8 oz",
+     "price_each": 8.0
+    },
+    {
+     "qty": 1,
+     "name": "Finish Dishwasher Tablets 18 ct",
+     "price_each": 5.0
+    },
+    {
+     "qty": 1,
+     "name": "Finish Jet-Dry Rinse Aid",
+     "price_each": 4.95
+    },
+    {
+     "qty": 1,
+     "name": "Febreze Small Spaces 1 ct",
+     "price_each": 3.5
+    }
+   ],
+   "coupons": [
+    {
+     "id": "dg-basket-5off25-sat-20261226",
+     "label": "$5 off $25 Saturday Dec 26 (public basket - DO NOT CLIP if using your account $10 off $40; smallest clipped fires first and hijacks it)",
+     "type": "DG store basket (F-slot)",
+     "clip_before": true,
+     "where": "DG app"
+    },
+    {
+     "id": "dg-3off15-henkel-laundry",
+     "label": "$3 off $15 qualifying Henkel laundry products (all/Snuggle/Purex/Persil)",
+     "type": "DG store coupon (D)",
+     "clip_before": true,
+     "where": "DG app"
+    },
+    {
+     "id": "dg-2off-persil",
+     "label": "$2 off Persil (type unclear in source)",
+     "type": "unknown - verify D vs M in DG app",
+     "clip_before": true,
+     "where": "DG app"
+    },
+    {
+     "id": "dg-3off-snuggle-large",
+     "label": "$3 off Snuggle Fabric Softener (type unclear in source)",
+     "type": "unknown - verify D vs M in DG app",
+     "clip_before": true,
+     "where": "DG app"
+    },
+    {
+     "id": "dg-2off-finish-tabs",
+     "label": "$2 off Finish Dishwasher Tablets (type unclear in source)",
+     "type": "unknown - verify D vs M in DG app",
+     "clip_before": true,
+     "where": "DG app"
+    },
+    {
+     "id": "dg-2off-finish-jetdry",
+     "label": "$2 off Finish Jet-Dry (type unclear in source)",
+     "type": "unknown - verify D vs M in DG app",
+     "clip_before": true,
+     "where": "DG app"
+    },
+    {
+     "id": "dg-250off-febreze-smallspaces",
+     "label": "$2.50 off Febreze Small Spaces (type unclear in source)",
+     "type": "unknown - verify D vs M in DG app",
+     "clip_before": true,
+     "where": "DG app"
+    }
+   ],
+   "pay": 11.9,
+   "valid_from": "2026-12-26",
+   "valid_to": "2026-12-26",
+   "verified": false,
+   "credit": "The Freebie Guy",
+   "creator": "The Freebie Guy",
+   "source_url": "https://thefreebieguy.com/dollar-general-saturday-scenarios-list/",
+   "conditions": "NEEDS PADDING $11.60 to $40 after DG store coupon (base $28.40); other types unclear, verified:false - note Snuggle coupon is $3 here vs $2 in RetailShout baskets, verify in app. SIDFM: Sales $31.40 -> Instant -$0.00 = $31.40 -> DG store -$3.00 = $28.40 -> F-slot -$5.00 = $23.40 -> Manufacturer -$11.50 assumed = Pay $11.90 + tax (poster math verbatim). Do NOT clip the public $5/$25 or it hijacks your $10/$40 (smallest clipped basket coupon fires first; clipped coupons cannot be unclipped). Paper workaround if sourced: a paper basket coupon handed over BEFORE entering phone/digitals (Freebie Guy FAQ for printed $5/$25; RUNBOOK Charlie Brown note for paper $10/$40 from a weekday receipt) - no paper $10/$40 for Dec 26 was sourced this week.",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "Ibotta FIRST before purchase: checked-none in source - no Ibotta offer stated for this basket"
+    }
+   ],
+   "subs": [
+    {
+     "name": "Henkel laundry group",
+     "note": "Any other qualifying Persil/Snuggle/Purex/all laundry item at a similar price - keep qualifying total at/above the coupon threshold stated in your app; recheck base after any change."
+    }
+   ],
+   "store": "Dollar General",
+   "transactions": [],
+   "also_posted_by": [],
+   "creator_url": null,
+   "get_back": 0,
+   "get_back_label": "",
+   "net": 11.9,
+   "shelf_total": 31.4,
+   "dedupe_key": "dg-20261226-freebieguy-persil-snuggle-finish",
+   "rank": 21
+  },
+  {
+   "id": "dg-20261226-retailshout-bounty-charmin-energizer-colgate",
+   "title": "Bounty + Charmin Essentials + Energizer MAX + Colgate Optic White (RetailShout Saturday)",
+   "kind": "scenario-needs-padding",
+   "items": [
+    {
+     "qty": 1,
+     "name": "Bounty Essentials Paper Towels",
+     "price_each": 7.95
+    },
+    {
+     "qty": 1,
+     "name": "Charmin Essentials Toilet Paper",
+     "price_each": 8.95
+    },
+    {
+     "qty": 1,
+     "name": "Energizer MAX AA Batteries 4-pack",
+     "price_each": 5.5
+    },
+    {
+     "qty": 1,
+     "name": "Colgate Optic White Toothpaste",
+     "price_each": 9.0
+    }
+   ],
+   "coupons": [
+    {
+     "id": "dg-basket-5off25-sat-20261226",
+     "label": "$5 off $25 Saturday Dec 26 (public basket - DO NOT CLIP if using your account $10 off $40; smallest clipped fires first and hijacks it)",
+     "type": "DG store basket (F-slot)",
+     "clip_before": true,
+     "where": "DG app"
+    },
+    {
+     "id": "dg-3off15-charmin-bounty",
+     "label": "$3 off $15 Charmin or Bounty Essentials",
+     "type": "DG store coupon (D)",
+     "clip_before": true,
+     "where": "DG app"
+    },
+    {
+     "id": "dg-1off-bounty-essentials",
+     "label": "$1 off Bounty Essentials (type unclear in source)",
+     "type": "unknown - verify D vs M in DG app",
+     "clip_before": true,
+     "where": "DG app"
+    },
+    {
+     "id": "dg-1off-charmin-essentials",
+     "label": "$1 off Charmin Essentials (type unclear in source)",
+     "type": "unknown - verify D vs M in DG app",
+     "clip_before": true,
+     "where": "DG app"
+    },
+    {
+     "id": "dg-3off-energizer-max",
+     "label": "$3 off Energizer MAX AA/AAA 4-pack (type unclear in source)",
+     "type": "unknown - verify D vs M in DG app",
+     "clip_before": true,
+     "where": "DG app"
+    },
+    {
+     "id": "dg-5off-colgate-opticwhite",
+     "label": "$5 off Colgate Optic White toothpaste (type unclear in source)",
+     "type": "unknown - verify D vs M in DG app",
+     "clip_before": true,
+     "where": "DG app"
+    }
+   ],
+   "pay": 13.4,
+   "valid_from": "2026-12-26",
+   "valid_to": "2026-12-26",
+   "verified": false,
+   "credit": "RetailShout",
+   "creator": "RetailShout",
+   "source_url": "https://retailshout.com/top-20-dollar-general-deals-this-week/",
+   "conditions": "NEEDS PADDING $11.60 to $40 after DG store coupon (base $28.40); other types unclear, verified:false. SIDFM: Sales $31.40 -> Instant -$0.00 = $31.40 -> DG store -$3.00 = $28.40 -> F-slot -$5.00 = $23.40 -> Manufacturer -$10.00 assumed = Pay $13.40 + tax (poster math verbatim; sample-checked). Do NOT clip the public $5/$25 or it hijacks your $10/$40 (smallest clipped basket coupon fires first; clipped coupons cannot be unclipped). Paper workaround if sourced: a paper basket coupon handed over BEFORE entering phone/digitals (Freebie Guy FAQ for printed $5/$25; RUNBOOK Charlie Brown note for paper $10/$40 from a weekday receipt) - no paper $10/$40 for Dec 26 was sourced this week.",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "Ibotta FIRST before purchase: checked-none in source - no Ibotta offer stated for this basket"
+    }
+   ],
+   "subs": [
+    {
+     "name": "Charmin/Bounty Essentials group",
+     "note": "Any other Charmin/Bounty Essentials item at a similar price - keep group total at/above $15 for the $3 DG store coupon (group is $16.90 as posted)."
+    }
+   ],
+   "store": "Dollar General",
+   "transactions": [],
+   "also_posted_by": [],
+   "creator_url": null,
+   "get_back": 0,
+   "get_back_label": "",
+   "net": 13.4,
+   "shelf_total": 31.4,
+   "dedupe_key": "dg-20261226-retailshout-bounty-charmin-energizer-colgate",
+   "rank": 22
+  },
+  {
+   "id": "dg-20261226-retailshout-persil-snuggle-oralb",
+   "title": "Persil + 2 Snuggle + 3 Oral-B toothbrushes (RetailShout Saturday)",
+   "kind": "scenario-needs-padding",
+   "items": [
+    {
+     "qty": 1,
+     "name": "Persil Liquid Laundry Detergent",
+     "price_each": 9.95
+    },
+    {
+     "qty": 1,
+     "name": "Snuggle Liquid Fabric Softener",
+     "price_each": 3.75
+    },
+    {
+     "qty": 1,
+     "name": "Snuggle Liquid Fabric Softener (large)",
+     "price_each": 8.0
+    },
+    {
+     "qty": 3,
+     "name": "Oral-B Toothbrush",
+     "price_each": 3.0
+    }
+   ],
+   "coupons": [
+    {
+     "id": "dg-basket-5off25-sat-20261226",
+     "label": "$5 off $25 Saturday Dec 26 (public basket - DO NOT CLIP if using your account $10 off $40; smallest clipped fires first and hijacks it)",
+     "type": "DG store basket (F-slot)",
+     "clip_before": true,
+     "where": "DG app"
+    },
+    {
+     "id": "dg-3off15-henkel-laundry",
+     "label": "$3 off $15 qualifying Henkel laundry products (all/Snuggle/Purex/Persil)",
+     "type": "DG store coupon (D)",
+     "clip_before": true,
+     "where": "DG app"
+    },
+    {
+     "id": "dg-2off-persil",
+     "label": "$2 off Persil (type unclear in source)",
+     "type": "unknown - verify D vs M in DG app",
+     "clip_before": true,
+     "where": "DG app"
+    },
+    {
+     "id": "dg-125off-snuggle-purex",
+     "label": "$1.25 off Snuggle/Purex (type unclear in source)",
+     "type": "unknown - verify D vs M in DG app",
+     "clip_before": true,
+     "where": "DG app"
+    },
+    {
+     "id": "dg-2off-snuggle-large",
+     "label": "$2 off Snuggle Liquid Fabric Softener (type unclear in source)",
+     "type": "unknown - verify D vs M in DG app",
+     "clip_before": true,
+     "where": "DG app"
+    },
+    {
+     "id": "dg-5off3-oralb-brush",
+     "label": "$5 off 3 Oral-B toothbrushes (type unclear in source)",
+     "type": "unknown - verify D vs M in DG app",
+     "clip_before": true,
+     "where": "DG app"
+    }
+   ],
+   "pay": 12.45,
+   "valid_from": "2026-12-26",
+   "valid_to": "2026-12-26",
+   "verified": false,
+   "credit": "RetailShout",
+   "creator": "RetailShout",
+   "source_url": "https://retailshout.com/top-20-dollar-general-deals-this-week/",
+   "conditions": "NEEDS PADDING $12.30 to $40 after DG store coupon (base $27.70); other types unclear, verified:false. RetailShout text says Saturday 12/26/25 - read as 12/26/26 typo in source. SIDFM: Sales $30.70 -> Instant -$0.00 = $30.70 -> DG store -$3.00 = $27.70 -> F-slot -$5.00 = $22.70 -> Manufacturer -$10.25 assumed = Pay $12.45 + tax (poster math verbatim; sample-checked). Do NOT clip the public $5/$25 or it hijacks your $10/$40 (smallest clipped basket coupon fires first; clipped coupons cannot be unclipped). Paper workaround if sourced: a paper basket coupon handed over BEFORE entering phone/digitals (Freebie Guy FAQ for printed $5/$25; RUNBOOK Charlie Brown note for paper $10/$40 from a weekday receipt) - no paper $10/$40 for Dec 26 was sourced this week.",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "Ibotta FIRST before purchase: checked-none in source - no Ibotta offer stated for this basket"
+    }
+   ],
+   "subs": [
+    {
+     "name": "Henkel laundry group",
+     "note": "Any other qualifying laundry item at a similar price - keep qualifying total at/above the threshold in your app."
+    }
+   ],
+   "store": "Dollar General",
+   "transactions": [],
+   "also_posted_by": [],
+   "creator_url": null,
+   "get_back": 0,
+   "get_back_label": "",
+   "net": 12.45,
+   "shelf_total": 30.7,
+   "dedupe_key": "dg-20261226-retailshout-persil-snuggle-oralb",
+   "rank": 23
+  },
+  {
+   "id": "dg-20261226-retailshout-all-snuggle-goldbond",
+   "title": "2 all Free Clear + Snuggle + Gold Bond Vanilla Dream (RetailShout Saturday)",
+   "kind": "scenario-needs-padding",
+   "items": [
+    {
+     "qty": 2,
+     "name": "all Free Clear Liquid Laundry Detergent",
+     "price_each": 5.0
+    },
+    {
+     "qty": 1,
+     "name": "Snuggle Blue Sparkle Liquid Fabric Softener",
+     "price_each": 8.0
+    },
+    {
+     "qty": 1,
+     "name": "Gold Bond Vanilla Dream Body Lotion",
+     "price_each": 12.0
+    }
+   ],
+   "coupons": [
+    {
+     "id": "dg-basket-5off25-sat-20261226",
+     "label": "$5 off $25 Saturday Dec 26 (public basket - DO NOT CLIP if using your account $10 off $40; smallest clipped fires first and hijacks it)",
+     "type": "DG store basket (F-slot)",
+     "clip_before": true,
+     "where": "DG app"
+    },
+    {
+     "id": "dg-3off15-henkel-laundry",
+     "label": "$3 off $15 qualifying Henkel laundry products (all/Snuggle/Purex/Persil)",
+     "type": "DG store coupon (D)",
+     "clip_before": true,
+     "where": "DG app"
+    },
+    {
+     "id": "dg-7off-goldbond-cream",
+     "label": "$7 off Gold Bond scented body cream (type unclear in this basket; RetailShout calls the Gold Bond $7 a manufacturer coupon in its any-day entry)",
+     "type": "unknown - verify D vs M in DG app",
+     "clip_before": true,
+     "where": "DG app"
+    },
+    {
+     "id": "dg-2off-snuggle-large",
+     "label": "$2 off Snuggle Liquid Fabric Softener (type unclear in source)",
+     "type": "unknown - verify D vs M in DG app",
+     "clip_before": true,
+     "where": "DG app"
+    },
+    {
+     "id": "dg-4off2-all-freeclear",
+     "label": "$4 off 2 all Free Clear (type unclear in source)",
+     "type": "unknown - verify D vs M in DG app",
+     "clip_before": true,
+     "where": "DG app"
+    }
+   ],
+   "pay": 9.0,
+   "valid_from": "2026-12-26",
+   "valid_to": "2026-12-26",
+   "verified": false,
+   "credit": "RetailShout",
+   "creator": "RetailShout",
+   "source_url": "https://retailshout.com/top-20-dollar-general-deals-this-week/",
+   "conditions": "NEEDS PADDING $13.00 to $40 after DG store coupon (base $27.00); other types unclear, verified:false. Lowest poster pay of the itemised Saturday baskets. SIDFM: Sales $30.00 -> Instant -$0.00 = $30.00 -> DG store -$3.00 = $27.00 -> F-slot -$5.00 = $22.00 -> Manufacturer -$13.00 assumed = Pay $9.00 + tax (poster math verbatim; sample-checked). Do NOT clip the public $5/$25 or it hijacks your $10/$40 (smallest clipped basket coupon fires first; clipped coupons cannot be unclipped). Paper workaround if sourced: a paper basket coupon handed over BEFORE entering phone/digitals (Freebie Guy FAQ for printed $5/$25; RUNBOOK Charlie Brown note for paper $10/$40 from a weekday receipt) - no paper $10/$40 for Dec 26 was sourced this week.",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "Ibotta FIRST before purchase: checked-none in source - no Ibotta offer stated for this basket"
+    }
+   ],
+   "subs": [
+    {
+     "name": "Henkel laundry group",
+     "note": "Any other qualifying laundry item at a similar price - keep eligible laundry total at/above $15 (as posted $18.00)."
+    }
+   ],
+   "store": "Dollar General",
+   "transactions": [],
+   "also_posted_by": [],
+   "creator_url": null,
+   "get_back": 0,
+   "get_back_label": "",
+   "net": 9.0,
+   "shelf_total": 30.0,
+   "dedupe_key": "dg-20261226-retailshout-all-snuggle-goldbond",
+   "rank": 24
+  },
+  {
+   "id": "dg-20261226-freebieguy-coke-drpepper-6packs",
+   "title": "3 Coca-Cola 6-packs + 3 Dr Pepper/A&W/Canada Dry 6-packs (The Freebie Guy Scenario #8)",
+   "kind": "scenario-needs-padding",
+   "items": [
+    {
+     "qty": 3,
+     "name": "Coca-Cola Products 6 pk 16.9 oz bottles (3/$13 sale)",
+     "price_each": 4.3333
+    },
+    {
+     "qty": 3,
+     "name": "Dr Pepper, A&W or Canada Dry Products 6 pk 16.9 oz bottles (3/$15 sale)",
+     "price_each": 5.0
+    }
+   ],
+   "coupons": [
+    {
+     "id": "dg-basket-5off25-sat-20261226",
+     "label": "$5 off $25 Saturday Dec 26 (public basket - DO NOT CLIP if using your account $10 off $40; smallest clipped fires first and hijacks it)",
+     "type": "DG store basket (F-slot)",
+     "clip_before": true,
+     "where": "DG app"
+    }
+   ],
+   "pay": 23.0,
+   "valid_from": "2026-12-26",
+   "valid_to": "2026-12-26",
+   "verified": true,
+   "credit": "The Freebie Guy",
+   "creator": "The Freebie Guy",
+   "source_url": "https://thefreebieguy.com/dollar-general-saturday-scenarios-list/",
+   "conditions": "NEEDS PADDING $12.00 to $40 (base $28.00, no DG store/instant coupons in poster). SIDFM: Sales $28.00 (3/$13 + 3/$15) -> Instant -$0.00 = $28.00 -> DG store -$0.00 = $28.00 threshold base -> F-slot -$5.00 = $23.00 -> Manufacturer -$0.00 = Pay $23.00 + tax (poster math verbatim). DERIVED: padding to $40 with no DG-store coupon swaps F-slot to -$10.00. Note soda is poor padding value vs couponed household baskets above. Do NOT clip the public $5/$25 or it hijacks your $10/$40 (smallest clipped basket coupon fires first; clipped coupons cannot be unclipped). Paper workaround if sourced: a paper basket coupon handed over BEFORE entering phone/digitals (Freebie Guy FAQ for printed $5/$25; RUNBOOK Charlie Brown note for paper $10/$40 from a weekday receipt) - no paper $10/$40 for Dec 26 was sourced this week.",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "Ibotta FIRST before purchase: checked-none in source - no Ibotta offer stated for this basket"
+    }
+   ],
+   "subs": [
+    {
+     "name": "Dr Pepper group",
+     "note": "Poster allows Dr Pepper, A&W or Canada Dry 6-packs in the 3/$15 group - keep 3 in group to hold sale price."
+    }
+   ],
+   "store": "Dollar General",
+   "transactions": [],
+   "also_posted_by": [],
+   "creator_url": null,
+   "get_back": 0,
+   "get_back_label": "",
+   "net": 23.0,
+   "shelf_total": 28.0,
+   "dedupe_key": "dg-20261226-freebieguy-coke-drpepper-6packs",
+   "rank": 25
+  },
+  {
+   "id": "dg-20261220-febreze-bathroom-1",
+   "title": "Febreze Bathroom Air Freshener 1 ct - $1.00 after digital (any-day, Dec 20-26)",
+   "kind": "deal",
+   "items": [
+    {
+     "qty": 1,
+     "name": "Febreze Bathroom Air Freshener 1 ct",
+     "price_each": 3.5
+    }
+   ],
+   "coupons": [
+    {
+     "id": "dg-250off-febreze-bathroom",
+     "label": "$2.50 off Febreze Bathroom Air Freshener (type unclear in source)",
+     "type": "unknown - verify D vs M in DG app",
+     "clip_before": true,
+     "where": "DG app"
+    }
+   ],
+   "pay": 1.0,
+   "valid_from": "2026-12-20",
+   "valid_to": "2026-12-26",
+   "verified": false,
+   "credit": "DealMama",
+   "creator": "DealMama",
+   "source_url": "https://dealmama.com/2026/12/dollar-general-best-deals-12-20-12-26/",
+   "conditions": "Any-day digital, valid Dec 20-26 per source (ends Saturday Dec 26, not Dec 31). SIDFM: Sales $3.50 -> Instant -$0.00 -> DG store/Manufacturer -$2.50 (type unclear in source, verified:false - check D vs M label in app before using it as Saturday padding, a D coupon would shrink the $40 threshold base) = Pay $1.00 + tax (poster math verbatim). Also usable as couponed padding toward $40 if type is M.",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "Ibotta FIRST before purchase: checked-none in source - no Ibotta offer stated for this basket"
+    }
+   ],
+   "subs": [],
+   "no_swap_reason": "Item-specific coupon, no promo group in source.",
+   "store": "Dollar General",
+   "transactions": [],
+   "also_posted_by": [],
+   "creator_url": null,
+   "get_back": 0,
+   "get_back_label": "",
+   "net": 1.0,
+   "shelf_total": 3.5,
+   "dedupe_key": "dg-20261220-febreze-bathroom-1",
+   "rank": 26
+  },
+  {
+   "id": "walmart-20261224-oura-sizing-kit",
+   "store": "Walmart",
+   "title": "Oura Ring Sizing Kit FREE after Walmart Cash",
+   "kind": "walmart_cash",
+   "items": [
+    {
+     "qty": 1,
+     "name": "Oura Ring Sizing Kit",
+     "price_each": 10.0
+    }
+   ],
+   "coupons": [
+    {
+     "id": "walmart-oura-10cash",
+     "label": "$10 Walmart Cash, limit 2 (clip before checkout)",
+     "type": "walmart_cash",
+     "clip_before": true,
+     "where": "Walmart app"
+    }
+   ],
+   "pay": 10.0,
+   "get_back": 10.0,
+   "get_back_label": "Walmart Cash $10 (credit for a later purchase)",
+   "net": 0.0,
+   "shelf_total": 10.0,
+   "valid_from": "2026-12-21",
+   "valid_to": "2026-12-27",
+   "verified": false,
+   "credit": "Southern Savers",
+   "source_url": "https://www.southernsavers.com/walmart-ad-deals-12-21-12-27/",
+   "conditions": "Poster math verbatim: $10 - $10 Walmart Cash = FREE. Walmart Cash only; offers vary by account - clip in Walmart app before checkout, check your account. Cash posts for a later purchase, not off this receipt. Source ad window 12/21-12/27; no 12/28-12/31 Walmart Cash source found this sweep.",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "Checked: no Ibotta offer listed in source; if one appears in your account, add it BEFORE purchase"
+    },
+    {
+     "app": "Walmart",
+     "label": "clip $10 Walmart Cash offer BEFORE checkout"
+    }
+   ],
+   "subs": [
+    {
+     "name": "Pedigree Drizzlers Sauce Variety Pack 16 pk",
+     "note": "$11.94 - $5.75 Walmart Cash = $6.19 per Southern Savers"
+    }
+   ],
+   "transactions": [],
+   "creator": "Southern Savers",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "walmart-20261224-oura-sizing-kit",
+   "no_swap_reason": null,
+   "rank": 27
+  },
+  {
+   "id": "kroger-20261224-power-mac-5",
+   "store": "Kroger",
+   "title": "Kraft Power Mac x5 $3.70 after Ibotta (74c each, Mega)",
+   "kind": "coupon_rebate",
+   "items": [
+    {
+     "qty": 5,
+     "name": "Kraft Power Mac macaroni and cheese (Mega price)",
+     "price_each": 1.99
+    }
+   ],
+   "coupons": [],
+   "pay": 9.95,
+   "get_back": 6.25,
+   "get_back_label": "Ibotta $1.25 x5 redemptions",
+   "net": 3.7,
+   "shelf_total": 9.95,
+   "valid_from": "2026-12-16",
+   "valid_to": "2026-12-29",
+   "verified": false,
+   "credit": "DealSeek (OhioValleyCouponer haul, Dec 22)",
+   "source_url": "https://dealseek.com/shopping-guides/walmart-kroger-dollar-general-ibotta-haul-december22",
+   "conditions": "Poster math verbatim: five boxes at $1.99 Mega price totaled $9.95, five boxes meet the 5-item Mega minimum alone, five $1.25 Ibotta rebates returned $6.25, 74c per box. Kroger long Christmas ad 12/16-12/29 (no new 12/23 ad; closed Christmas Day). Ibotta expiry not stated in source - check your account before buying. Kroger digitals aggregator UNVERIFIED where applicable; clip in Kroger app.",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "add $1.25 Kraft Power Mac (x5 redemptions) BEFORE purchase"
+    }
+   ],
+   "subs": [
+    {
+     "name": "Any other Mega Event items",
+     "note": "Mega group: buy 5+ participating items, save $1 each; prices shown after Mega savings - keep 5+ participating items in the basket or the $1.99 price does not apply"
+    }
+   ],
+   "transactions": [],
+   "creator": "DealSeek (OhioValleyCouponer haul, Dec 22)",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "kroger-20261224-power-mac-5",
+   "no_swap_reason": null,
+   "rank": 28,
+   "pick": 3,
+   "pick_reason": "Kroger Kraft Power Mac x5 pay $9.95, net $3.70 after Ibotta (74c each, Mega Event); runs to Dec 29, no Saturday rush. Kroger digital UNVERIFIED - confirm in app."
+  },
+  {
+   "id": "target-20261224-tide-to-go-luxe",
+   "store": "Target",
+   "title": "Tide To Go Luxe Pen FREE after Fetch",
+   "kind": "rebate",
+   "items": [
+    {
+     "qty": 1,
+     "name": "Tide To Go Luxe Stain Remover Pen 0.33 oz",
+     "price_each": 5.99
+    }
+   ],
+   "coupons": [],
+   "pay": 5.99,
+   "get_back": 5.99,
+   "get_back_label": "Fetch Rewards 100% back, limit 1",
+   "net": 0.0,
+   "shelf_total": 5.99,
+   "valid_from": "2026-12-20",
+   "valid_to": "2026-12-26",
+   "verified": false,
+   "credit": "DealMama / Target Dec 20-26 roundup",
+   "source_url": "https://dealmama.com/2026/12/target-best-deals-12-20-12-26-free-tide-to-go-pens-pillsbury-cake-mix-0-94-del-monte-0-95-more/",
+   "conditions": "Poster math verbatim: shelf $5.99, Fetch 100% back (limit 1), final FREE. DealMama shows pay $5.69 with Target Circle Card 5% - not counted here. Target ad Sun 12/20-Sat 12/26, closed Christmas Day. Check the Fetch offer is in your account before buying.",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "Checked: no Ibotta offer listed in source; if one appears in your account, add it BEFORE purchase"
+    },
+    {
+     "app": "Fetch",
+     "label": "check/activate 100% back Tide To Go Luxe offer BEFORE purchase"
+    }
+   ],
+   "subs": [
+    {
+     "name": "Halfday Prebiotic Iced Tea 12 oz",
+     "note": "$2.79 - $2 Fetch (limit 3) = 79c before Circle Card 5% per DealMama"
+    }
+   ],
+   "transactions": [],
+   "creator": "DealMama / Target Dec 20-26 roundup",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "target-20261224-tide-to-go-luxe",
+   "no_swap_reason": null,
+   "rank": 29
+  },
+  {
+   "id": "heb-20261224-fajitas-6-free",
+   "store": "H-E-B",
+   "title": "Buy 2 Mi Tienda Fajitas get 6 items FREE (Dec 25-31 ad)",
+   "kind": "meal_deal",
+   "items": [
+    {
+     "qty": 2,
+     "name": "H-E-B Mi Tienda Fully Cooked Fajitas 16 or 26 oz",
+     "price_each": null
+    }
+   ],
+   "coupons": [
+    {
+     "id": "heb-fajita-meal-deal",
+     "label": "Buy 2 Mi Tienda Fajitas get 6 items free with yellow coupons (jalapenos 7 oz, crema 13 oz, Mixla tortillas 12 ct, TX Brewed Tea 52 oz, Mi Tienda Arroz 8.8 oz pouch, Mini Hass Avocados 6 ct)",
+     "type": "meal_deal",
+     "clip_before": true,
+     "where": "My H-E-B app / yellow coupon in-store or online"
+    }
+   ],
+   "pay": null,
+   "get_back": 0,
+   "get_back_label": "",
+   "net": null,
+   "shelf_total": null,
+   "valid_from": "2026-12-25",
+   "valid_to": "2026-12-31",
+   "verified": false,
+   "credit": "RetailShout H-E-B weekly ad 12/25-12/31",
+   "source_url": "https://retailshout.com/heb-weekly-ad/",
+   "conditions": "Next H-E-B ad Fri 12/25-Thu 12/31 per RetailShout (posted Dec 23); H-E-B closed Christmas Day, so shop Dec 26-31. Ad lists coupon not shelf price, so pay/net null - do not invent a final. Clip all yellow coupons in My H-E-B app before shopping. Sample-verify in app: RetailShout scenario page was stale (12/16-12/22) this sweep, this is its current ad transcription.",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "Checked: no Ibotta offer listed in source; if one appears in your account, add it BEFORE purchase"
+    }
+   ],
+   "subs": [],
+   "transactions": [],
+   "creator": "RetailShout H-E-B weekly ad 12/25-12/31",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "heb-20261224-fajitas-6-free",
+   "no_swap_reason": "Item-specific coupon/offer in source; no eligible swap named in source.",
+   "rank": 30
+  },
+  {
+   "id": "kroger-20261224-kinders-pair",
+   "store": "Kroger",
+   "title": "Kinder's BBQ sauce + marinade $2.23 for the pair after Ibotta (Mega)",
+   "kind": "coupon_rebate",
+   "items": [
+    {
+     "qty": 1,
+     "name": "Kinder's BBQ sauce (Mega price)",
+     "price_each": 2.49
+    },
+    {
+     "qty": 1,
+     "name": "Kinder's marinade (Mega price)",
+     "price_each": 2.49
+    }
+   ],
+   "coupons": [],
+   "pay": 4.98,
+   "get_back": 2.75,
+   "get_back_label": "Ibotta 75c BBQ sauce + $1 marinade + $1 bonus for both",
+   "net": 2.23,
+   "shelf_total": 4.98,
+   "valid_from": "2026-12-16",
+   "valid_to": "2026-12-29",
+   "verified": false,
+   "credit": "DealSeek (OhioValleyCouponer haul, Dec 22)",
+   "source_url": "https://dealseek.com/shopping-guides/walmart-kroger-dollar-general-ibotta-haul-december22",
+   "conditions": "Poster math verbatim: one of each at $2.49 Mega prices totaled $4.98, 75c + $1 Ibotta + $1 Kinder's bonus left $2.23 for the pair. Mega prices need 5+ participating items in the basket - pair alone does not meet it, add 3 more Mega items. Long ad 12/16-12/29, closed Christmas Day. Ibotta expiry not stated - check your account.",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "add Kinder's BBQ sauce 75c and marinade $1 offers BEFORE purchase (bonus for completing both)"
+    }
+   ],
+   "subs": [
+    {
+     "name": "Any other Mega Event items",
+     "note": "fill the 5-item Mega minimum with any participating items at similar prices; keep 5+ in basket"
+    }
+   ],
+   "transactions": [],
+   "creator": "DealSeek (OhioValleyCouponer haul, Dec 22)",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "kroger-20261224-kinders-pair",
+   "no_swap_reason": null,
+   "rank": 31
+  },
+  {
+   "id": "walmart-20261224-bear-fruit-splits",
+   "store": "Walmart",
+   "title": "BEAR Fruit Splits 12 ct $4.48 each wyb 2 after Walmart Cash",
+   "kind": "walmart_cash",
+   "items": [
+    {
+     "qty": 2,
+     "name": "BEAR Fruit Splits Variety Pack 12 ct",
+     "price_each": 8.48
+    }
+   ],
+   "coupons": [
+    {
+     "id": "walmart-bear-8cash2",
+     "label": "$8 Walmart Cash wyb 2, limit 1 (clip before checkout)",
+     "type": "walmart_cash",
+     "clip_before": true,
+     "where": "Walmart app"
+    }
+   ],
+   "pay": 16.96,
+   "get_back": 8.0,
+   "get_back_label": "Walmart Cash $8 wyb 2 (later purchase)",
+   "net": 8.96,
+   "shelf_total": 16.96,
+   "valid_from": "2026-12-21",
+   "valid_to": "2026-12-27",
+   "verified": false,
+   "credit": "Southern Savers",
+   "source_url": "https://www.southernsavers.com/walmart-ad-deals-12-21-12-27/",
+   "conditions": "Poster math verbatim: $8.48 each, $8 Walmart Cash wyb 2, makes it $4.48 each (pair pay $16.96, net $8.96 DERIVED from poster per-item math). Walmart Cash only, account-varying - clip before checkout. Source window 12/21-12/27.",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "Checked: no Ibotta offer listed in source; if one appears in your account, add it BEFORE purchase"
+    },
+    {
+     "app": "Walmart",
+     "label": "clip $8-off-2 Walmart Cash offer BEFORE checkout"
+    }
+   ],
+   "subs": [
+    {
+     "name": "Nutella Peanut Spread 13 oz",
+     "note": "$4.97 - $2 Walmart Cash (limit 5) = $2.97 per Southern Savers"
+    }
+   ],
+   "transactions": [],
+   "creator": "Southern Savers",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "walmart-20261224-bear-fruit-splits",
+   "no_swap_reason": null,
+   "rank": 32
+  },
+  {
+   "id": "target-20261224-gold-bond-burts",
+   "store": "Target",
+   "title": "Gold Bond Cream $4.99 + Burt's Bees Mask $2.59 with Circle coupons",
+   "kind": "circle_coupon",
+   "items": [
+    {
+     "qty": 1,
+     "name": "Gold Bond Smoothing Silk Body Cream 14 oz",
+     "price_each": 11.99
+    },
+    {
+     "qty": 1,
+     "name": "Burt's Bees Face Sheet Mask 1 ct",
+     "price_each": 3.59
+    }
+   ],
+   "coupons": [
+    {
+     "id": "target-goldbond-7",
+     "label": "Target Circle $7 off 1 Gold Bond Smoothing Silk Body Cream 14 oz, thru 12/26",
+     "type": "circle_coupon",
+     "clip_before": true,
+     "where": "Target app / your account"
+    },
+    {
+     "id": "target-burts-1",
+     "label": "Target Circle $1 off 1 Burt's Bees Face Sheet Mask, thru 12/26",
+     "type": "circle_coupon",
+     "clip_before": true,
+     "where": "Target app / your account"
+    }
+   ],
+   "pay": 7.58,
+   "get_back": 0,
+   "get_back_label": "",
+   "net": 7.58,
+   "shelf_total": 15.58,
+   "valid_from": "2026-12-20",
+   "valid_to": "2026-12-26",
+   "verified": false,
+   "credit": "Target Dec 20-26 Circle roundup / DealMama (Burt's Bees)",
+   "source_url": "https://www.youtube.com/watch?v=AAQGUGSbsNM",
+   "conditions": "Poster math verbatim: Gold Bond shelf $11.99 - $7 Circle = $4.99 OOP; Burt's Bees shelf $3.59 - $1 Circle = $2.59 OOP (basket pay $7.58 DERIVED sum). Circle coupons stated verified Dec 23 on target.com, thru Dec 26; account-specific, activate before shopping. Beauty subtotal $15.58 is under the $30 needed for the $5 beauty gift card - not counted. Closed Christmas Day. No Dec 27-Jan 2 Circle preview with prices found this sweep.",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "Checked: no Ibotta offer listed in source; if one appears in your account, add it BEFORE purchase"
+    },
+    {
+     "app": "Target Circle",
+     "label": "activate $7 Gold Bond and $1 Burt's Bees Circle coupons BEFORE purchase"
+    }
+   ],
+   "subs": [
+    {
+     "name": "First Response Pregnancy Test 2 ct",
+     "note": "$7.99 - $5 Target digital = $2.99 per DealMama, same ad week"
+    }
+   ],
+   "transactions": [],
+   "creator": "Target Dec 20-26 Circle roundup / DealMama (Burt's Bees)",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "target-20261224-gold-bond-burts",
+   "no_swap_reason": null,
+   "rank": 33
+  },
+  {
+   "id": "heb-20261224-pg-5off30",
+   "store": "H-E-B",
+   "title": "$5 off $30 P&G household basket (to Jan 12)",
+   "kind": "basket_coupon",
+   "items": [
+    {
+     "qty": 1,
+     "name": "$30 of Bounce, Cascade, Cheer, Dawn, Downy, Dreft, Febreze, Gain, Ivory, Mr. Clean, Tide, Spruce, Swiffer or Zevo (excludes Tide Simply)",
+     "price_each": null
+    }
+   ],
+   "coupons": [
+    {
+     "id": "heb-pg-5off30",
+     "label": "$5 off basket wyb $30 select P&G household items, limit 1 per customer",
+     "type": "basket_coupon",
+     "clip_before": true,
+     "where": "My H-E-B app"
+    }
+   ],
+   "pay": null,
+   "get_back": 0,
+   "get_back_label": "",
+   "net": null,
+   "shelf_total": null,
+   "valid_from": "2026-12-24",
+   "valid_to": "2027-01-12",
+   "verified": true,
+   "credit": "H-E-B coupon gallery (fetched Dec 24)",
+   "source_url": "https://www.heb.com/weekly-ad/coupons",
+   "conditions": "Gallery live Dec 24, expires 1/12/2027, limit 1 per customer. Gallery lists coupon not shelf price, so pay/net null. Note the bigger $10 off $50 P&G basket in the same gallery expires TODAY Dec 24 - use that first if shopping today. Clip in My H-E-B app / heb.com before shopping.",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "Checked: no Ibotta offer listed in source; if one appears in your account, add it BEFORE purchase"
+    }
+   ],
+   "subs": [
+    {
+     "name": "Any listed brand in the $30 group",
+     "note": "swap freely within the named brands - keep basket total at/above $30; dropping below $30 loses the whole $5"
+    }
+   ],
+   "transactions": [],
+   "creator": "H-E-B coupon gallery (fetched Dec 24)",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "heb-20261224-pg-5off30",
+   "no_swap_reason": null,
+   "rank": 34
+  },
+  {
+   "id": "kroger-20261224-snuggle-pair",
+   "store": "Kroger",
+   "title": "Snuggle dryer sheets + fabric softener $5.23 after Ibotta (weekly digitals)",
+   "kind": "coupon_rebate",
+   "items": [
+    {
+     "qty": 1,
+     "name": "Snuggle Blue Sparkle dryer sheets 120 ct (weekly digital price)",
+     "price_each": 3.49
+    },
+    {
+     "qty": 1,
+     "name": "Snuggle liquid fabric softener 39.4 oz (weekly digital price)",
+     "price_each": 3.49
+    }
+   ],
+   "coupons": [
+    {
+     "id": "kroger-snuggle-digital",
+     "label": "Weekly digital brings each Snuggle item to $3.49 (clip in Kroger app; exact digital value not stated in source)",
+     "type": "store_digital",
+     "clip_before": true,
+     "where": "Kroger app"
+    }
+   ],
+   "pay": 6.98,
+   "get_back": 1.75,
+   "get_back_label": "Ibotta $1 dryer sheets + 75c fabric softener",
+   "net": 5.23,
+   "shelf_total": 6.98,
+   "valid_from": "2026-12-16",
+   "valid_to": "2026-12-29",
+   "verified": false,
+   "credit": "DealSeek (OhioValleyCouponer haul, Dec 22)",
+   "source_url": "https://dealseek.com/shopping-guides/walmart-kroger-dollar-general-ibotta-haul-december22",
+   "conditions": "Poster math verbatim: dryer sheets weekly digital $3.49 - $1 Ibotta = $2.49; softener weekly digital $3.49 - 75c Ibotta = $2.74 (basket pay $6.98, net $5.23 DERIVED sums). Shelf price before digital not stated, shelf_total shows digital-price total. Kroger digital = aggregator UNVERIFIED, clip in Kroger app and check your account. Long ad to 12/29.",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "add $1 Snuggle dryer sheets and 75c Snuggle fabric softener offers BEFORE purchase"
+    }
+   ],
+   "subs": [],
+   "transactions": [],
+   "creator": "DealSeek (OhioValleyCouponer haul, Dec 22)",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "kroger-20261224-snuggle-pair",
+   "no_swap_reason": "Item-specific coupon/offer in source; no eligible swap named in source.",
+   "rank": 35
+  },
+  {
+   "id": "walmart-20261224-old-spice-3",
+   "store": "Walmart",
+   "title": "Old Spice 3.25 oz $1.97 each wyb 3 after Walmart Cash",
+   "kind": "walmart_cash",
+   "items": [
+    {
+     "qty": 3,
+     "name": "Old Spice Products 3.25 oz",
+     "price_each": 3.97
+    }
+   ],
+   "coupons": [
+    {
+     "id": "walmart-oldspice-6cash3",
+     "label": "$6 Walmart Cash wyb 3, limit 1 (clip before checkout)",
+     "type": "walmart_cash",
+     "clip_before": true,
+     "where": "Walmart app"
+    }
+   ],
+   "pay": 11.91,
+   "get_back": 6.0,
+   "get_back_label": "Walmart Cash $6 wyb 3 (later purchase)",
+   "net": 5.91,
+   "shelf_total": 11.91,
+   "valid_from": "2026-12-21",
+   "valid_to": "2026-12-27",
+   "verified": false,
+   "credit": "Southern Savers",
+   "source_url": "https://www.southernsavers.com/walmart-ad-deals-12-21-12-27/",
+   "conditions": "Poster math verbatim: $3.97 each, $6 Walmart Cash wyb 3, makes it $1.97 each (pay $11.91, net $5.91 DERIVED). Walmart Cash only, account-varying. Source window 12/21-12/27; identical items - buy 3 of the qualifying 3.25 oz product.",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "Checked: no Ibotta offer listed in source; if one appears in your account, add it BEFORE purchase"
+    },
+    {
+     "app": "Walmart",
+     "label": "clip $6-off-3 Walmart Cash offer BEFORE checkout"
+    }
+   ],
+   "subs": [
+    {
+     "name": "Secret Products 2.6 oz",
+     "note": "$6.97 each, $6 Walmart Cash wyb 3 per Southern Savers (poster per-item line has a qty typo - verify in app)"
+    }
+   ],
+   "transactions": [],
+   "creator": "Southern Savers",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "walmart-20261224-old-spice-3",
+   "no_swap_reason": null,
+   "rank": 36
+  },
+  {
+   "id": "heb-20261224-easy-melt-sausage",
+   "store": "H-E-B",
+   "title": "Buy Easy Melt Cheese Loaf get FREE Premium Breakfast Sausage",
+   "kind": "combo_loco",
+   "items": [
+    {
+     "qty": 1,
+     "name": "H-E-B Easy Melt Cheese Loaf 32 oz",
+     "price_each": null
+    },
+    {
+     "qty": 1,
+     "name": "H-E-B Premium Breakfast Sausage 16 oz (FREE)",
+     "price_each": null
+    }
+   ],
+   "coupons": [
+    {
+     "id": "heb-easymelt-combo",
+     "label": "Buy Easy Melt Cheese Loaf 32 oz get FREE Premium Breakfast Sausage 16 oz",
+     "type": "combo_loco",
+     "clip_before": true,
+     "where": "My H-E-B app"
+    }
+   ],
+   "pay": null,
+   "get_back": 0,
+   "get_back_label": "",
+   "net": null,
+   "shelf_total": null,
+   "valid_from": "2026-12-24",
+   "valid_to": "2027-01-05",
+   "verified": true,
+   "credit": "H-E-B coupon gallery (fetched Dec 24) / RetailShout ad 12/25-12/31",
+   "source_url": "https://www.heb.com/weekly-ad/coupons",
+   "conditions": "Combo Loco, gallery expires 1/5/2027, unlimited use; also in RetailShout 12/25-12/31 ad transcription (sample-verify passed). Gallery lists coupon not shelf price, so pay/net null. Clip in My H-E-B app before shopping.",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "Checked: no Ibotta offer listed in source; if one appears in your account, add it BEFORE purchase"
+    }
+   ],
+   "subs": [
+    {
+     "name": "H-E-B Breakfast Breads 20 oz",
+     "note": "get FREE 1 lb Organic Bananas (max discount $1.78), expires 12/31/2026 in gallery"
+    }
+   ],
+   "transactions": [],
+   "creator": "H-E-B coupon gallery (fetched Dec 24) / RetailShout ad 12/25-12/31",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "heb-20261224-easy-melt-sausage",
+   "no_swap_reason": null,
+   "rank": 37
+  },
+  {
+   "id": "kroger-20261224-ritz",
+   "store": "Kroger",
+   "title": "Nabisco Ritz Crackers $1.99 after digital + Ibotta",
+   "kind": "coupon_rebate",
+   "items": [
+    {
+     "qty": 1,
+     "name": "Nabisco Ritz Crackers or Snack Crackers 3-13.7 oz",
+     "price_each": 3.79
+    }
+   ],
+   "coupons": [
+    {
+     "id": "kroger-ritz-digital",
+     "label": "Weekly digital to $2.49, limit 5 per transaction (digital value DERIVED $1.30 from $3.79 shelf)",
+     "type": "store_digital",
+     "clip_before": true,
+     "where": "Kroger app"
+    }
+   ],
+   "pay": 2.49,
+   "get_back": 0.5,
+   "get_back_label": "Ibotta 50c Nabisco Cookies or Crackers, limit 5",
+   "net": 1.99,
+   "shelf_total": 3.79,
+   "valid_from": "2026-12-16",
+   "valid_to": "2026-12-29",
+   "verified": false,
+   "credit": "Southern Savers / iHeartKroger",
+   "source_url": "https://www.southernsavers.com/kroger-weekly-ad-12-16-12-29/",
+   "conditions": "Poster math: Ritz $2.49 with eCoupon (limit 5) - 50c Ibotta = $1.99 (net DERIVED; Southern Savers lists both legs). Shelf $3.79 per iHeartKroger. Kroger digital aggregator UNVERIFIED - clip in Kroger app, check your account. Long ad 12/16-12/29.",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "add 50c Nabisco Cookies or Crackers offer BEFORE purchase"
+    }
+   ],
+   "subs": [
+    {
+     "name": "Old Spice Body Wash or Deodorant",
+     "note": "$7.99 - $2 Kroger app coupon = $5.99, exp 12/29 per Krazy Coupon Lady; Head & Shoulders $14.99 - $5 = $9.99 same source"
+    }
+   ],
+   "transactions": [],
+   "creator": "Southern Savers / iHeartKroger",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "kroger-20261224-ritz",
+   "no_swap_reason": null,
+   "rank": 38
+  },
+  {
+   "id": "target-20261224-food-bev-10off50",
+   "store": "Target",
+   "title": "Circle: $10 off $50 Food & Beverage - ends Dec 26",
+   "kind": "circle_coupon",
+   "items": [
+    {
+     "qty": 1,
+     "name": "$50 Food & Beverage purchase",
+     "price_each": null
+    }
+   ],
+   "coupons": [
+    {
+     "id": "target-circle-10off50food",
+     "label": "$10 off $50 Food & Beverage Purchase, ends 12/26",
+     "type": "circle_coupon",
+     "clip_before": true,
+     "where": "Target app / your account"
+    }
+   ],
+   "pay": null,
+   "get_back": 0,
+   "get_back_label": "",
+   "net": null,
+   "shelf_total": null,
+   "valid_from": "2026-12-20",
+   "valid_to": "2026-12-26",
+   "verified": false,
+   "credit": "Hip2Save (Circle bonus roundup)",
+   "source_url": "https://hip2save.com/deals/target-circle-bonus-offer/",
+   "conditions": "Account-specific Circle bonus, ends 12/26 - your offers may vary, activate before shopping; exclusions apply (gift cards, alcohol, prepaid, pharmacy etc). No shelf basket in source, pay/net null. Closed Christmas Day, so Dec 24 or Dec 26 only. Same roundup: 20% off Fresh Organic Produce ends 12/26, earn $25-$40 Circle Rewards on repeat spends ends 12/26.",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "Checked: no Ibotta offer listed in source; if one appears in your account, add it BEFORE purchase"
+    },
+    {
+     "app": "Target Circle",
+     "label": "activate $10 off $50 Food & Beverage BEFORE purchase"
+    }
+   ],
+   "subs": [
+    {
+     "name": "Any Food & Beverage items",
+     "note": "keep qualifying total at/above $50; dropping below $50 loses the whole $10"
+    }
+   ],
+   "transactions": [],
+   "creator": "Hip2Save (Circle bonus roundup)",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "target-20261224-food-bev-10off50",
+   "no_swap_reason": null,
+   "rank": 39
+  },
+  {
+   "id": "walmart-20261224-gold-bond",
+   "store": "Walmart",
+   "title": "Gold Bond Body Cream 14 oz $4.97 after Walmart Cash",
+   "kind": "walmart_cash",
+   "items": [
+    {
+     "qty": 1,
+     "name": "Gold Bond Body Creams 14 oz",
+     "price_each": 11.97
+    }
+   ],
+   "coupons": [
+    {
+     "id": "walmart-goldbond-7cash",
+     "label": "$7 Walmart Cash, limit 1 (clip before checkout)",
+     "type": "walmart_cash",
+     "clip_before": true,
+     "where": "Walmart app"
+    }
+   ],
+   "pay": 11.97,
+   "get_back": 7.0,
+   "get_back_label": "Walmart Cash $7 (later purchase)",
+   "net": 4.97,
+   "shelf_total": 11.97,
+   "valid_from": "2026-12-21",
+   "valid_to": "2026-12-27",
+   "verified": false,
+   "credit": "Southern Savers",
+   "source_url": "https://www.southernsavers.com/walmart-ad-deals-12-21-12-27/",
+   "conditions": "Poster math verbatim: $11.97 - $7 Walmart Cash = $4.97. Poster also lists a $1 printable making $3.97 - NOT counted (Walmart Cash only this sweep). Account-varying, clip before checkout. Source window 12/21-12/27. Compare Target Gold Bond $4.99 OOP with Circle coupon thru 12/26.",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "Checked: no Ibotta offer listed in source; if one appears in your account, add it BEFORE purchase"
+    },
+    {
+     "app": "Walmart",
+     "label": "clip $7 Walmart Cash offer BEFORE checkout"
+    }
+   ],
+   "subs": [],
+   "transactions": [],
+   "creator": "Southern Savers",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "walmart-20261224-gold-bond",
+   "no_swap_reason": "Item-specific coupon/offer in source; no eligible swap named in source.",
+   "rank": 40
+  },
+  {
+   "id": "heb-20261224-topo-chico-cheezit",
+   "store": "H-E-B",
+   "title": "Buy Topo Chico get FREE Cheez-It (save up to $3.85, Dec 25-31 ad)",
+   "kind": "combo_loco",
+   "items": [
+    {
+     "qty": 1,
+     "name": "Topo Chico Coleccion or Sabores Sparkling Water 8 pk 12 oz cans",
+     "price_each": null
+    },
+    {
+     "qty": 1,
+     "name": "Cheez-It Crackers or Snack Mix 9-12.4 oz (FREE)",
+     "price_each": null
+    }
+   ],
+   "coupons": [
+    {
+     "id": "heb-topo-combo",
+     "label": "Buy Topo Chico 8 pk get FREE Cheez-It 9-12.4 oz with yellow coupon, save up to $3.85",
+     "type": "combo_loco",
+     "clip_before": true,
+     "where": "My H-E-B app / yellow coupon in-store or online"
+    }
+   ],
+   "pay": null,
+   "get_back": 0,
+   "get_back_label": "",
+   "net": null,
+   "shelf_total": null,
+   "valid_from": "2026-12-25",
+   "valid_to": "2026-12-31",
+   "verified": false,
+   "credit": "RetailShout H-E-B weekly ad 12/25-12/31",
+   "source_url": "https://retailshout.com/heb-weekly-ad/",
+   "conditions": "Next ad 12/25-12/31 per RetailShout; closed Christmas Day, shop Dec 26-31. Ad lists coupon/save-up-to not shelf price, so pay/net null. Clip yellow coupon in My H-E-B app before shopping; verify in app (RetailShout scenario page stale this sweep).",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "Checked: no Ibotta offer listed in source; if one appears in your account, add it BEFORE purchase"
+    }
+   ],
+   "subs": [
+    {
+     "name": "Buy 2 H-E-B Blackeye Peas 15.5 oz cans",
+     "note": "get FREE Hill Country Fare Cornbread Mix 6 oz, same 12/25-12/31 ad"
+    }
+   ],
+   "transactions": [],
+   "creator": "RetailShout H-E-B weekly ad 12/25-12/31",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "heb-20261224-topo-chico-cheezit",
+   "no_swap_reason": null,
+   "rank": 41
+  },
+  {
+   "id": "target-20261224-google-play-gc",
+   "store": "Target",
+   "title": "$5 Target Gift Card wyb $50 Google Play gift cards",
+   "kind": "gift_card",
+   "items": [
+    {
+     "qty": 1,
+     "name": "$50 Google Play Gift Cards",
+     "price_each": 50.0
+    }
+   ],
+   "coupons": [
+    {
+     "id": "target-googleplay-gc5",
+     "label": "$5 Target Gift Card wyb $50+ Google Play Gift Cards, thru 12/26",
+     "type": "gift_card",
+     "clip_before": true,
+     "where": "Target app / weekly ad"
+    }
+   ],
+   "pay": 50.0,
+   "get_back": 5.0,
+   "get_back_label": "Target Gift Card $5",
+   "net": 45.0,
+   "shelf_total": 50.0,
+   "valid_from": "2026-12-20",
+   "valid_to": "2026-12-26",
+   "verified": false,
+   "credit": "Southern Savers / DealMama",
+   "source_url": "https://www.southernsavers.com/target-weekly-ad-12-20-12-26/",
+   "conditions": "Poster math verbatim: buy $50 Google Play, get FREE $5 Target Gift Card, $45 net for $50 credit. Ad Sun 12/20-Sat 12/26, closed Christmas Day. Same ad: $5 gift card wyb $30 Beauty & Personal Care, $20 gift card wyb $100 diapers/wipes (both thru 12/26 per roundups).",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "Checked: no Ibotta offer listed in source; if one appears in your account, add it BEFORE purchase"
+    },
+    {
+     "app": "Target Circle",
+     "label": "check gift card offer in your account BEFORE purchase"
+    }
+   ],
+   "subs": [
+    {
+     "name": "Beauty & Personal Care basket",
+     "note": "$5 Target Gift Card wyb $30 select Beauty & Personal Care, same ad thru 12/26"
+    }
+   ],
+   "transactions": [],
+   "creator": "Southern Savers / DealMama",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "target-20261224-google-play-gc",
+   "no_swap_reason": null,
+   "rank": 42
+  },
+  {
+   "id": "kroger-20261224-mamabear-all",
+   "store": "Kroger",
+   "title": "all laundry detergent / Mighty Pacs - $6.49 after coupon + Ibotta (Mama Bear)",
+   "kind": "deal",
+   "items": [
+    {
+     "qty": 1,
+     "name": "all free clear laundry detergent or Mighty Pacs 32/39 ct",
+     "price_each": 8.99
+    }
+   ],
+   "coupons": [
+    {
+     "id": "kroger-all-persil-899",
+     "label": "$8.99 all or Persil weekly digital deal (exp. Dec 29)",
+     "type": "digital store",
+     "clip_before": true,
+     "where": "Kroger app / Savings"
+    }
+   ],
+   "pay": 8.99,
+   "get_back": 2.5,
+   "get_back_label": "Ibotta $2.50 back",
+   "net": 6.49,
+   "conditions": "Ends Tue Dec 29. Poster math verbatim (Mama Bear graphic): reg $12.49, sale $8.99 with coupon, pay $8.99, Ibotta $2.50, net $6.49. Activate the Ibotta offer BEFORE purchase. UNVERIFIED creator transcription - confirm in Kroger app.",
+   "verified": false,
+   "credit": "Mama Bear Budget Shopping",
+   "source_url": "https://www.facebook.com/photo/?fbid=122152296159207308",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "$2.50 back all free clear Mighty Pacs 32/39 ct or liquid - add BEFORE purchase"
+    }
+   ],
+   "subs": [],
+   "transactions": [],
+   "valid_from": "2026-12-24",
+   "valid_to": "2026-12-29",
+   "creator": "Mama Bear Budget Shopping",
+   "creator_url": null,
+   "shelf_total": 8.99,
+   "rank": null,
+   "also_posted_by": [],
+   "dedupe_key": "kroger-20261224-mamabear-all"
+  },
+  {
+   "id": "kroger-20261224-mamabear-persil",
+   "store": "Kroger",
+   "title": "Persil Ultra Pacs 42 ct - $5.99 after coupon + Ibotta (Mama Bear)",
+   "kind": "deal",
+   "items": [
+    {
+     "qty": 1,
+     "name": "Persil Ultra Pacs 42 ct",
+     "price_each": 8.99
+    }
+   ],
+   "coupons": [
+    {
+     "id": "kroger-all-persil-899",
+     "label": "$8.99 all or Persil weekly digital deal (exp. Dec 29)",
+     "type": "digital store",
+     "clip_before": true,
+     "where": "Kroger app / Savings"
+    }
+   ],
+   "pay": 8.99,
+   "get_back": 3.0,
+   "get_back_label": "Ibotta $3.00 back",
+   "net": 5.99,
+   "conditions": "Ends Tue Dec 29. Poster math verbatim (Mama Bear graphic): reg $13.59, sale $8.99 with coupon, pay $8.99, Ibotta $3.00, net $5.99. Activate the Ibotta offer BEFORE purchase. UNVERIFIED creator transcription - confirm in Kroger app.",
+   "verified": false,
+   "credit": "Mama Bear Budget Shopping",
+   "source_url": "https://www.facebook.com/photo/?fbid=122152296279207308",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "$3.00 back Persil Ultra Pacs - add BEFORE purchase"
+    }
+   ],
+   "subs": [],
+   "transactions": [],
+   "valid_from": "2026-12-24",
+   "valid_to": "2026-12-29",
+   "creator": "Mama Bear Budget Shopping",
+   "creator_url": null,
+   "shelf_total": 8.99,
+   "rank": null,
+   "also_posted_by": [],
+   "dedupe_key": "kroger-20261224-mamabear-persil"
+  },
+  {
+   "id": "dg-20261224-redbull-3for3",
+   "store": "Dollar General",
+   "title": "Thu Dec 24 ONLY: Red Bull 8.4 oz 3 for $3, no coupon needed (Tsbayless / Mama Bear)",
+   "kind": "deal",
+   "items": [
+    {
+     "qty": 3,
+     "name": "Red Bull energy drink 8.4 oz",
+     "price_each": 1.0
+    }
+   ],
+   "coupons": [],
+   "pay": 3.0,
+   "get_back": 0,
+   "get_back_label": "none",
+   "net": 3.0,
+   "conditions": "Thursday Dec 24 ONLY, 24 Days of Savings. Creator graphics (Tsbayless, Mama Bear): Red Bull 8.4 oz assorted, 3 for $3, no coupon needed, reg $2.75-$2.80 each. Also Thu Dec 24 only: Frigidaire mini personal fridge cooler $10 (retail $25). DG hours Christmas Eve vary - check before going.",
+   "verified": true,
+   "credit": "Tsbayless (Nisha Bayless); Mama Bear Budget Shopping",
+   "source_url": "https://www.facebook.com/photo/?fbid=31022837447316621",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "checked - no Ibotta/Fetch offer in the creator graphic; if one appears in your account, add it BEFORE purchase"
+    }
+   ],
+   "subs": [],
+   "transactions": [],
+   "valid_from": "2026-12-24",
+   "valid_to": "2026-12-24",
+   "creator": "Tsbayless (Nisha Bayless); Mama Bear Budget Shopping",
+   "creator_url": null,
+   "shelf_total": 3.0,
+   "rank": null,
+   "also_posted_by": [],
+   "dedupe_key": "dg-20261224-redbull-3for3"
+  },
+  {
+   "id": "wal-20261224-txfrugal-free-8x10",
+   "store": "Walgreens",
+   "title": "Free 8x10 photo with code DECPRINT (Txfrugalfinds)",
+   "kind": "deal",
+   "items": [
+    {
+     "qty": 1,
+     "name": "Walgreens 8x10 photo print",
+     "price_each": 0
+    }
+   ],
+   "coupons": [
+    {
+     "id": "wal-photo-decprint",
+     "label": "Code DECPRINT at Walgreens Photo checkout",
+     "type": "store",
+     "clip_before": false,
+     "where": "Walgreens Photo (app/site)"
+    }
+   ],
+   "pay": 0,
+   "get_back": 0,
+   "get_back_label": "none",
+   "net": 0,
+   "conditions": "Creator post (Txfrugalfinds): free 8x10 photo, use code DECPRINT. Expiry not stated in graphic - UNVERIFIED expiry, try the code before ordering; pickup taxes/fees may apply.",
+   "verified": false,
+   "credit": "Txfrugalfinds",
+   "source_url": "https://www.facebook.com/photo/?fbid=1535891735307309",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "checked - no Ibotta/Fetch offer in the creator graphic; if one appears in your account, add it BEFORE purchase"
+    }
+   ],
+   "subs": [],
+   "transactions": [],
+   "valid_from": "2026-12-24",
+   "valid_to": "2026-12-31",
+   "creator": "Txfrugalfinds",
+   "creator_url": null,
+   "shelf_total": 0,
+   "rank": null,
+   "also_posted_by": [],
+   "dedupe_key": "wal-20261224-txfrugal-free-8x10"
+  }
+ ]
+}
