@@ -6,7 +6,7 @@ household essentials, clothing, furniture, and clearance finds — with prices t
 time, deals verified from source images and videos, and a single place to decide
 *what to buy, where, and whether this week is even the right week to buy it.*
 
-Last updated: 2026-11-07
+Last updated: 2026-12-27
 
 ## How this roadmap works
 
@@ -71,21 +71,36 @@ the ones couponers have already identified and priced out.*
 - [x] Stock-up thresholds per essential (e.g. paper towel per-sheet, detergent per-load) so "cheap" is computed, not vibes (live 2026-11-07: a threshold is set only from a real sourced deal price — Colgate $0.50, Lysol wipes $0.70, Axe $0.99, Glade $1.27 at launch; the rest show 'baseline building' until a deal proves a price; per-unit bases are declared per category and start with the first sized capture)
 - [x] Clearance endcaps and seasonal resets tracked per store (live 2026-11-07: Clearance & seasonal resets card on the Essentials view — Dollar General penny list + seasonal markdowns refreshed weekly; other stores carry a sourced note or an explicit 'not checked', never a silent blank)
 
-## Track D — Clothing & apparel clearance (future)
+## Track D — Clothing & apparel clearance (in development — pilot, 2026-12-27)
+
+Pilot scaffolding landed 2026-12-27: `data/track-d-apparel.json` (schema + pilot
+sources, no deals captured yet) and the pilot protocol in `docs/tracks-d-e-f.md`.
+No prices are published for this track until a capture round files them verified
+or labelled, per the principles above.
 
 - [ ] Pilot: one source first — Target clearance + one off-price chain (TJ Maxx/Marshalls/Ross) near Stafford/Sugar Land
 - [ ] Clearance cadence map: when each store marks down (day-of-week patterns, seasonal transitions), % off typical ranges
 - [ ] Size/section-scoped tracking (men's, women's, kids) — headline markdowns only, no attempt at full catalogue coverage
 - [ ] Graduate after 2 clean pilot rounds: add Walmart clearance and department-store sale events (Kohl's, JCPenney)
 
-## Track E — Furniture & home goods (future)
+## Track E — Furniture & home goods (in development — pilot, 2026-12-27)
+
+Pilot scaffolding landed 2026-12-27: `data/track-e-furniture.json` (schema +
+pilot sources, no deals captured yet) and the pilot protocol in
+`docs/tracks-d-e-f.md`. No prices are published for this track until a capture
+round files them verified or labelled, per the principles above.
 
 - [ ] Pilot sources: IKEA Houston, Ashley/HomeGoods, Target/Walmart furniture sales, Costco/BJ's/Sam's rotations
 - [ ] Big-ticket price tracking: watchlist of named items (sofa class, mattresses, dining sets) with price history, so a "sale" can be judged against the real baseline
 - [ ] Floor-model / open-box / outlet deals as a labelled sub-stream (condition always stated)
 - [ ] Delivery and assembly costs included in comparisons — sticker price alone is not the deal
 
-## Track F — Bodegas, warehouses & clearance outlets (future)
+## Track F — Bodegas, warehouses & clearance outlets (in development — pilot, 2026-12-27)
+
+Pilot scaffolding landed 2026-12-27: `data/track-f-clearance.json` (schema +
+pilot sources, no deals captured yet) and the pilot protocol in
+`docs/tracks-d-e-f.md`. No prices are published for this track until a capture
+round files them verified or labelled, per the principles above.
 
 - [ ] Map and pilot the local clearance ecosystem: bodegas and discount grocers around Stafford/Houston, warehouse sales, liquidation and bin stores, salvage/closeout outlets
 - [ ] In-store-only pricing protocol (photo captures on a visit list; no flyer assumed)

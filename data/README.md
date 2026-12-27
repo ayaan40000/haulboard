@@ -18,6 +18,9 @@ The data behind the board, published with it every week. All files are plain tex
 | `family-events.json` | Family event Interested picks written by `family.html` (Contents API, one commit per save); schema documented in the file |
 | `e1001.json` | E1001 display feed: TickTick task titles/dates + Google Calendar event titles/dates only (no descriptions/locations/attendees), refreshed ~every 15 min by `.github/workflows/e1001-sync.yml` running `tools/update_e1001.py`; schema + setup in `docs/E1001-SYNC.md` |
 | `family-sync-state.json` | Dedupe state for family-page → TickTick sync (ids already created as tasks) |
+| `track-d-apparel.json` | Track D pilot (clothing & apparel clearance, in development since 2026-12-27): schema, pilot sources, graduation gate, empty `deals[]` until first capture round — see `docs/tracks-d-e-f.md` |
+| `track-e-furniture.json` | Track E pilot (furniture & home goods, in development since 2026-12-27): schema incl. condition and delivery/assembly costs, pilot sources, watchlist classes, empty `deals[]` until first capture round |
+| `track-f-clearance.json` | Track F pilot (bodegas, warehouses & clearance outlets, in development since 2026-12-27): schema incl. mandatory condition grade and food expiry, pilot sources, outlet map (empty until mapped), empty `deals[]` until first capture round |
 | `coupons-latest.json` | Pointer (`{file, as_of}`) to newest dated coupons-deals file; display-v5 fallback discovery — update each Friday run |
 
 ## Why there is no `prices.db` file here
