@@ -4,34 +4,51 @@
 Run from the repo root after the weekly data refresh, before the bulk push:
     python3 display/generate_display.py
 
-Reads the newest data/coupons-deals-*.json, data/events-*.json,
-data/prices.json and data/inventory.json, and writes static 800x480
-monochrome HTML screens into display/. Screens are baked at publish time;
-a small script on each page hides rows whose deal has expired since the
-board was built, so the wall never shows a dead price as live.
+Reads the newest DATED data/coupons-deals-YYYY-MM-DD.json and
+data/events-YYYY-MM-DD.json (the *-latest.json pointer stubs carry no
+rows and must never win — audit round 3: the weekend screen was empty
+because events-latest.json sorted last), data/prices.json and
+data/inventory.json, and writes static 800x480 monochrome HTML screens
+into display/. Screens are baked at publish time; a small script on each
+page hides rows whose deal has expired since the board was built, so the
+wall never shows a dead price as live.
+
+Corrupt/missing input is FATAL (exit 1, nothing written): silently
+rendering empty screens over good ones is worse than a stale wall.
+Usage: python3 display/generate_display.py [--out DIR]
 """
 import glob
 import html
 import json
 import os
 import re
+import sys
+import tempfile
 from datetime import date, timedelta
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "display")
+_DATED = re.compile(r"-(\d{4}-\d{2}-\d{2})\.json$")
 
 
 def latest(pattern):
-    files = sorted(glob.glob(os.path.join(ROOT, pattern)))
-    return files[-1] if files else None
+    """Newest dated file matching pattern, or None. *-latest.json excluded."""
+    dated = []
+    for p in glob.glob(os.path.join(ROOT, pattern)):
+        m = _DATED.search(os.path.basename(p))
+        if m:
+            dated.append((m.group(1), p))
+    return sorted(dated)[-1][1] if dated else None
 
 
-def load(path, default):
-    try:
-        with open(path) as f:
-            return json.load(f)
-    except Exception:
+def load(path, default=None, required=False):
+    if path is None or not os.path.exists(path):
+        if required:
+            raise FileNotFoundError("required display input missing: %s"
+                                    % path)
         return default
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)  # corrupt JSON raises: fatal, see docstring
 
 
 def esc(s):
@@ -39,9 +56,12 @@ def esc(s):
 
 
 def money(v):
-    if v is None:
+    if v is None or isinstance(v, bool):
         return "—"
-    v = float(v)
+    try:
+        v = float(v)
+    except (TypeError, ValueError):
+        return "—"
     if v < 0:
         return "-$%.2f" % abs(v)
     return "$%.2f" % v
@@ -201,6 +221,8 @@ def screen_meat(prices, board_date, stamp):
                 continue
             if p.get("valid_to") not in (None, "None") and p["valid_to"] < board_date.isoformat():
                 continue
+            if p.get("valid_from") not in (None, "None") and p["valid_from"] > board_date.isoformat():
+                continue  # next week's ad is not this week's price
             try:
                 ppu = float(p["price_per_unit"])
             except (TypeError, ValueError):
@@ -260,7 +282,10 @@ def screen_budget(inventory, deals, prices, board_date, stamp):
     spent = {"food": 0.0, "household": 0.0}
     for s in inventory.get("spend", []):
         if str(s.get("date", "")).startswith(month) and s.get("kind") in spent:
-            spent[s["kind"]] += float(s.get("total") or 0)
+            try:
+                spent[s["kind"]] += float(s.get("total") or 0)
+            except (TypeError, ValueError):
+                continue
     bars = ""
     for label, kind, cap in [("FOOD", "food", 250), ("HOUSEHOLD", "household", 100)]:
         used = spent[kind]
@@ -270,7 +295,14 @@ def screen_budget(inventory, deals, prices, board_date, stamp):
 <span style="font-size:24px;font-weight:bold">{label}</span>
 <span style="font-size:22px;color:#555">{money(used)} of {money(cap)} · <b style="color:#000">{money(cap - used)} left</b></span></div>
 <div style="border:3px solid #000;height:30px;margin-top:4px"><div style="background:#000;height:100%;width:{pct}%"></div></div></div>"""
-    wishlist = load(os.path.join(ROOT, "..", "wishlist.json"), ["okra pickles", "hummus"])
+    try:
+        wishlist = load(os.path.join(ROOT, "..", "wishlist.json"),
+                        ["okra pickles", "hummus"])
+    except (OSError, ValueError):
+        wishlist = ["okra pickles", "hummus"]  # optional workspace file
+    if not isinstance(wishlist, list):
+        wishlist = []
+    wishlist = [str(w) for w in wishlist]
     hits = []
     for w in wishlist:
         for d in deals:
@@ -377,15 +409,47 @@ def screen_index(stamp):
     return page("DISPLAY SCREENS", "E1001 · 800×480", rows, stamp)
 
 
-def main():
-    deals_file = latest("data/coupons-deals-*.json")
-    deals_data = load(deals_file, {"week": date.today().isoformat(), "deals": []})
-    deals = deals_data.get("deals", [])
-    week = deals_data.get("week") or date.today().isoformat()
-    board_date = date.fromisoformat(week)
-    events = load(latest("data/events-*.json"), {"events": []}).get("events", [])
-    prices = load(os.path.join(ROOT, "data/prices.json"), {})
-    inventory = load(os.path.join(ROOT, "data/inventory.json"), {})
+def main(argv=None):
+    argv = list(sys.argv[1:] if argv is None else argv)
+    out_dir = OUT
+    if "--out" in argv:
+        i = argv.index("--out")
+        if i + 1 >= len(argv):
+            print("FAIL: --out needs a directory", file=sys.stderr)
+            return 2
+        out_dir = argv[i + 1]
+        del argv[i:i + 2]
+    if argv:
+        print("FAIL: usage: generate_display.py [--out DIR]",
+              file=sys.stderr)
+        return 2
+    try:
+        deals_data = load(latest("data/coupons-deals-*.json"),
+                          required=True)
+        events_data = load(latest("data/events-*.json"), required=True)
+        prices = load(os.path.join(ROOT, "data/prices.json"),
+                      required=True)
+        inventory = load(os.path.join(ROOT, "data/inventory.json"), {})
+    except (OSError, ValueError) as e:
+        print("FAIL: display input unreadable, screens untouched: %s" % e,
+              file=sys.stderr)
+        return 1
+    if not isinstance(deals_data, dict) or \
+            not isinstance(deals_data.get("deals"), list) or \
+            not isinstance(events_data, dict) or \
+            not isinstance(events_data.get("events"), list):
+        print("FAIL: deals/events input has unexpected shape, screens "
+              "untouched", file=sys.stderr)
+        return 1
+    deals = [d for d in deals_data["deals"] if isinstance(d, dict)]
+    events = [e for e in events_data["events"] if isinstance(e, dict)]
+    week = deals_data.get("week")
+    try:
+        board_date = date.fromisoformat(week)
+    except (TypeError, ValueError):
+        print("FAIL: coupons-deals week %r is not a date, screens "
+              "untouched" % (week,), file=sys.stderr)
+        return 1
     stamp = "Board " + week + " · new one Friday"
 
     scenarios = [d for d in deals if str(d.get("kind", "")).startswith("scenario")]
@@ -411,12 +475,25 @@ def main():
         "rotator.html": screen_rotator(stamp),
         "index.html": screen_index(stamp),
     }
-    os.makedirs(OUT, exist_ok=True)
+    # All pages rendered in memory above; write each atomically so a crash
+    # cannot leave a truncated screen on the wall.
+    os.makedirs(out_dir, exist_ok=True)
     for name, content in pages.items():
-        with open(os.path.join(OUT, name), "w") as f:
-            f.write(content)
+        fd, tmp = tempfile.mkstemp(dir=out_dir, prefix=".tmp-",
+                                   suffix=".html")
+        try:
+            with os.fdopen(fd, "w", encoding="utf-8") as f:
+                f.write(content)
+            os.replace(tmp, os.path.join(out_dir, name))
+        except BaseException:
+            try:
+                os.unlink(tmp)
+            except OSError:
+                pass
+            raise
         print("wrote display/" + name, len(content), "bytes")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

@@ -81,9 +81,9 @@ The site is a progressive web app: open the live link in your phone browser and 
 | `family.html` | Family page — shared grocery list, event Interested toggles and calendar; writes `data/family-list.json` / `data/family-events.json` via the GitHub Contents API with a per-phone fine-grained PAT kept in `localStorage` (no token in code, QR, or repo); read-only without one |
 | `manifest.webmanifest` | Web app manifest (name, colors, icons) for Add to Home Screen |
 | `icon.svg` | App icon (the "Tag H" mark; also shown in the page header) |
-| `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`, `icon-maskable-512.png` | PNG home-screen icons (iPhone needs a PNG touch icon) |
+| `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`, `icon-maskable-512.png` | PNG home-screen icons (iPhone needs a PNG touch icon), regenerated from `icon.svg` by the workspace `make_icons.py` whenever the mark changes — `sw.js` precaches them, so they must exist in the repo or the service worker never installs |
 | `docs/brand/` | Logo masters and usage notes |
-| `sw.js` | Service worker — offline copy of the current board, network-first refresh |
+| `sw.js` | Service worker (cache `haulboard-v28`) — offline copy of the current board, network-first refresh; every precached file must exist in the repo |
 | `.nojekyll` | Tells GitHub Pages to serve the files as-is (no Jekyll processing) |
 | `README.md` | This file |
 | `ROADMAP.md` | Planned development, in phases with acceptance criteria |

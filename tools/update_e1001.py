@@ -294,6 +294,7 @@ def plan_family_sync(family_list, family_events, synced_ids, project_id):
     to_create: [(entry_id, kind, ticktick_body)]; mark_synced: ids to record
     without creating (arrived already done). Pure function, no I/O."""
     to_create, mark_synced = [], []
+    planned_ids = set()  # same id twice in one file must create one task
     counts = {"skipped_synced": 0, "skipped_done": 0, "skipped_invalid": 0}
     sources = (("grocery", family_list, "items", grocery_task),
                ("event", family_events, "picks", event_task))
@@ -311,9 +312,10 @@ def plan_family_sync(family_list, family_events, synced_ids, project_id):
                       file=sys.stderr)
                 continue
             entry_id = str(entry["id"])
-            if entry_id in synced_ids:
+            if entry_id in synced_ids or entry_id in planned_ids:
                 counts["skipped_synced"] += 1
                 continue
+            planned_ids.add(entry_id)
             if kind == "grocery" and truthy(entry.get("done")):
                 counts["skipped_done"] += 1
                 mark_synced.append(entry_id)
@@ -365,8 +367,12 @@ class TickTickAPI:
             if not pid:
                 continue
             data = self.call("GET", f"/project/{pid}/data")
-            if isinstance(data, dict) and isinstance(data.get("tasks"), list):
-                tasks.extend(data["tasks"])
+            if not (isinstance(data, dict)
+                    and isinstance(data.get("tasks"), list)):
+                raise RuntimeError(
+                    "TickTick API project-data: unexpected shape "
+                    "(refusing to publish a partial task list)")
+            tasks.extend(data["tasks"])
         return tasks
 
     def create_task(self, body):
@@ -586,7 +592,7 @@ def expand_rrule(start, rule, window_end):
                          for t in rule["BYDAY"].split(",")
                          if t.strip().upper()[-2:] in _WEEKDAYS}
             step = 0
-            while True:
+            while step <= 20000:  # cap: empty BYDAY must not hang forever
                 occ = start + timedelta(days=step * interval)
                 if byday is None or occ.weekday() in byday:
                     yield occ
@@ -604,7 +610,7 @@ def expand_rrule(start, rule, window_end):
             week0 = start.date() - timedelta(
                 days=(start.weekday() - wkst) % 7)
             week = 0
-            while True:
+            while week <= 2000:
                 base = week0 + timedelta(weeks=week * interval)
                 for wd in sorted(days, key=lambda d: (d - wkst) % 7):
                     d = base + timedelta(days=(wd - wkst) % 7)
@@ -614,7 +620,7 @@ def expand_rrule(start, rule, window_end):
                 week += 1
         elif freq == "MONTHLY":
             offset = 0
-            while True:
+            while offset <= 1200:  # cap: impossible BYMONTHDAY must not hang
                 total = (start.year * 12 + start.month - 1
                          + offset * interval)
                 year, month = total // 12, total % 12 + 1
@@ -638,7 +644,7 @@ def expand_rrule(start, rule, window_end):
                 if parsed:
                     months = sorted(set(parsed))
             offset = 0
-            while True:
+            while offset <= 200:
                 year = start.year + offset * interval
                 for month in months:
                     for d in _month_days(year, month, rule, start.day):
@@ -672,11 +678,6 @@ def expand_rrule(start, rule, window_end):
 def parse_ics_events(text, today):
     """Expand VEVENTs into the window; titles/dates only, never
     description/location/attendees."""
-    window_start = datetime.combine(today - timedelta(days=EVENT_PAST_DAYS),
-                                    time.min, tzinfo=CT)
-    window_end = datetime.combine(
-        today + timedelta(days=EVENT_FUTURE_DAYS + 1), time.min, tzinfo=CT)
-
     raw_events = []
     current = None
     for line in unfold_ics(text):
@@ -688,37 +689,56 @@ def parse_ics_events(text, today):
                 raw_events.append(current)
             current = None
         elif current is not None:
-            if name == "SUMMARY":
-                current["title"] = unescape_ics_text(value)
-            elif name == "UID":
-                current["uid"] = value
-            elif name == "STATUS":
-                current["status"] = value.upper()
-            elif name == "DTSTART":
-                current["start"], current["all_day"] = \
-                    parse_ics_datetime(params, value)
-            elif name == "DTEND":
-                current["end"], _ = parse_ics_datetime(params, value)
-            elif name == "DURATION":
-                current["duration"] = parse_ics_duration(value)
-            elif name == "RRULE":
-                current["rrule"] = parse_rrule(value)
-            elif name == "EXDATE":
-                for piece in value.split(","):
-                    if piece.strip():
-                        dt, _ = parse_ics_datetime(params, piece)
-                        current["exdates"].add(dt)
-            elif name == "RECURRENCE-ID":
-                current["recurrence_id"], _ = parse_ics_datetime(params, value)
-            # DESCRIPTION / LOCATION / ATTENDEE etc. deliberately ignored.
+            try:
+                _ics_field(current, name, params, value)
+            except ValueError as e:
+                # One bad event (e.g. malformed DTSTART) drops that event
+                # only; failing the whole fetch would freeze e1001.json.
+                print(f"calendar: skipping malformed event: {e}",
+                      file=sys.stderr)
+                current["bad"] = True
+    return _finish_ics_events(raw_events, today)
 
+
+def _ics_field(current, name, params, value):
+    if name == "SUMMARY":
+        current["title"] = unescape_ics_text(value)
+    elif name == "UID":
+        current["uid"] = value
+    elif name == "STATUS":
+        current["status"] = value.upper()
+    elif name == "DTSTART":
+        current["start"], current["all_day"] = \
+            parse_ics_datetime(params, value)
+    elif name == "DTEND":
+        current["end"], _ = parse_ics_datetime(params, value)
+    elif name == "DURATION":
+        current["duration"] = parse_ics_duration(value)
+    elif name == "RRULE":
+        current["rrule"] = parse_rrule(value)
+    elif name == "EXDATE":
+        for piece in value.split(","):
+            if piece.strip():
+                dt, _ = parse_ics_datetime(params, piece)
+                current["exdates"].add(dt)
+    elif name == "RECURRENCE-ID":
+        current["recurrence_id"], _ = parse_ics_datetime(params, value)
+    # DESCRIPTION / LOCATION / ATTENDEE etc. deliberately ignored.
+
+
+def _finish_ics_events(raw_events, today):
+    window_start = datetime.combine(today - timedelta(days=EVENT_PAST_DAYS),
+                                    time.min, tzinfo=CT)
+    window_end = datetime.combine(
+        today + timedelta(days=EVENT_FUTURE_DAYS + 1), time.min, tzinfo=CT)
     # RECURRENCE-ID overrides replace that instance of the master series.
     overridden = {(e.get("uid"), e["recurrence_id"])
-                  for e in raw_events if "recurrence_id" in e}
+                  for e in raw_events
+                  if "recurrence_id" in e and not e.get("bad")}
 
     events = []
     for e in raw_events:
-        if e.get("status") == "CANCELLED" or "start" not in e:
+        if e.get("bad") or e.get("status") == "CANCELLED" or "start" not in e:
             continue
         title = e.get("title") or "(untitled)"
         start = e["start"]
