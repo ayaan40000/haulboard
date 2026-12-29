@@ -1,8 +1,8 @@
-// HaulBoard service worker — shell v26
+// HaulBoard service worker — shell v27
 // Network-first for the page (a fresh board always wins when online),
 // cache-first for the icon and manifest. Bump CACHE when the shell or the
 // page structure changes (rule stated once in docs/DEVELOPMENT.md).
-const CACHE = 'haulboard-v26';
+const CACHE = 'haulboard-v27';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon.svg', './apple-touch-icon.png'];
 
 self.addEventListener('install', (event) => {

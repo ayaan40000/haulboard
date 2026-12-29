@@ -38,5 +38,5 @@ Expired prices are kept — they are the history the price-trend features (Roadm
 ## Rules
 
 - Every price traces to a source: a store's own flyer post/ad, or a labelled UNVERIFIED secondary source
-- No personal data is stored in these files — no names, no home address, no phone numbers; locations are store addresses and "Stafford, TX 77477". Exceptions (owner-approved 2026-12-20): `family-list.json` / `family-events.json` carry first names only ("Nayab" / "Ayaan") as added-by / picked-by; `e1001.json` carries task/event titles and dates only for the E1001 display — world-readable, so sensitive detail belongs in descriptions, which the pipeline never reads
+- No personal data is stored in these files — no names, no home address, no phone numbers; locations are store addresses and "Stafford, TX 77477". Exceptions (owner-approved 2026-12-20): `family-list.json` / `family-events.json` carry the two family members' first names only as added-by / picked-by; `e1001.json` carries task/event titles and dates only for the E1001 display — world-readable, so sensitive detail belongs in descriptions, which the pipeline never reads
 - Updated on the Friday run, in the same commit as the refreshed board whenever data changed
