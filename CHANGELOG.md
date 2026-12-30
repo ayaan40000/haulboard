@@ -2,6 +2,9 @@
 
 All notable deployments of the public HaulBoard page. Weekly content refreshes (new prices and deals) happen every Friday and are summarised in the commit message; this log tracks structural and feature changes.
 
+## 2026-12-30 — E1001 data refresh (manual seed)
+- `data/e1001.json` regenerated locally via `tools/update_e1001.py --seed-local` (TickTick + Google Calendar, titles/dates only): generatedAt 2026-12-30 16:17 CT, 55 tasks, 26 events. Previous seed was Dec 20; the Actions workflow still needs its repo secrets (`TICKTICK_TOKEN`, `GCAL_ICAL_URL`) for automatic 15-minute refresh.
+
 ## 2026-12-29 (round 3) — Remaining-scripts audit: recorder/compare/tables hardening, PWA icons, display + E1001 fixes (local, pending Friday publish)
 - Inventory: 96 Python + 16 shell scripts classified in workspace `SCRIPTS.md` (live pipeline vs retired/historical vs sweep one-offs). Retired/dated scripts (`coupon_expiry.py`, `rebuild_coupons*`, `rebuild_tracks*`, dated `build-board-*`, `build-v4`/`merge-v4`/`build-tracks-bc`, redesign/splice one-offs) now refuse to run against the current board unless `HAULBOARD_ALLOW_HISTORICAL=1`.
 - `record.py`: whole batch validated before any write (bad basis/date/price/qty/verified or a basis conflicting with the DB fails with nothing appended/inserted — previously a mid-batch crash diverged captures.jsonl from prices.db); exact duplicates skipped so re-running a file is idempotent; `captured_on` defaults to America/Chicago.
