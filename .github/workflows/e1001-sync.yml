@@ -1,0 +1,82 @@
+name: E1001 sync
+
+# Keeps data/e1001.json (TickTick tasks + Google Calendar events for the
+# reTerminal E1001 display) fresh and syncs family-page grocery items /
+# event picks into TickTick, one-way. See docs/E1001-SYNC.md.
+#
+# Required repo secrets (Settings -> Secrets and variables -> Actions):
+#   TICKTICK_TOKEN   TickTick Open API access token
+#   GCAL_ICAL_URL    Google Calendar secret iCal address
+# Optional repo variable:
+#   TICKTICK_PROJECT_ID  project for family-sync tasks (script has a default)
+#
+# Secret handling: both secrets are bearer credentials (the iCal URL
+# included). They are passed via env only; the sync script must never
+# print them, embed them in error messages, or write them to the data
+# files -- Actions log masking is a backstop, not a guarantee (it does
+# not catch transformed/partial values).
+# Supply chain: action tags (@v4/@v5) are mutable; pin to full commit
+# SHAs if this repo's threat model ever warrants it.
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+# Never let two runs race on the state file / data commit. A queued run
+# waits for the current one instead of cancelling it mid-create.
+concurrency:
+  group: e1001-sync
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Update e1001.json and sync family items to TickTick
+        env:
+          TICKTICK_TOKEN: ${{ secrets.TICKTICK_TOKEN }}
+          GCAL_ICAL_URL: ${{ secrets.GCAL_ICAL_URL }}
+          TICKTICK_PROJECT_ID: ${{ vars.TICKTICK_PROJECT_ID }}
+        run: python3 tools/update_e1001.py
+
+      # always(): if the sync step partially failed after creating
+      # TickTick tasks, the state file recording those creates must
+      # still be committed, or the next run re-creates them as
+      # duplicates. (The sync script must write both files atomically
+      # -- tmp + rename -- so a crash never leaves a truncated file
+      # for this step to commit. The job still reports the failure.)
+      - name: Commit changed data files only
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Add only files that exist: a missing state file (nothing
+          # synced yet) must not fail the commit of the other file.
+          for f in data/e1001.json data/family-sync-state.json; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
+          if git diff --cached --quiet; then
+            echo "No changes to data/e1001.json or data/family-sync-state.json; nothing to commit."
+            exit 0
+          fi
+          git commit -m "E1001 sync: update tasks/calendar data"
+          # A human push during the run makes this push non-fast-forward;
+          # rebase once onto the new tip and retry. On conflict, fail
+          # loudly -- the next scheduled run regenerates from scratch.
+          if ! git push; then
+            git pull --rebase origin "${{ github.ref_name }}"
+            git push
+          fi
