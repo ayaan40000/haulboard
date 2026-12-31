@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T04:33:19.253103-06:00",
+ "generatedAt": "2026-12-31T12:16:00.305443-06:00",
  "tasks": [
   {
    "title": "FedEx parcel pickup: Silverbrooke Box L 110 (by Dec 28)",
@@ -23,59 +23,6 @@
    ]
   },
   {
-   "title": "Back exercise regimen (BackForge)",
-   "due": "2026-12-30",
-   "dueTime": null,
-   "priority": 3,
-   "tags": [
-    "sampson",
-    "health"
-   ]
-  },
-  {
-   "title": "Parents' B1/B2 visa slot watch (Mumbai priority)",
-   "due": "2026-12-30",
-   "dueTime": null,
-   "priority": 3,
-   "tags": [
-    "system",
-    "sampson",
-    "family"
-   ]
-  },
-  {
-   "title": "Daily weigh-in 9 AM (habit, until TickTick habit set)",
-   "due": "2026-12-30",
-   "dueTime": "09:00",
-   "priority": 1,
-   "tags": [
-    "system",
-    "sampson",
-    "health"
-   ]
-  },
-  {
-   "title": "Houston home watch / HomeBase (Wed publish)",
-   "due": "2026-12-30",
-   "dueTime": "09:37",
-   "priority": 1,
-   "tags": [
-    "system",
-    "sampson"
-   ]
-  },
-  {
-   "title": "$1,000 stock challenge: daily 2:40 PM decision",
-   "due": "2026-12-30",
-   "dueTime": "14:40",
-   "priority": 3,
-   "tags": [
-    "system",
-    "money",
-    "sampson"
-   ]
-  },
-  {
    "title": "ICICI Forex excess >$2,000 deadline",
    "due": "2026-12-31",
    "dueTime": null,
@@ -87,13 +34,14 @@
    ]
   },
   {
-   "title": "Kobo Forma battery delivery + repair",
+   "title": "Back exercise regimen (BackForge)",
    "due": "2026-12-31",
    "dueTime": null,
    "priority": 3,
    "tags": [
+    "system",
     "sampson",
-    "deadline"
+    "health"
    ]
   },
   {
@@ -108,6 +56,18 @@
    ]
   },
   {
+   "title": "Parents' B1/B2 visa slot watch (Mumbai priority)",
+   "due": "2026-12-31",
+   "dueTime": null,
+   "priority": 3,
+   "tags": [
+    "system",
+    "sampson",
+    "family",
+    "waiting-on-ayaan"
+   ]
+  },
+  {
    "title": "Outlook email/sales system (duplicate tracker of v1.0)",
    "due": "2026-12-31",
    "dueTime": null,
@@ -118,13 +78,14 @@
    ]
   },
   {
-   "title": "TickTick maintenance + daily sync + E1001 dashboard",
+   "title": "Daily weigh-in 9 AM (habit, until TickTick habit set)",
    "due": "2026-12-31",
-   "dueTime": "08:00",
-   "priority": 3,
+   "dueTime": "09:00",
+   "priority": 1,
    "tags": [
     "system",
-    "sampson"
+    "sampson",
+    "health"
    ]
   },
   {
@@ -138,6 +99,17 @@
    ]
   },
   {
+   "title": "$1,000 stock challenge: daily 2:40 PM decision",
+   "due": "2026-12-31",
+   "dueTime": "14:40",
+   "priority": 3,
+   "tags": [
+    "system",
+    "money",
+    "sampson"
+   ]
+  },
+  {
    "title": "Muse plan ~$10/month watch",
    "due": "2027-01-01",
    "dueTime": null,
@@ -145,6 +117,16 @@
    "tags": [
     "system",
     "money",
+    "sampson"
+   ]
+  },
+  {
+   "title": "TickTick maintenance + daily sync + E1001 dashboard",
+   "due": "2027-01-01",
+   "dueTime": "08:00",
+   "priority": 3,
+   "tags": [
+    "system",
     "sampson"
    ]
   },
@@ -215,6 +197,16 @@
    ]
   },
   {
+   "title": "Houston home watch / HomeBase (Wed publish)",
+   "due": "2027-01-06",
+   "dueTime": "09:37",
+   "priority": 1,
+   "tags": [
+    "system",
+    "sampson"
+   ]
+  },
+  {
    "title": "Samples reply harvest: all 25 follow-ups (Jan 7)",
    "due": "2027-01-07",
    "dueTime": null,
@@ -241,6 +233,18 @@
    "priority": 3,
    "tags": [
     "system",
+    "sampson",
+    "deadline",
+    "waiting-on-ayaan"
+   ]
+  },
+  {
+   "title": "Mobile plan switch before Mint renewal (Jan 14)",
+   "due": "2027-01-14",
+   "dueTime": null,
+   "priority": 3,
+   "tags": [
+    "money",
     "sampson",
     "deadline",
     "waiting-on-ayaan"
@@ -299,6 +303,17 @@
    ]
   },
   {
+   "title": "GA Power: executed subcontract/W9/COI/void check + PO update",
+   "due": null,
+   "dueTime": null,
+   "priority": 5,
+   "tags": [
+    "sampson",
+    "work",
+    "waiting-on-ayaan"
+   ]
+  },
+  {
    "title": "Nayab early pregnancy check: outcome/appointment pending",
    "due": null,
    "dueTime": null,
@@ -319,6 +334,16 @@
     "money",
     "sampson",
     "waiting-on-ayaan"
+   ]
+  },
+  {
+   "title": "Asheville GMF change orders: PGT CO 66/72/75 ($3,960)",
+   "due": null,
+   "dueTime": null,
+   "priority": 3,
+   "tags": [
+    "sampson",
+    "work"
    ]
   },
   {
@@ -344,11 +369,12 @@
    ]
   },
   {
-   "title": "E1001 v5 live: workflow/secrets, phone tokens, mounting, battery check",
+   "title": "E1001 v5: per-device token paste, mounting, battery baseline",
    "due": null,
    "dueTime": null,
    "priority": 3,
    "tags": [
+    "system",
     "sampson",
     "waiting-on-ayaan"
    ]
@@ -372,6 +398,16 @@
    "tags": [
     "sampson",
     "health",
+    "waiting-on-ayaan"
+   ]
+  },
+  {
+   "title": "Kobo Forma battery: solder new cell + boot test",
+   "due": null,
+   "dueTime": null,
+   "priority": 3,
+   "tags": [
+    "sampson",
     "waiting-on-ayaan"
    ]
   },
