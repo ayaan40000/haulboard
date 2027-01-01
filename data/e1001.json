@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T17:50:34.037112-06:00",
+ "generatedAt": "2027-01-01T00:04:55.948102-06:00",
  "tasks": [
   {
    "title": "FedEx parcel pickup: Silverbrooke Box L 110 (by Dec 28)",
@@ -248,6 +248,16 @@
     "sampson",
     "deadline",
     "waiting-on-ayaan"
+   ]
+  },
+  {
+   "title": "Pay Chase Freedom down before statement close (reported balance $10-$300)",
+   "due": "2027-01-15",
+   "dueTime": "10:00",
+   "priority": 5,
+   "tags": [
+    "credit",
+    "finance"
    ]
   },
   {
