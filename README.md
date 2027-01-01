@@ -39,7 +39,7 @@ Every Friday (~9:37 AM CT) an automated run:
 
 ## Builder (local tooling, not published)
 
-`build_board.py` + `boardkit.py` (in the owner's grocery-deals workspace) rebuild this page between its paired markers. All weekly narrative — lede, headline, Top Picks, store index/blocks/footers, wishlist, budget, free food, events window, sweep paths — lives in `weekly-YYYY-MM-DD.json`; Friday edits that JSON only. It is schema-validated before any write, and a non-halal Top Pick is flagged `OWNER CALL` (kept, never silently removed). Coupon expanders carry `aria-controls` wiring and cross-year validity ranges print both years; `validate.py` enforces ids/aria targets and a parseable `data-valid-to` on every coupon card.
+`build_board.py` + `boardkit.py` (in the owner's grocery-deals workspace) rebuild this page between its paired markers. All weekly narrative — lede, headline, Top Picks, store index/blocks/footers, wishlist, budget, free food, events window, sweep paths — lives in `weekly-YYYY-MM-DD.json`; Friday edits that JSON only. It is schema-validated before any write, and no pork or other non-halal meat may be a Top Pick / featured deal on this halal board (owner ruling Jan 1, 2027); plain ad-data rows in store blocks may remain, clearly not featured. Coupon expanders carry `aria-controls` wiring and cross-year validity ranges print both years; `validate.py` enforces ids/aria targets and a parseable `data-valid-to` on every coupon card.
 
 ## E-paper display screens
 
