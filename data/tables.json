@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-25",
+ "as_of": "2027-01-01",
  "stores": [
   "Al Aqsa Bangla Bazaar",
   "Al Madina Supermarket",
@@ -9,6 +9,7 @@
   "H-E-B",
   "Hala Market",
   "ICNA Relief Halal Food Pantry",
+  "India House Houston",
   "Kroger",
   "Meat Grinder Market",
   "Papa Mart",
@@ -80,32 +81,47 @@
     "n": 2
    },
    {
-    "item": "Kroger cheese",
-    "basis": "each",
+    "item": "Greek yogurt",
+    "basis": "pack",
     "stores": {
-     "Kroger": {
-      "ppu": 1.49,
-      "pack": "Ad Dec 16-29; 6-8 oz digital coupon; UNVERIFIED transcription",
+     "Aldi": {
+      "ppu": 2.99,
+      "pack": "32 oz; $/tub; Aggregator; valid as listed: 2026-12-30 to 2027-01-05",
       "bulk": []
      }
     },
-    "best": 1.49,
-    "worst": 1.49,
+    "best": 2.99,
+    "worst": 2.99,
     "save": 0.0,
     "n": 1
    },
    {
-    "item": "butter cookies, Good Day family pack",
-    "basis": "each",
+    "item": "Kroger eggs",
+    "basis": "pack",
     "stores": {
-     "Big Basket": {
-      "ppu": 4.99,
-      "pack": "family pack; Christmas Sale Dec 18-28",
+     "Kroger": {
+      "ppu": 2.29,
+      "pack": "18 ct; $/pack with digital; Aggregator; clip in app; valid as listed: 2026-12-30 to 2027-01-05",
       "bulk": []
      }
     },
-    "best": 4.99,
-    "worst": 4.99,
+    "best": 2.29,
+    "worst": 2.29,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "Sargento shredded cheese",
+    "basis": "pack",
+    "stores": {
+     "Kroger": {
+      "ppu": 1.99,
+      "pack": "5-8 oz; $/pack; From friday-prep; limit 5 stated there; valid as listed: 2026-12-30 to 2027-01-01 (3-day)",
+      "bulk": []
+     }
+    },
+    "best": 1.99,
+    "worst": 1.99,
     "save": 0.0,
     "n": 1
    },
@@ -140,32 +156,17 @@
     "n": 1
    },
    {
-    "item": "butter, Amul 500 g",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 6.99,
-      "pack": "500 g; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 6.99,
-    "worst": 6.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "butter, Kroger, 16 oz",
     "basis": "each",
     "stores": {
      "Kroger": {
-      "ppu": 1.99,
-      "pack": "Ad Dec 16-29; 16 oz with digital coupon, limit 5. UNVERIFIED transcription.",
+      "ppu": 3.29,
+      "pack": "Regular price per apretty Dec 9-15 roundup",
       "bulk": []
      }
     },
-    "best": 1.99,
-    "worst": 1.99,
+    "best": 3.29,
+    "worst": 3.29,
     "save": 0.0,
     "n": 1
    },
@@ -230,21 +231,6 @@
     "n": 1
    },
    {
-    "item": "cheese, Amul 1 kg",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 12.99,
-      "pack": "1 kg; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 12.99,
-    "worst": 12.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "cheese, mozzarella 200 g",
     "basis": "each",
     "stores": {
@@ -275,32 +261,17 @@
     "n": 1
    },
    {
-    "item": "cream cheese, Philadelphia, 8 oz",
+    "item": "croissants, butter, large, 4 ct",
     "basis": "each",
     "stores": {
      "Kroger": {
-      "ppu": 1.99,
-      "pack": "Ad Dec 16-29; 8 oz with digital coupon, limit 5. UNVERIFIED transcription.",
+      "ppu": 5.0,
+      "pack": "Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card;  UNVERIFIED transcription, Houston edition unconfirmed",
       "bulk": []
      }
     },
-    "best": 1.99,
-    "worst": 1.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "dairy cream, Olper's 200 ml",
-    "basis": "each",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 1.49,
-      "pack": "200 ml; Christmas Grocery Specials Dec 21-27",
-      "bulk": []
-     }
-    },
-    "best": 1.49,
-    "worst": 1.49,
+    "best": 5.0,
+    "worst": 5.0,
     "save": 0.0,
     "n": 1
    },
@@ -316,6 +287,21 @@
     },
     "best": 11.99,
     "worst": 11.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "desi yogurt 2 lb",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 2.79,
+      "pack": "Post seen Jan 1, no end date stated",
+      "bulk": []
+     }
+    },
+    "best": 2.79,
+    "worst": 2.79,
     "save": 0.0,
     "n": 1
    },
@@ -361,6 +347,21 @@
     },
     "best": 2.76,
     "worst": 2.76,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "eggs, large Grade A, 18 ct",
+    "basis": "each",
+    "stores": {
+     "Kroger": {
+      "ppu": 2.29,
+      "pack": "Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card; while supplies last; UNVERIFIED transcription, Houston edition unconfirmed",
+      "bulk": []
+     }
+    },
+    "best": 2.29,
+    "worst": 2.29,
     "save": 0.0,
     "n": 1
    },
@@ -500,21 +501,6 @@
     "n": 1
    },
    {
-    "item": "gujia sweets, Laxmi 350 g",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 4.99,
-      "pack": "350 g; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 4.99,
-    "worst": 4.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "gulab jamun bucket 200 pc",
     "basis": "each",
     "stores": {
@@ -541,66 +527,6 @@
     },
     "best": 5.99,
     "worst": 5.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "hot and sweet sauce, Maggi 1 kg",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 4.99,
-      "pack": "1 kg; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 4.99,
-    "worst": 4.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "ice cream",
-    "basis": "each",
-    "stores": {
-     "Kroger": {
-      "ppu": 1.99,
-      "pack": "Ad Dec 16-29; 48 oz digital coupon; UNVERIFIED transcription",
-      "bulk": []
-     }
-    },
-    "best": 1.99,
-    "worst": 1.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "ice cream, Breyers, 48 oz",
-    "basis": "each",
-    "stores": {
-     "Kroger": {
-      "ppu": 3.49,
-      "pack": "Ad Dec 16-29; with card; UNVERIFIED transcription",
-      "bulk": []
-     }
-    },
-    "best": 3.49,
-    "worst": 3.49,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "ice cream, Creamy Creations, 1/2 gallon",
-    "basis": "each",
-    "stores": {
-     "H-E-B": {
-      "ppu": 4.98,
-      "pack": "Ad Dec 25-31 (closed Dec 25); yellow coupon; UNVERIFIED transcription",
-      "bulk": []
-     }
-    },
-    "best": 4.98,
-    "worst": 4.98,
     "save": 0.0,
     "n": 1
    },
@@ -695,36 +621,6 @@
     "n": 1
    },
    {
-    "item": "instant coffee, Bru 200 g",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 5.99,
-      "pack": "200 g; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 5.99,
-    "worst": 5.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "malabar paratha, Daily Delight 2 lb",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 4.49,
-      "pack": "2 lb; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 4.49,
-    "worst": 4.49,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "milk, 1 gal",
     "basis": "each",
     "stores": {
@@ -781,21 +677,6 @@
     },
     "best": 1.29,
     "worst": 1.29,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "milk, Amul 1 gallon",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 5.99,
-      "pack": "1 gallon; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 5.99,
-    "worst": 5.99,
     "save": 0.0,
     "n": 1
    },
@@ -965,21 +846,6 @@
     "n": 1
    },
    {
-    "item": "paratha, United King family plain",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 7.99,
-      "pack": "family pack; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 7.99,
-    "worst": 7.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "samosa, Punjabi, Taza 25 pc",
     "basis": "each",
     "stores": {
@@ -991,21 +857,6 @@
     },
     "best": 17.99,
     "worst": 17.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "sliced cheese, 8 oz",
-    "basis": "each",
-    "stores": {
-     "H-E-B": {
-      "ppu": 2.5,
-      "pack": "Ad Dec 25-31 (closed Dec 25); 2 for $5 yellow coupon; UNVERIFIED transcription",
-      "bulk": []
-     }
-    },
-    "best": 2.5,
-    "worst": 2.5,
     "save": 0.0,
     "n": 1
    },
@@ -1036,36 +887,6 @@
     },
     "best": 0.99,
     "worst": 0.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "sour cream, 16 oz",
-    "basis": "each",
-    "stores": {
-     "Aldi": {
-      "ppu": 1.75,
-      "pack": "Ad Dec 23-29 (closed Dec 25);  UNVERIFIED transcription",
-      "bulk": []
-     }
-    },
-    "best": 1.75,
-    "worst": 1.75,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "sweets, Rehmat-e-Shereen Shahi Mix 1 lb",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 5.99,
-      "pack": "1 lb; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 5.99,
-    "worst": 5.99,
     "save": 0.0,
     "n": 1
    },
@@ -1250,96 +1071,6 @@
     "n": 1
    },
    {
-    "item": "tandoori naan, Ashoka family pack 16 pc",
-    "basis": "each",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 4.99,
-      "pack": "16 pieces; Christmas Grocery Specials Dec 21-27",
-      "bulk": []
-     }
-    },
-    "best": 4.99,
-    "worst": 4.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "tea bags, Tapal Danedar 120 bags",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 3.99,
-      "pack": "120 bags; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 3.99,
-    "worst": 3.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "tea rusks, KCB crunchy",
-    "basis": "each",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 1.99,
-      "pack": "Christmas Grocery Specials Dec 21-27",
-      "bulk": []
-     }
-    },
-    "best": 1.99,
-    "worst": 1.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "tea, Malka Danedar 300 round bags",
-    "basis": "each",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 6.99,
-      "pack": "300 round tea bags; Christmas Grocery Specials Dec 21-27",
-      "bulk": []
-     }
-    },
-    "best": 6.99,
-    "worst": 6.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "tea, Red Label 900 g",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 8.99,
-      "pack": "900 g; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 8.99,
-    "worst": 8.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "tea, Tapal Danedar 900 g",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 8.99,
-      "pack": "900 g; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 8.99,
-    "worst": 8.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "toast cheese, Y\u00f6rsan 400g",
     "basis": "each",
     "stores": {
@@ -1370,21 +1101,6 @@
     "n": 1
    },
    {
-    "item": "yogurt drink, Karoun plain 1 gallon",
-    "basis": "each",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 6.99,
-      "pack": "1 gallon; Christmas Grocery Specials Dec 21-27",
-      "bulk": []
-     }
-    },
-    "best": 6.99,
-    "worst": 6.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "yogurt, 32 oz",
     "basis": "each",
     "stores": {
@@ -1411,21 +1127,6 @@
     },
     "best": 8.59,
     "worst": 8.59,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "yogurt, Swad 2 lb",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 2.5,
-      "pack": "2 lb, 2 for $5; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 2.5,
-    "worst": 2.5,
     "save": 0.0,
     "n": 1
    },
@@ -1537,21 +1238,6 @@
     "n": 1
    },
    {
-    "item": "moong dal, Swad / Laxmi 4 lb",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 4.99,
-      "pack": "4 lb; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 4.99,
-    "worst": 4.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "snack, Chheda's chana dal snack 170 g",
     "basis": "each",
     "stores": {
@@ -1580,21 +1266,6 @@
     "worst": 0.99,
     "save": 0.0,
     "n": 1
-   },
-   {
-    "item": "toor dal, Swad / Laxmi 4 lb",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 4.99,
-      "pack": "4 lb; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 4.99,
-    "worst": 4.99,
-    "save": 0.0,
-    "n": 1
    }
   ],
   "Grains, rice & flour": [
@@ -1617,36 +1288,6 @@
     "worst": 2.15,
     "save": 0.18,
     "n": 2
-   },
-   {
-    "item": "atta, Aashirvaad Select 20 lb",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 19.99,
-      "pack": "20 lb; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 19.99,
-    "worst": 19.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "atta, Aashirvaad whole wheat 20 lb",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 13.99,
-      "pack": "20 lb; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 13.99,
-    "worst": 13.99,
-    "save": 0.0,
-    "n": 1
    },
    {
     "item": "atta, Swarna Chakki Fresh 20 lb",
@@ -1679,21 +1320,6 @@
     "n": 1
    },
    {
-    "item": "basmati rice, Laxmi extra long 10 lb",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 10.99,
-      "pack": "10 lb; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 10.99,
-    "worst": 10.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "basmati rice, Mahmood Sella 10 lb",
     "basis": "each",
     "stores": {
@@ -1713,28 +1339,13 @@
     "basis": "each",
     "stores": {
      "World Food Warehouse": {
-      "ppu": 9.99,
-      "pack": "10 lb; Christmas Grocery Specials Dec 21-27",
+      "ppu": 10.99,
+      "pack": "November Pantry Sale, no end date printed.",
       "bulk": []
      }
     },
-    "best": 9.99,
-    "worst": 9.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "besan, Laxmi 4 lb",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 4.99,
-      "pack": "4 lb; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 4.99,
-    "worst": 4.99,
+    "best": 10.99,
+    "worst": 10.99,
     "save": 0.0,
     "n": 1
    },
@@ -1829,21 +1440,6 @@
     "n": 1
    },
    {
-    "item": "idli rava, Swad / Laxmi 4 lb",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 3.99,
-      "pack": "4 lb; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 3.99,
-    "worst": 3.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "kalijeera rice",
     "basis": "lb",
     "stores": {
@@ -1855,21 +1451,6 @@
     },
     "best": 1.6,
     "worst": 1.6,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "rice flour, Swad / Laxmi 4 lb",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 2.99,
-      "pack": "4 lb; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 2.99,
-    "worst": 2.99,
     "save": 0.0,
     "n": 1
    },
@@ -1945,51 +1526,6 @@
     },
     "best": 0.99,
     "worst": 0.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "sona masoori rice, Swad / Laxmi 20 lb",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 12.99,
-      "pack": "20 lb, Swad or Laxmi; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 12.99,
-    "worst": 12.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "sooji, Laxmi 4 lb",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 3.99,
-      "pack": "4 lb; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 3.99,
-    "worst": 3.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "yogurt, Caravan plain 4 lb",
-    "basis": "each",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 6.99,
-      "pack": "4 lb; Christmas Grocery Specials Dec 21-27",
-      "bulk": []
-     }
-    },
-    "best": 6.99,
-    "worst": 6.99,
     "save": 0.0,
     "n": 1
    }
@@ -2091,7 +1627,7 @@
      },
      "World Food Warehouse": {
       "ppu": 1.99,
-      "pack": "Christmas Meat Specials Dec 21-27",
+      "pack": "Weekend meat specials",
       "bulk": []
      }
     },
@@ -2118,26 +1654,6 @@
     "best": 1.69,
     "worst": 2.5,
     "save": 0.81,
-    "n": 2
-   },
-   {
-    "item": "beef brisket",
-    "basis": "lb",
-    "stores": {
-     "Meat Grinder Market": {
-      "ppu": 4.49,
-      "pack": "Beef Brisket Special Dec 23, 24 and 25, limit one per family; flyer price $4.49 (caption also says $3.99 in one line - flyer governs)",
-      "bulk": []
-     },
-     "World Food Warehouse": {
-      "ppu": 4.99,
-      "pack": "Christmas Meat Specials Dec 21-27",
-      "bulk": []
-     }
-    },
-    "best": 4.49,
-    "worst": 4.99,
-    "save": 0.5,
     "n": 2
    },
    {
@@ -2201,6 +1717,96 @@
     "n": 2
    },
    {
+    "item": "73/27 ground beef roll fresh",
+    "basis": "lb",
+    "stores": {
+     "Walmart": {
+      "ppu": 3.99,
+      "pack": "5 lb; $ ($3.99/lb) Rollback; Online; not halal-sourced; valid as listed: seen 2027-01-01; Walmart Hwy 6 online price, store shelf unverified",
+      "bulk": []
+     }
+    },
+    "best": 3.99,
+    "worst": 3.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "93/7 ground beef tray",
+    "basis": "lb",
+    "stores": {
+     "Walmart": {
+      "ppu": 7.97,
+      "pack": "1 lb; $/lb; Online; not halal-sourced; valid as listed: seen 2027-01-01; Walmart Hwy 6 online price, store shelf unverified",
+      "bulk": []
+     }
+    },
+    "best": 7.97,
+    "worst": 7.97,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "93/7 lean ground beef",
+    "basis": "lb",
+    "stores": {
+     "Aldi": {
+      "ppu": 7.39,
+      "pack": "per lb; $/lb; Other-market aggregator; Stafford price may differ; not halal-sourced; valid as listed: 2026-12-30 to 2027-01-05",
+      "bulk": []
+     }
+    },
+    "best": 7.39,
+    "worst": 7.39,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "Beef shoulder roast USDA Select",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 4.99,
+      "pack": "per lb; $/lb; Aggregator A $4.99; aggregator B $4.97 - verify in store/app; not halal-sourced; valid as listed: 2027-01-01 to 2027-01-05",
+      "bulk": []
+     }
+    },
+    "best": 4.99,
+    "worst": 4.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "Boneless pork half loin / whole pork shoulder bone-in",
+    "basis": "lb",
+    "stores": {
+     "Kroger": {
+      "ppu": 1.99,
+      "pack": "per lb; $/lb; NON-HALAL pork; price context only, owner-call item; valid as listed: 2026-12-30 to 2027-01-05",
+      "bulk": []
+     }
+    },
+    "best": 1.99,
+    "worst": 1.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "Boneless skinless chicken thighs",
+    "basis": "lb",
+    "stores": {
+     "Aldi": {
+      "ppu": 2.29,
+      "pack": "per lb; $/lb; Aggregator; halal unverified; valid as listed: 2026-12-30 to 2027-01-05",
+      "bulk": []
+     }
+    },
+    "best": 2.29,
+    "worst": 2.29,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "Boston butt pork roast",
     "basis": "lb",
     "stores": {
@@ -2212,6 +1818,81 @@
     },
     "best": 2.69,
     "worst": 2.69,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "Chicken breast tenderloins tray",
+    "basis": "lb",
+    "stores": {
+     "Walmart": {
+      "ppu": 3.68,
+      "pack": "1.0-4.2 lb; $/lb Rollback; Online; halal unverified; valid as listed: seen 2027-01-01; Walmart Hwy 6 online price, store shelf unverified",
+      "bulk": []
+     }
+    },
+    "best": 3.68,
+    "worst": 3.68,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "Chicken leg quarters",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 0.49,
+      "pack": "per lb; $/lb; Aggregator, ZIP-varying; verify Stafford; halal unverified; valid as listed: through 2027-01-05",
+      "bulk": []
+     }
+    },
+    "best": 0.49,
+    "worst": 0.49,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "Corned beef brisket flat cut",
+    "basis": "lb",
+    "stores": {
+     "Kroger": {
+      "ppu": 4.99,
+      "pack": "per lb; $/lb; Aggregator; not halal-sourced; valid as listed: 2026-12-30 to 2027-01-05",
+      "bulk": []
+     }
+    },
+    "best": 4.99,
+    "worst": 4.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "Freshness Guaranteed boneless skinless chicken breasts tray",
+    "basis": "lb",
+    "stores": {
+     "Walmart": {
+      "ppu": 2.23,
+      "pack": "3.0-7.3 lb tray; $/lb Rollback; Walmart.com online, not Hwy6 shelf-verified; halal unverified; valid as listed: seen 2027-01-01 search, crawl up to 15d old; Walmart Hwy 6 online price, store shelf unverified",
+      "bulk": []
+     }
+    },
+    "best": 2.23,
+    "worst": 2.23,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "Hill Country Fare boneless skinless split chicken breast with rib meat",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 2.49,
+      "pack": "per lb; $/lb; Aggregator; halal unverified; valid as listed: 2027-01-01 to 2027-01-05",
+      "bulk": []
+     }
+    },
+    "best": 2.49,
+    "worst": 2.49,
     "save": 0.0,
     "n": 1
    },
@@ -2231,6 +1912,141 @@
     "n": 1
    },
    {
+    "item": "Natural boneless skinless chicken breasts",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 2.99,
+      "pack": "per lb; $/lb; Katy-variant aggregator; halal unverified; valid as listed: 2027-01-01 to 2027-01-05",
+      "bulk": []
+     }
+    },
+    "best": 2.99,
+    "worst": 2.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "Perdue chicken drumsticks family pack",
+    "basis": "lb",
+    "stores": {
+     "Aldi": {
+      "ppu": 0.79,
+      "pack": "per lb; $/lb; Aggregator checked vs aldi.us Dec30 per source; halal unverified; Aldi no coupons; valid as listed: 2026-12-30 to 2027-01-05",
+      "bulk": []
+     }
+    },
+    "best": 0.79,
+    "worst": 0.79,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "Pork center loin chops bone-in Texas-Size Pack",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 2.49,
+      "pack": "per lb; $/lb; NON-HALAL pork; context only; valid as listed: 2027-01-01 to 2027-01-05",
+      "bulk": []
+     }
+    },
+    "best": 2.49,
+    "worst": 2.49,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "Prime 1 boneless beef top sirloin steaks",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 5.99,
+      "pack": "per lb; $/lb; Aggregator (Dallas/Katy variants); Stafford price unverified; not halal-sourced; valid as listed: 2027-01-01 to 2027-01-05",
+      "bulk": []
+     }
+    },
+    "best": 5.99,
+    "worst": 5.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "Seasoned beef brisket",
+    "basis": "lb",
+    "stores": {
+     "Aldi": {
+      "ppu": 6.99,
+      "pack": "per lb; $/lb; Aggregator; seasoning/halal unverified; valid as listed: 2026-12-30 to 2027-01-05",
+      "bulk": []
+     }
+    },
+    "best": 6.99,
+    "worst": 6.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "Texas Style beef ribs boneless shoulder USDA Select Texas-Size Pack",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 5.49,
+      "pack": "per lb; $/lb; Aggregator B lists $5.47/$6.97 variants - conflict, verify; not halal-sourced; valid as listed: 2027-01-01 to 2027-01-05",
+      "bulk": []
+     }
+    },
+    "best": 5.49,
+    "worst": 5.49,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "Thick-cut boneless pork chops",
+    "basis": "lb",
+    "stores": {
+     "Aldi": {
+      "ppu": 3.39,
+      "pack": "per lb; $/lb; NON-HALAL pork; context only; valid as listed: 2026-12-30 to 2027-01-05",
+      "bulk": []
+     }
+    },
+    "best": 3.39,
+    "worst": 3.39,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "Tyson/Perdue frozen chicken",
+    "basis": "pack",
+    "stores": {
+     "Kroger": {
+      "ppu": 7.99,
+      "pack": "16-26 oz; $/pack after $2 digital (shelf $9.99); Aggregator, limit 5; halal unverified; valid as listed: 2026-12-30 to 2027-01-05",
+      "bulk": []
+     }
+    },
+    "best": 7.99,
+    "worst": 7.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "Wagyu ground beef",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 7.99,
+      "pack": "per lb; $/lb; Aggregator; not halal-sourced; valid as listed: 2027-01-01 to 2027-01-05",
+      "bulk": []
+     }
+    },
+    "best": 7.99,
+    "worst": 7.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "baby cow, cut up",
     "basis": "lb",
     "stores": {
@@ -2242,21 +2058,6 @@
     },
     "best": 4.99,
     "worst": 4.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "baby goat and lamb mix, cut up",
-    "basis": "lb",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 6.99,
-      "pack": "Christmas Meat Specials Dec 21-27; baby goat & lamb mix cut up",
-      "bulk": []
-     }
-    },
-    "best": 6.99,
-    "worst": 6.99,
     "save": 0.0,
     "n": 1
    },
@@ -2392,6 +2193,21 @@
     },
     "best": 7.49,
     "worst": 7.49,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "beef chuck roast, boneless, USDA Choice",
+    "basis": "lb",
+    "stores": {
+     "Kroger": {
+      "ppu": 7.99,
+      "pack": "Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card; limit 5; UNVERIFIED transcription, Houston edition unconfirmed",
+      "bulk": []
+     }
+    },
+    "best": 7.99,
+    "worst": 7.99,
     "save": 0.0,
     "n": 1
    },
@@ -2756,21 +2572,6 @@
     "n": 1
    },
    {
-    "item": "beef short ribs, bone-in",
-    "basis": "lb",
-    "stores": {
-     "Aldi": {
-      "ppu": 7.49,
-      "pack": "Ad Dec 23-29 (closed Dec 25); USDA Choice; UNVERIFIED transcription",
-      "bulk": []
-     }
-    },
-    "best": 7.49,
-    "worst": 7.49,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "beef shoulder steaks, boneless, thin cut, value pack",
     "basis": "lb",
     "stores": {
@@ -2906,21 +2707,6 @@
     "n": 1
    },
    {
-    "item": "beef, bone-in",
-    "basis": "lb",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 4.99,
-      "pack": "Christmas Meat Specials Dec 21-27; bone-in beef",
-      "bulk": []
-     }
-    },
-    "best": 4.99,
-    "worst": 4.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "beef, marinated taco",
     "basis": "lb",
     "stores": {
@@ -2947,6 +2733,21 @@
     },
     "best": 5.99,
     "worst": 5.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "boneless beef shank",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 8.99,
+      "pack": "Zabiha halal counter price, store site read Jan 1",
+      "bulk": []
+     }
+    },
+    "best": 8.99,
+    "worst": 8.99,
     "save": 0.0,
     "n": 1
    },
@@ -3341,21 +3142,6 @@
     "n": 1
    },
    {
-    "item": "chicken breasts, family pack",
-    "basis": "lb",
-    "stores": {
-     "Aldi": {
-      "ppu": 1.99,
-      "pack": "Ad Dec 23-29 (closed Dec 25); boneless skinless; UNVERIFIED transcription",
-      "bulk": []
-     }
-    },
-    "best": 1.99,
-    "worst": 1.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "chicken drumsticks, 40 lb box, custom cut",
     "basis": "lb",
     "stores": {
@@ -3562,6 +3348,36 @@
     },
     "best": 1.75,
     "worst": 1.75,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken leg quarters cut up",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 3.49,
+      "pack": "Zabiha halal counter price, store site read Jan 1",
+      "bulk": []
+     }
+    },
+    "best": 3.49,
+    "worst": 3.49,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "chicken leg quarters skinless",
+    "basis": "lb",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 2.79,
+      "pack": "Zabiha halal counter price, store site read Jan 1",
+      "bulk": []
+     }
+    },
+    "best": 2.79,
+    "worst": 2.79,
     "save": 0.0,
     "n": 1
    },
@@ -3816,36 +3632,6 @@
     },
     "best": 1.87,
     "worst": 1.87,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "chicken samosa, Al Safa 40 pc",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 24.99,
-      "pack": "40 pc; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 24.99,
-    "worst": 24.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "chicken seekh kebab, Colonel Kebab family pack",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 11.99,
-      "pack": "family pack; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 11.99,
-    "worst": 11.99,
     "save": 0.0,
     "n": 1
    },
@@ -4379,13 +4165,13 @@
     "basis": "lb",
     "stores": {
      "Prime Bazaar": {
-      "ppu": 11.99,
-      "pack": "",
+      "ppu": 10.99,
+      "pack": "Zabiha halal counter price, store site read Jan 1",
       "bulk": []
      }
     },
-    "best": 11.99,
-    "worst": 11.99,
+    "best": 10.99,
+    "worst": 10.99,
     "save": 0.0,
     "n": 1
    },
@@ -4521,6 +4307,21 @@
     },
     "best": 5.99,
     "worst": 5.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "ground beef 80/20 1 lb",
+    "basis": "each",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 5.29,
+      "pack": "Zabiha halal counter price, store site read Jan 1",
+      "bulk": []
+     }
+    },
+    "best": 5.29,
+    "worst": 5.29,
     "save": 0.0,
     "n": 1
    },
@@ -4810,21 +4611,6 @@
     "n": 1
    },
    {
-    "item": "ground beef, 93% lean, organic grass fed, 4 lb",
-    "basis": "lb",
-    "stores": {
-     "Aldi": {
-      "ppu": 5.99,
-      "pack": "Ad Dec 23-29 (closed Dec 25); $5.99/lb family pack; UNVERIFIED transcription",
-      "bulk": []
-     }
-    },
-    "best": 5.99,
-    "worst": 5.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "ground beef, 93/7, 1 lb tray",
     "basis": "lb",
     "stores": {
@@ -4836,21 +4622,6 @@
     },
     "best": 7.97,
     "worst": 7.97,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "ground chicken",
-    "basis": "pack",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 1.99,
-      "pack": "Christmas Meat Specials Dec 21-27",
-      "bulk": []
-     }
-    },
-    "best": 1.99,
-    "worst": 1.99,
     "save": 0.0,
     "n": 1
    },
@@ -4911,21 +4682,6 @@
     },
     "best": 3.0,
     "worst": 3.0,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "ground chuck beef, 80% lean, 16 oz",
-    "basis": "each",
-    "stores": {
-     "H-E-B": {
-      "ppu": 4.99,
-      "pack": "Ad Dec 25-31 (closed Dec 25);  UNVERIFIED transcription",
-      "bulk": []
-     }
-    },
-    "best": 4.99,
-    "worst": 4.99,
     "save": 0.0,
     "n": 1
    },
@@ -5035,6 +4791,21 @@
     "n": 1
    },
    {
+    "item": "lamb chops bone-in 5 pieces",
+    "basis": "each",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 10.99,
+      "pack": "Zabiha halal counter price, store site read Jan 1",
+      "bulk": []
+     }
+    },
+    "best": 10.99,
+    "worst": 10.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "lamb chops, bone-in, 5 pieces",
     "basis": "each",
     "stores": {
@@ -5069,13 +4840,13 @@
     "basis": "lb",
     "stores": {
      "Prime Bazaar": {
-      "ppu": 11.99,
-      "pack": "",
+      "ppu": 10.99,
+      "pack": "Zabiha halal counter price, store site read Jan 1",
       "bulk": []
      }
     },
-    "best": 11.99,
-    "worst": 11.99,
+    "best": 10.99,
+    "worst": 10.99,
     "save": 0.0,
     "n": 1
    },
@@ -5155,47 +4926,32 @@
     "n": 1
    },
    {
-    "item": "lunch meat, 7-9 oz",
+    "item": "lean ground beef 90/10 1 lb",
     "basis": "each",
     "stores": {
+     "Prime Bazaar": {
+      "ppu": 7.99,
+      "pack": "Zabiha halal counter price, store site read Jan 1",
+      "bulk": []
+     }
+    },
+    "best": 7.99,
+    "worst": 7.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "pork back ribs, bone-in",
+    "basis": "lb",
+    "stores": {
      "Kroger": {
-      "ppu": 2.99,
-      "pack": "Ad Dec 16-29; digital/card; UNVERIFIED transcription",
+      "ppu": 3.99,
+      "pack": "Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card;  UNVERIFIED transcription, Houston edition unconfirmed",
       "bulk": []
      }
     },
-    "best": 2.99,
-    "worst": 2.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "papaya, Maradol",
-    "basis": "lb",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 0.89,
-      "pack": "Christmas Produce Specials Dec 22-28",
-      "bulk": []
-     }
-    },
-    "best": 0.89,
-    "worst": 0.89,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "pork baby back ribs",
-    "basis": "lb",
-    "stores": {
-     "H-E-B": {
-      "ppu": 2.79,
-      "pack": "Ad Dec 25-31 (closed Dec 25); sold in bag; UNVERIFIED transcription",
-      "bulk": []
-     }
-    },
-    "best": 2.79,
-    "worst": 2.79,
+    "best": 3.99,
+    "worst": 3.99,
     "save": 0.0,
     "n": 1
    },
@@ -5215,6 +4971,21 @@
     "n": 1
    },
    {
+    "item": "pork half loin, boneless",
+    "basis": "lb",
+    "stores": {
+     "Kroger": {
+      "ppu": 1.99,
+      "pack": "Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card;  UNVERIFIED transcription, Houston edition unconfirmed",
+      "bulk": []
+     }
+    },
+    "best": 1.99,
+    "worst": 1.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "pork loin roast, boneless, whole, Texas-Size Pack",
     "basis": "lb",
     "stores": {
@@ -5230,12 +5001,12 @@
     "n": 1
    },
    {
-    "item": "pork shoulder roast, bone-in",
+    "item": "pork shoulder, bone-in, whole",
     "basis": "lb",
     "stores": {
      "Kroger": {
       "ppu": 1.99,
-      "pack": "Ad Dec 16-29. UNVERIFIED transcription.",
+      "pack": "Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card;  UNVERIFIED transcription, Houston edition unconfirmed",
       "bulk": []
      }
     },
@@ -5335,21 +5106,6 @@
     "n": 1
    },
    {
-    "item": "sausage, breakfast, pork, 16 oz",
-    "basis": "each",
-    "stores": {
-     "Kroger": {
-      "ppu": 2.99,
-      "pack": "Ad Dec 16-29; digital coupon; UNVERIFIED transcription",
-      "bulk": []
-     }
-    },
-    "best": 2.99,
-    "worst": 2.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "turkey bacon, 12 oz",
     "basis": "each",
     "stores": {
@@ -5361,21 +5117,6 @@
     },
     "best": 9.99,
     "worst": 9.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "turkey breast, bone-in, fully cooked, 28 oz",
-    "basis": "each",
-    "stores": {
-     "Kroger": {
-      "ppu": 11.99,
-      "pack": "Ad Dec 16-29; 28 oz. UNVERIFIED transcription.",
-      "bulk": []
-     }
-    },
-    "best": 11.99,
-    "worst": 11.99,
     "save": 0.0,
     "n": 1
    },
@@ -5470,17 +5211,17 @@
     "n": 1
    },
    {
-    "item": "whole chicken, organic",
-    "basis": "lb",
+    "item": "whole chicken, roasted, fully cooked, 2 lb",
+    "basis": "each",
     "stores": {
-     "Aldi": {
-      "ppu": 2.79,
-      "pack": "Ad Dec 23-29 (closed Dec 25);  UNVERIFIED transcription",
+     "Kroger": {
+      "ppu": 9.99,
+      "pack": "Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card;  UNVERIFIED transcription, Houston edition unconfirmed",
       "bulk": []
      }
     },
-    "best": 2.79,
-    "worst": 2.79,
+    "best": 9.99,
+    "worst": 9.99,
     "save": 0.0,
     "n": 1
    },
@@ -5560,6 +5301,21 @@
     "n": 1
    },
    {
+    "item": "whole rotisserie chicken cooked",
+    "basis": "each",
+    "stores": {
+     "Prime Bazaar": {
+      "ppu": 10.99,
+      "pack": "Zabiha halal counter price, store site read Jan 1",
+      "bulk": []
+     }
+    },
+    "best": 10.99,
+    "worst": 10.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "whole turkey, approx 18-19 lb",
     "basis": "each",
     "stores": {
@@ -5622,21 +5378,6 @@
     "n": 1
    },
    {
-    "item": "canola oil, Swad 32.5 lb",
-    "basis": "each",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 29.99,
-      "pack": "32.5 lb, limit 1; Christmas Grocery Specials Dec 21-27",
-      "bulk": []
-     }
-    },
-    "best": 29.99,
-    "worst": 29.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "corn oil",
     "basis": "lb",
     "stores": {
@@ -5663,51 +5404,6 @@
     },
     "best": 2.5,
     "worst": 2.5,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "ghee, Amul 1 L",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 10.99,
-      "pack": "1 L; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 10.99,
-    "worst": 10.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "ghee, Hamna desi 1 lb",
-    "basis": "each",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 6.99,
-      "pack": "1 lb; Christmas Grocery Specials Dec 21-27",
-      "bulk": []
-     }
-    },
-    "best": 6.99,
-    "worst": 6.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "ghee, Nanak 28 oz",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 10.99,
-      "pack": "28 oz; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 10.99,
-    "worst": 10.99,
     "save": 0.0,
     "n": 1
    },
@@ -5787,6 +5483,21 @@
     "n": 1
    },
    {
+    "item": "sunflower oil",
+    "basis": "each",
+    "stores": {
+     "Hala Market": {
+      "ppu": 6.99,
+      "pack": "On sale post seen Jan 1, size not legible; open New Year regular hours",
+      "bulk": []
+     }
+    },
+    "best": 6.99,
+    "worst": 6.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "sunflower oil, Bolio 4.5 L",
     "basis": "each",
     "stores": {
@@ -5798,21 +5509,6 @@
     },
     "best": 9.79,
     "worst": 9.79,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "sunflower oil, Swad 5 L",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 12.99,
-      "pack": "5 L; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 12.99,
-    "worst": 12.99,
     "save": 0.0,
     "n": 1
    },
@@ -5881,87 +5577,52 @@
       "ppu": 0.5,
       "pack": "APNL local-Walmart regular price, NOT the Sugar Land Hwy 6 store",
       "bulk": []
-     },
-     "World Food Warehouse": {
-      "ppu": 0.49,
-      "pack": "Christmas Produce Specials Dec 22-28",
-      "bulk": []
      }
     },
     "best": 0.44,
     "worst": 0.55,
     "save": 0.11,
-    "n": 4
+    "n": 3
    },
    {
-    "item": "apples, Gala, 3 lb bag",
-    "basis": "each",
+    "item": "Free groceries",
+    "basis": "pack",
     "stores": {
-     "Aldi": {
-      "ppu": 3.99,
-      "pack": "Ad Dec 23-29 (closed Dec 25); Washington organic; UNVERIFIED transcription",
+     "India House Houston": {
+      "ppu": 0.0,
+      "pack": "8888 W Bellfort Ave, Houston, TX 77031; ~6 mi est; Wed Jan 13 10:30-11:30 (also Jan 27) - OUTSIDE 10-day window, listed as next date; first 250 families, arrive early for token; eligibility: Open, registration/token first 250 families; None for Jan 13 date; no distribution within Jan 1-11",
       "bulk": []
      },
-     "Walmart": {
-      "ppu": 2.18,
-      "pack": "3 lb bag, stock-up price per APNL; local-Walmart check, NOT the Sugar Land Hwy 6 store",
+     "Second Mile Mission Center": {
+      "ppu": 0.0,
+      "pack": "1135 Highway 90A, Missouri City, TX 77489; ~4 mi est; Groceries by appointment every 2 weeks (book online or ); centre Mon-Fri 10:00-16:00 per org site; Jan 1 holiday closure not evidenced - assume closed, verify; eligibility: Fort Bend neighbours in need; appointment required for groceries; No Jan-1-specific hours on org page",
       "bulk": []
      }
     },
-    "best": 2.18,
-    "worst": 3.99,
-    "save": 1.81,
+    "best": 0.0,
+    "worst": 0.0,
+    "save": 0.0,
     "n": 2
    },
    {
-    "item": "ham, spiral sliced, bone-in",
+    "item": "Boneless chuck roast USDA Choice",
     "basis": "lb",
     "stores": {
-     "H-E-B": {
-      "ppu": 2.48,
-      "pack": "fully cooked bone-in spiral sliced ham, sweet glaze, avg 10 lb",
-      "bulk": []
-     },
      "Kroger": {
-      "ppu": 2.99,
-      "pack": "Ad Dec 16-29; limit 2. UNVERIFIED transcription.",
+      "ppu": 7.99,
+      "pack": "per lb; $/lb; Aggregator; $9.99-$2/lb digital limit 5, clip in app; not halal-sourced; valid as listed: 2026-12-30 to 2027-01-05",
       "bulk": []
      }
     },
-    "best": 2.48,
-    "worst": 2.99,
-    "save": 0.51,
-    "n": 2
-   },
-   {
-    "item": "avocado",
-    "basis": "each",
-    "stores": {
-     "H-E-B": {
-      "ppu": 0.97,
-      "pack": "Ad Dec 25-31 (closed Dec 25); large; UNVERIFIED transcription",
-      "bulk": []
-     },
-     "Kroger": {
-      "ppu": 0.79,
-      "pack": "Ad Dec 16-29; medium avocado, everyday low price. UNVERIFIED transcription.",
-      "bulk": []
-     }
-    },
-    "best": 0.79,
-    "worst": 0.97,
-    "save": 0.18,
-    "n": 2
+    "best": 7.99,
+    "worst": 7.99,
+    "save": 0.0,
+    "n": 1
    },
    {
     "item": "Campbell's soup",
     "basis": "each",
     "stores": {
-     "Kroger": {
-      "ppu": 1.0,
-      "pack": "Ad Dec 16-29; cream of mushroom/chicken 10.5 oz with card. UNVERIFIED transcription.",
-      "bulk": []
-     },
      "Walmart": {
       "ppu": 1.0,
       "pack": "cream of soups; APNL local-Walmart check, NOT Sugar Land",
@@ -5971,20 +5632,185 @@
     "best": 1.0,
     "worst": 1.0,
     "save": 0.0,
-    "n": 2
+    "n": 1
    },
    {
-    "item": "General Mills cereal",
-    "basis": "each",
+    "item": "Coca-Cola/Pepsi/7UP",
+    "basis": "pack",
     "stores": {
      "Kroger": {
-      "ppu": 1.79,
-      "pack": "Ad Dec 16-29; 8.9-14 oz, Mega buy 5+ save $1 each, price after savings. UNVERIFIED transcription.",
+      "ppu": 0.99,
+      "pack": "2 L; $/bottle; From friday-prep aggregator summary; verify in app; valid as listed: 2026-12-30 to 2027-01-01 (3-day)",
       "bulk": []
      }
     },
-    "best": 1.79,
-    "worst": 1.79,
+    "best": 0.99,
+    "worst": 0.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "Combo Loco: buy 2 canned blackeye peas 15.5oz identical get free cornbread mix 6oz",
+    "basis": "pack",
+    "stores": {
+     "H-E-B": {
+      "ppu": 2.3,
+      "pack": "15.5 oz x2; $ approx pay (screenshot $1.15 ea Dec29); From friday-prep heb.com gallery screenshot Dec29; re-verify store; valid as listed: mostly to 2027-01-05",
+      "bulk": []
+     }
+    },
+    "best": 2.3,
+    "worst": 2.3,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "Cosmic Crisp apples / Texas Roots grapefruit",
+    "basis": "each",
+    "stores": {
+     "H-E-B": {
+      "ppu": 0.97,
+      "pack": "each (as listed); $/each; Aggregator; unit as listed; valid as listed: 2027-01-01 to 2027-01-05",
+      "bulk": []
+     }
+    },
+    "best": 0.97,
+    "worst": 0.97,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "Fresh Atlantic salmon portion",
+    "basis": "lb",
+    "stores": {
+     "Aldi": {
+      "ppu": 8.99,
+      "pack": "per lb; $/lb; Aggregator; valid as listed: 2026-12-30 to 2027-01-05",
+      "bulk": []
+     }
+    },
+    "best": 8.99,
+    "worst": 8.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "Gala apples",
+    "basis": "pack",
+    "stores": {
+     "Aldi": {
+      "ppu": 2.29,
+      "pack": "3 lb bag; $/bag; Aggregator; valid as listed: 2026-12-30 to 2027-01-05",
+      "bulk": []
+     }
+    },
+    "best": 2.29,
+    "worst": 2.29,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "Garbanzo beans canned",
+    "basis": "pack",
+    "stores": {
+     "Aldi": {
+      "ppu": 0.85,
+      "pack": "15.5 oz; $/can; Aggregator; festival-pantry relevant staple; valid as listed: 2026-12-30 to 2027-01-05",
+      "bulk": []
+     }
+    },
+    "best": 0.85,
+    "worst": 0.85,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "Green cabbage",
+    "basis": "lb",
+    "stores": {
+     "Kroger": {
+      "ppu": 0.69,
+      "pack": "per lb; $/lb; Aggregator; ends Jan 1; valid as listed: 2026-12-30 to 2027-01-01 (3-day Wed-Fri)",
+      "bulk": []
+     }
+    },
+    "best": 0.69,
+    "worst": 0.69,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "Green grapes",
+    "basis": "lb",
+    "stores": {
+     "Aldi": {
+      "ppu": 1.69,
+      "pack": "per lb; $/lb; Aggregator; valid as listed: 2026-12-30 to 2027-01-05",
+      "bulk": []
+     }
+    },
+    "best": 1.69,
+    "worst": 1.69,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "Jumbo raw white shrimp",
+    "basis": "lb",
+    "stores": {
+     "H-E-B": {
+      "ppu": 6.97,
+      "pack": "per lb; $/lb; Aggregator; valid as listed: 2027-01-01 to 2027-01-05",
+      "bulk": []
+     }
+    },
+    "best": 6.97,
+    "worst": 6.97,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "Navel oranges",
+    "basis": "pack",
+    "stores": {
+     "Aldi": {
+      "ppu": 2.69,
+      "pack": "4 lb bag; $/bag; Aggregator; valid as listed: 2026-12-30 to 2027-01-05",
+      "bulk": []
+     }
+    },
+    "best": 2.69,
+    "worst": 2.69,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "Strawberries",
+    "basis": "pack",
+    "stores": {
+     "Aldi": {
+      "ppu": 2.49,
+      "pack": "1 lb pkg; $/pkg; Other-market aggregator; valid as listed: 2026-12-30 to 2027-01-05",
+      "bulk": []
+     }
+    },
+    "best": 2.49,
+    "worst": 2.49,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "Vimto cans, 2 for",
+    "basis": "each",
+    "stores": {
+     "Hala Market": {
+      "ppu": 0.49,
+      "pack": "Special offer 2 for $0.99, seen Jan 1",
+      "bulk": []
+     }
+    },
+    "best": 0.49,
+    "worst": 0.49,
     "save": 0.0,
     "n": 1
    },
@@ -6004,32 +5830,32 @@
     "n": 1
    },
    {
-    "item": "apples, Gala",
-    "basis": "lb",
+    "item": "apples, Gala, 3 lb bag",
+    "basis": "each",
     "stores": {
-     "World Food Warehouse": {
-      "ppu": 0.99,
-      "pack": "Christmas Produce Specials Dec 22-28",
+     "Walmart": {
+      "ppu": 2.18,
+      "pack": "3 lb bag, stock-up price per APNL; local-Walmart check, NOT the Sugar Land Hwy 6 store",
       "bulk": []
      }
     },
-    "best": 0.99,
-    "worst": 0.99,
+    "best": 2.18,
+    "worst": 2.18,
     "save": 0.0,
     "n": 1
    },
    {
-    "item": "bacon, 12-16 oz",
+    "item": "avocados, 4 ct bag",
     "basis": "each",
     "stores": {
      "Kroger": {
-      "ppu": 3.99,
-      "pack": "Ad Dec 16-29; 12-16 oz with digital coupon, limit 5. UNVERIFIED transcription.",
+      "ppu": 4.99,
+      "pack": "Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card;  UNVERIFIED transcription, Houston edition unconfirmed",
       "bulk": []
      }
     },
-    "best": 3.99,
-    "worst": 3.99,
+    "best": 4.99,
+    "worst": 4.99,
     "save": 0.0,
     "n": 1
    },
@@ -6060,36 +5886,6 @@
     },
     "best": 5.99,
     "worst": 5.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "blackberries, 6 oz",
-    "basis": "each",
-    "stores": {
-     "H-E-B": {
-      "ppu": 1.97,
-      "pack": "Ad Dec 25-31 (closed Dec 25);  UNVERIFIED transcription",
-      "bulk": []
-     }
-    },
-    "best": 1.97,
-    "worst": 1.97,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "bok choy",
-    "basis": "lb",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 0.99,
-      "pack": "Christmas Produce Specials Dec 22-28",
-      "bulk": []
-     }
-    },
-    "best": 0.99,
-    "worst": 0.99,
     "save": 0.0,
     "n": 1
    },
@@ -6139,51 +5935,6 @@
     "n": 1
    },
    {
-    "item": "cabbage, flat",
-    "basis": "lb",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 0.49,
-      "pack": "Christmas Produce Specials Dec 22-28",
-      "bulk": []
-     }
-    },
-    "best": 0.49,
-    "worst": 0.49,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "cabbage, green",
-    "basis": "lb",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 0.49,
-      "pack": "Christmas Produce Specials Dec 22-28",
-      "bulk": []
-     }
-    },
-    "best": 0.49,
-    "worst": 0.49,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "cake rusk, KCB 600 g",
-    "basis": "each",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 5.99,
-      "pack": "600 g; Christmas Grocery Specials Dec 21-27",
-      "bulk": []
-     }
-    },
-    "best": 5.99,
-    "worst": 5.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "cake rusk, Malka 300 g",
     "basis": "each",
     "stores": {
@@ -6195,21 +5946,6 @@
     },
     "best": 2.99,
     "worst": 2.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "cake rusk, TWI 550 g",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 3.99,
-      "pack": "550 g; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 3.99,
-    "worst": 3.99,
     "save": 0.0,
     "n": 1
    },
@@ -6229,21 +5965,6 @@
     "n": 1
    },
    {
-    "item": "cherries, red",
-    "basis": "lb",
-    "stores": {
-     "Kroger": {
-      "ppu": 3.99,
-      "pack": "Ad Dec 16-29; red cherries. UNVERIFIED transcription.",
-      "bulk": []
-     }
-    },
-    "best": 3.99,
-    "worst": 3.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "chole puri combo",
     "basis": "each",
     "stores": {
@@ -6255,36 +5976,6 @@
     },
     "best": 7.99,
     "worst": 7.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "coconut water, Swad 1 L",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 1.99,
-      "pack": "1 litre; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 1.99,
-    "worst": 1.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "cookies, Cocomo 550 g",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 3.49,
-      "pack": "550 g; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 3.49,
-    "worst": 3.49,
     "save": 0.0,
     "n": 1
    },
@@ -6334,32 +6025,32 @@
     "n": 1
    },
    {
-    "item": "curly parsley",
+    "item": "dabeli 2 pcs",
     "basis": "each",
     "stores": {
-     "World Food Warehouse": {
-      "ppu": 0.59,
-      "pack": "Christmas Produce Specials Dec 22-28",
+     "Big Basket": {
+      "ppu": 4.99,
+      "pack": "Weekday Specials Monday; seen Jan 1",
       "bulk": []
      }
     },
-    "best": 0.59,
-    "worst": 0.59,
+    "best": 4.99,
+    "worst": 4.99,
     "save": 0.0,
     "n": 1
    },
    {
-    "item": "dandelion greens",
+    "item": "date balls, Val",
     "basis": "each",
     "stores": {
-     "World Food Warehouse": {
-      "ppu": 0.99,
-      "pack": "per bunch; Christmas Produce Specials Dec 22-28",
+     "Al Madina Supermarket": {
+      "ppu": 12.99,
+      "pack": "Now available post seen Jan 1, size not stated; open every day 8 AM-10 PM",
       "bulk": []
      }
     },
-    "best": 0.99,
-    "worst": 0.99,
+    "best": 12.99,
+    "worst": 12.99,
     "save": 0.0,
     "n": 1
    },
@@ -6390,36 +6081,6 @@
     },
     "best": 0.99,
     "worst": 0.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "dill",
-    "basis": "each",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 0.89,
-      "pack": "per bunch; Christmas Produce Specials Dec 22-28",
-      "bulk": []
-     }
-    },
-    "best": 0.89,
-    "worst": 0.89,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "dry coconut",
-    "basis": "each",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 1.99,
-      "pack": "Christmas Produce Specials Dec 22-28",
-      "bulk": []
-     }
-    },
-    "best": 1.99,
-    "worst": 1.99,
     "save": 0.0,
     "n": 1
    },
@@ -6514,17 +6175,17 @@
     "n": 1
    },
    {
-    "item": "garbanzo beans",
-    "basis": "lb",
+    "item": "fuchka/chotpoti, free with purchase",
+    "basis": "each",
     "stores": {
-     "World Food Warehouse": {
-      "ppu": 2.99,
-      "pack": "Christmas Produce Specials Dec 22-28",
+     "Al Aqsa Bangla Bazaar": {
+      "ppu": 0.0,
+      "pack": "Every Fri-Sun: free with $75+ in-store purchase; flyer seen Jan 1, no end date stated",
       "bulk": []
      }
     },
-    "best": 2.99,
-    "worst": 2.99,
+    "best": 0.0,
+    "worst": 0.0,
     "save": 0.0,
     "n": 1
    },
@@ -6540,36 +6201,6 @@
     },
     "best": 2.99,
     "worst": 2.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "grapes, seedless",
-    "basis": "lb",
-    "stores": {
-     "Kroger": {
-      "ppu": 1.99,
-      "pack": "Ad Dec 16-29; red/green/black, digital coupon; UNVERIFIED transcription",
-      "bulk": []
-     }
-    },
-    "best": 1.99,
-    "worst": 1.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "grated coconut, DD 454 g",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 4.49,
-      "pack": "454 g; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 4.49,
-    "worst": 4.49,
     "save": 0.0,
     "n": 1
    },
@@ -6592,29 +6223,29 @@
     "item": "green cabbage",
     "basis": "lb",
     "stores": {
-     "H-E-B": {
-      "ppu": 0.5,
-      "pack": "Ad Dec 25-31 (closed Dec 25); 2 lb for $1; UNVERIFIED transcription",
+     "Kroger": {
+      "ppu": 0.69,
+      "pack": "Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card; 3 Day Sale Wed-Fri only; UNVERIFIED transcription, Houston edition unconfirmed",
       "bulk": []
      }
     },
-    "best": 0.5,
-    "worst": 0.5,
+    "best": 0.69,
+    "worst": 0.69,
     "save": 0.0,
     "n": 1
    },
    {
-    "item": "greens, bunch",
-    "basis": "each",
+    "item": "ham, spiral sliced, bone-in",
+    "basis": "lb",
     "stores": {
-     "Kroger": {
-      "ppu": 0.99,
-      "pack": "Ad Dec 16-29; collard/turnip/kale/mustard bunch with card; UNVERIFIED transcription",
+     "H-E-B": {
+      "ppu": 2.48,
+      "pack": "fully cooked bone-in spiral sliced ham, sweet glaze, avg 10 lb",
       "bulk": []
      }
     },
-    "best": 0.99,
-    "worst": 0.99,
+    "best": 2.48,
+    "worst": 2.48,
     "save": 0.0,
     "n": 1
    },
@@ -6679,36 +6310,6 @@
     "n": 1
    },
    {
-    "item": "kale greens, 12 oz",
-    "basis": "each",
-    "stores": {
-     "H-E-B": {
-      "ppu": 2.97,
-      "pack": "Ad Dec 25-31 (closed Dec 25);  UNVERIFIED transcription",
-      "bulk": []
-     }
-    },
-    "best": 2.97,
-    "worst": 2.97,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "labne, Arz 1 lb",
-    "basis": "each",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 1.99,
-      "pack": "1 lb; Christmas Grocery Specials Dec 21-27",
-      "bulk": []
-     }
-    },
-    "best": 1.99,
-    "worst": 1.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "lal shak",
     "basis": "each",
     "stores": {
@@ -6720,51 +6321,6 @@
     },
     "best": 1.99,
     "worst": 1.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "limes",
-    "basis": "lb",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 0.14,
-      "pack": "7 for $1; Christmas Produce Specials Dec 22-28",
-      "bulk": []
-     }
-    },
-    "best": 0.14,
-    "worst": 0.14,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "limes, each",
-    "basis": "each",
-    "stores": {
-     "Kroger": {
-      "ppu": 0.5,
-      "pack": "Ad Dec 16-29; each, everyday low price. UNVERIFIED transcription.",
-      "bulk": []
-     }
-    },
-    "best": 0.5,
-    "worst": 0.5,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "mangoes, Kent 7 ct",
-    "basis": "each",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 12.99,
-      "pack": "7 ct; Christmas Produce Specials Dec 22-28",
-      "bulk": []
-     }
-    },
-    "best": 12.99,
-    "worst": 12.99,
     "save": 0.0,
     "n": 1
    },
@@ -6799,96 +6355,6 @@
     "n": 1
    },
    {
-    "item": "mixed vegetables, steamed, 12 oz frozen",
-    "basis": "each",
-    "stores": {
-     "Aldi": {
-      "ppu": 0.98,
-      "pack": "Ad Dec 23-29 (closed Dec 25);  UNVERIFIED transcription",
-      "bulk": []
-     }
-    },
-    "best": 0.98,
-    "worst": 0.98,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "noodles, Maggi 560 g",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 2.99,
-      "pack": "560 g; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 2.99,
-    "worst": 2.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "oranges, Cara Cara navel",
-    "basis": "lb",
-    "stores": {
-     "H-E-B": {
-      "ppu": 0.97,
-      "pack": "Ad Dec 25-31 (closed Dec 25);  UNVERIFIED transcription",
-      "bulk": []
-     }
-    },
-    "best": 0.97,
-    "worst": 0.97,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "oranges, Valencia",
-    "basis": "each",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 0.2,
-      "pack": "5 for $1; Christmas Produce Specials Dec 22-28",
-      "bulk": []
-     }
-    },
-    "best": 0.2,
-    "worst": 0.2,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "oranges, navel, each",
-    "basis": "each",
-    "stores": {
-     "Kroger": {
-      "ppu": 4.99,
-      "pack": "Ad Dec 16-29; Cara Cara navel oranges 3 lb bag. UNVERIFIED transcription.",
-      "bulk": []
-     }
-    },
-    "best": 4.99,
-    "worst": 4.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "pasta, 12-16 oz",
-    "basis": "each",
-    "stores": {
-     "Kroger": {
-      "ppu": 1.0,
-      "pack": "Ad Dec 16-29; ; UNVERIFIED transcription",
-      "bulk": []
-     }
-    },
-    "best": 1.0,
-    "worst": 1.0,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "pasta, elbow, 16 oz",
     "basis": "each",
     "stores": {
@@ -6900,6 +6366,21 @@
     },
     "best": 1.36,
     "worst": 1.36,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "pav bhaji",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 6.99,
+      "pack": "Weekday Specials Wednesday; seen Jan 1",
+      "bulk": []
+     }
+    },
+    "best": 6.99,
+    "worst": 6.99,
     "save": 0.0,
     "n": 1
    },
@@ -6940,36 +6421,6 @@
      "World Food Warehouse": {
       "ppu": 2.99,
       "pack": "November Pantry Sale, no end date printed.",
-      "bulk": []
-     }
-    },
-    "best": 2.99,
-    "worst": 2.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "pineapple",
-    "basis": "each",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 1.49,
-      "pack": "Christmas Produce Specials Dec 22-28",
-      "bulk": []
-     }
-    },
-    "best": 1.49,
-    "worst": 1.49,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "pomegranate, jumbo Wonderful",
-    "basis": "each",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 2.99,
-      "pack": "Christmas Produce Specials Dec 22-28",
       "bulk": []
      }
     },
@@ -7039,21 +6490,6 @@
     "n": 1
    },
    {
-    "item": "roti, Desi uncooked",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 4.99,
-      "pack": "Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 4.99,
-    "worst": 4.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "sev puri, Chheda's instant 400 g",
     "basis": "each",
     "stores": {
@@ -7069,32 +6505,17 @@
     "n": 1
    },
    {
-    "item": "shrimp, cooked XL, per lb",
-    "basis": "lb",
+    "item": "shrimp tray, frozen, 11 oz",
+    "basis": "each",
     "stores": {
      "Kroger": {
-      "ppu": 7.99,
-      "pack": "Ad Dec 16-29; 2 lb bag $7.99/lb with card; UNVERIFIED transcription",
+      "ppu": 5.0,
+      "pack": "Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card;  UNVERIFIED transcription, Houston edition unconfirmed",
       "bulk": []
      }
     },
-    "best": 7.99,
-    "worst": 7.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "shrimp, jumbo raw white",
-    "basis": "lb",
-    "stores": {
-     "H-E-B": {
-      "ppu": 6.97,
-      "pack": "Ad Dec 25-31 (closed Dec 25); EZ peel 16-20 ct/lb; UNVERIFIED transcription",
-      "bulk": []
-     }
-    },
-    "best": 6.97,
-    "worst": 6.97,
+    "best": 5.0,
+    "worst": 5.0,
     "save": 0.0,
     "n": 1
    },
@@ -7249,51 +6670,6 @@
     "n": 1
    },
    {
-    "item": "snacks, Idhyam",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 2.5,
-      "pack": "2 for $5; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 2.5,
-    "worst": 2.5,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "snacks, Raju",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 3.0,
-      "pack": "2 for $6; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 3.0,
-    "worst": 3.0,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "snow crab clusters, wild caught, each",
-    "basis": "lb",
-    "stores": {
-     "Kroger": {
-      "ppu": 11.99,
-      "pack": "Ad Dec 16-29; frozen 2 lb box with digital coupon, $11.99/lb. UNVERIFIED transcription.",
-      "bulk": []
-     }
-    },
-    "best": 11.99,
-    "worst": 11.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "soda, Pakola Lychee 250ml",
     "basis": "each",
     "stores": {
@@ -7309,32 +6685,17 @@
     "n": 1
    },
    {
-    "item": "spring mix, organic, 16 oz",
+    "item": "soup, 18-19 oz",
     "basis": "each",
     "stores": {
-     "Aldi": {
-      "ppu": 4.29,
-      "pack": "Ad Dec 23-29 (closed Dec 25);  UNVERIFIED transcription",
+     "Kroger": {
+      "ppu": 1.29,
+      "pack": "Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card;  UNVERIFIED transcription, Houston edition unconfirmed",
       "bulk": []
      }
     },
-    "best": 4.29,
-    "worst": 4.29,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "stuffing mix, 6 oz",
-    "basis": "each",
-    "stores": {
-     "Aldi": {
-      "ppu": 0.78,
-      "pack": "Ad Dec 23-29 (closed Dec 25);  UNVERIFIED transcription",
-      "bulk": []
-     }
-    },
-    "best": 0.78,
-    "worst": 0.78,
+    "best": 1.29,
+    "worst": 1.29,
     "save": 0.0,
     "n": 1
    },
@@ -7429,6 +6790,21 @@
     "n": 1
    },
    {
+    "item": "vada pav 2 pcs",
+    "basis": "each",
+    "stores": {
+     "Big Basket": {
+      "ppu": 5.99,
+      "pack": "Weekday Specials Tuesday; seen Jan 1",
+      "bulk": []
+     }
+    },
+    "best": 5.99,
+    "worst": 5.99,
+    "save": 0.0,
+    "n": 1
+   },
+   {
     "item": "vegetables, frozen, 12 oz",
     "basis": "each",
     "stores": {
@@ -7440,21 +6816,6 @@
     },
     "best": 0.98,
     "worst": 0.98,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "vermicelli, National",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 0.5,
-      "pack": "2 for $1; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 0.5,
-    "worst": 0.5,
     "save": 0.0,
     "n": 1
    },
@@ -7541,46 +6902,6 @@
     "n": 2
    },
    {
-    "item": "mandarins",
-    "basis": "lb",
-    "stores": {
-     "Meat Grinder Market": {
-      "ppu": 1.99,
-      "pack": "Green shelf sign in reel DgViHUZQ9Tt frame 04, read at full res: 'MANDARINS $1.99/LB'",
-      "bulk": []
-     },
-     "World Food Warehouse": {
-      "ppu": 1.49,
-      "pack": "Christmas Produce Specials Dec 22-28",
-      "bulk": []
-     }
-    },
-    "best": 1.49,
-    "worst": 1.99,
-    "save": 0.5,
-    "n": 2
-   },
-   {
-    "item": "potatoes, russet, 5 lb bag",
-    "basis": "each",
-    "stores": {
-     "H-E-B": {
-      "ppu": 1.97,
-      "pack": "Ad Dec 25-31 (closed Dec 25);  UNVERIFIED transcription",
-      "bulk": []
-     },
-     "Walmart": {
-      "ppu": 2.47,
-      "pack": "Walmart online Dec 18 ZIP 77477; 5 lb bag, rollback. UNVERIFIED online price; Sugar Land Hwy 6 shelf price may vary.",
-      "bulk": []
-     }
-    },
-    "best": 1.97,
-    "worst": 2.47,
-    "save": 0.5,
-    "n": 2
-   },
-   {
     "item": "potatoes, russet, 10 lb",
     "basis": "each",
     "stores": {
@@ -7616,77 +6937,17 @@
     "n": 1
    },
    {
-    "item": "baby peeled carrots, 16 oz",
-    "basis": "each",
-    "stores": {
-     "Aldi": {
-      "ppu": 0.89,
-      "pack": "Ad Dec 23-29 (closed Dec 25);  UNVERIFIED transcription",
-      "bulk": []
-     }
-    },
-    "best": 0.89,
-    "worst": 0.89,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "beets",
-    "basis": "lb",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 0.49,
-      "pack": "Christmas Produce Specials Dec 22-28",
-      "bulk": []
-     }
-    },
-    "best": 0.49,
-    "worst": 0.49,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "carrots, jumbo",
-    "basis": "lb",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 0.49,
-      "pack": "Christmas Produce Specials Dec 22-28",
-      "bulk": []
-     }
-    },
-    "best": 0.49,
-    "worst": 0.49,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "carrots, organic whole, 2 lb bag",
-    "basis": "each",
-    "stores": {
-     "Aldi": {
-      "ppu": 0.89,
-      "pack": "Ad Dec 23-29 (closed Dec 25);  UNVERIFIED transcription",
-      "bulk": []
-     }
-    },
-    "best": 0.89,
-    "worst": 0.89,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "catfish fillets",
-    "basis": "lb",
+    "item": "Royal Deko mandarins",
+    "basis": "pack",
     "stores": {
      "H-E-B": {
-      "ppu": 6.97,
-      "pack": "Ad Dec 25-31 (closed Dec 25); Texas catfish; UNVERIFIED transcription",
+      "ppu": 1.97,
+      "pack": "as listed; $; Aggregator; size not evidenced; valid as listed: 2027-01-01 to 2027-01-05",
       "bulk": []
      }
     },
-    "best": 6.97,
-    "worst": 6.97,
+    "best": 1.97,
+    "worst": 1.97,
     "save": 0.0,
     "n": 1
    },
@@ -7706,51 +6967,6 @@
     "n": 1
    },
    {
-    "item": "cucumber, English",
-    "basis": "each",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 0.25,
-      "pack": "4 for $1; Christmas Produce Specials Dec 22-28",
-      "bulk": []
-     }
-    },
-    "best": 0.25,
-    "worst": 0.25,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "cucumbers, English",
-    "basis": "each",
-    "stores": {
-     "Aldi": {
-      "ppu": 0.69,
-      "pack": "Ad Dec 23-29 (closed Dec 25);  UNVERIFIED transcription",
-      "bulk": []
-     }
-    },
-    "best": 0.69,
-    "worst": 0.69,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "eggplant, Italian",
-    "basis": "lb",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 1.49,
-      "pack": "Christmas Produce Specials Dec 22-28",
-      "bulk": []
-     }
-    },
-    "best": 1.49,
-    "worst": 1.49,
-    "save": 0.0,
-    "n": 1
-   },
-   {
     "item": "food pantry distribution (registered clients, by appointment)",
     "basis": "each",
     "stores": {
@@ -7762,66 +6978,6 @@
     },
     "best": 0.0,
     "worst": 0.0,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "fried onion, Memon Brothers 400 g",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 1.99,
-      "pack": "400 gm; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 1.99,
-    "worst": 1.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "garlic naan / tandoori naan, Ashoka family pack",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 5.99,
-      "pack": "family pack; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 5.99,
-    "worst": 5.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "ginger garlic paste, Malka 750 g",
-    "basis": "each",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 2.99,
-      "pack": "750 g; Christmas Grocery Specials Dec 21-27",
-      "bulk": []
-     }
-    },
-    "best": 2.99,
-    "worst": 2.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "gold potatoes, 5 lb bag",
-    "basis": "each",
-    "stores": {
-     "Aldi": {
-      "ppu": 2.49,
-      "pack": "Ad Dec 23-29 (closed Dec 25);  UNVERIFIED transcription",
-      "bulk": []
-     }
-    },
-    "best": 2.49,
-    "worst": 2.49,
     "save": 0.0,
     "n": 1
    },
@@ -7841,32 +6997,47 @@
     "n": 1
    },
    {
-    "item": "green bell pepper",
+    "item": "hilsa fish 1 lb+, free with purchase",
     "basis": "each",
     "stores": {
-     "World Food Warehouse": {
-      "ppu": 0.49,
-      "pack": "Christmas Produce Specials Dec 22-28",
+     "Al Aqsa Bangla Bazaar": {
+      "ppu": 0.0,
+      "pack": "Every Fri-Sun: free with $100+ in-store purchase; flyer seen Jan 1, no end date stated",
       "bulk": []
      }
     },
-    "best": 0.49,
-    "worst": 0.49,
+    "best": 0.0,
+    "worst": 0.0,
     "save": 0.0,
     "n": 1
    },
    {
-    "item": "hilsa fish",
+    "item": "hilsa fish 2-pack up to 3.5 lb, free with purchase",
     "basis": "each",
     "stores": {
      "Al Aqsa Bangla Bazaar": {
-      "ppu": 5.99,
-      "pack": "End of the Year Sale, fish sale starting from $5.99 each (starting price, size not stated); free hilsa Fri-Sun with in-store purchase $100-$300",
+      "ppu": 0.0,
+      "pack": "Every Fri-Sun: free with $450+ in-store purchase; flyer seen Jan 1, no end date stated",
       "bulk": []
      }
     },
-    "best": 5.99,
-    "worst": 5.99,
+    "best": 0.0,
+    "worst": 0.0,
+    "save": 0.0,
+    "n": 1
+   },
+   {
+    "item": "hilsa fish 800-1000 gm, free with purchase",
+    "basis": "each",
+    "stores": {
+     "Al Aqsa Bangla Bazaar": {
+      "ppu": 0.0,
+      "pack": "Every Fri-Sun: free with $350+ in-store purchase; flyer seen Jan 1, no end date stated",
+      "bulk": []
+     }
+    },
+    "best": 0.0,
+    "worst": 0.0,
     "save": 0.0,
     "n": 1
    },
@@ -7901,77 +7072,32 @@
     "n": 1
    },
    {
-    "item": "hilsa fish, free with purchase",
-    "basis": "each",
+    "item": "mandarins",
+    "basis": "lb",
     "stores": {
-     "Al Aqsa Bangla Bazaar": {
-      "ppu": 0.0,
-      "pack": "December Perk Fri-Sun Dec 18-20 and Dec 25-27: FREE hilsa 1 lb or more with $100+ in-store purchase; 2-pack 2.5 lb or more with $200+; 800-1000 gm 2 lb or more with $300+; free cut only",
+     "Meat Grinder Market": {
+      "ppu": 1.99,
+      "pack": "Green shelf sign in reel DgViHUZQ9Tt frame 04, read at full res: 'MANDARINS $1.99/LB'",
       "bulk": []
      }
     },
-    "best": 0.0,
-    "worst": 0.0,
+    "best": 1.99,
+    "worst": 1.99,
     "save": 0.0,
     "n": 1
    },
    {
-    "item": "katla fish",
+    "item": "mandarins, Sumo Citrus",
     "basis": "each",
     "stores": {
-     "Al Aqsa Bangla Bazaar": {
-      "ppu": 5.99,
-      "pack": "End of the Year Sale, fish sale starting from $5.99 each (starting price, size not stated); free hilsa Fri-Sun with in-store purchase $100-$300",
+     "Kroger": {
+      "ppu": 2.49,
+      "pack": "Next ad Dec 30-Jan 5, posted Dec 25; app/digital coupon with card;  UNVERIFIED transcription, Houston edition unconfirmed",
       "bulk": []
      }
     },
-    "best": 5.99,
-    "worst": 5.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "magur fish",
-    "basis": "each",
-    "stores": {
-     "Al Aqsa Bangla Bazaar": {
-      "ppu": 5.99,
-      "pack": "End of the Year Sale, fish sale starting from $5.99 each (starting price, size not stated); free hilsa Fri-Sun with in-store purchase $100-$300",
-      "bulk": []
-     }
-    },
-    "best": 5.99,
-    "worst": 5.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "mandarins, California, 3 lb bag",
-    "basis": "each",
-    "stores": {
-     "Aldi": {
-      "ppu": 2.69,
-      "pack": "Ad Dec 23-29 (closed Dec 25);  UNVERIFIED transcription",
-      "bulk": []
-     }
-    },
-    "best": 2.69,
-    "worst": 2.69,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "mashed potatoes, instant, 4 oz",
-    "basis": "each",
-    "stores": {
-     "Aldi": {
-      "ppu": 1.28,
-      "pack": "Ad Dec 23-29 (closed Dec 25);  UNVERIFIED transcription",
-      "bulk": []
-     }
-    },
-    "best": 1.28,
-    "worst": 1.28,
+    "best": 2.49,
+    "worst": 2.49,
     "save": 0.0,
     "n": 1
    },
@@ -7991,32 +7117,32 @@
     "n": 1
    },
    {
-    "item": "mrigel fish",
+    "item": "mrigel fish up to 3.5 lb, free with purchase",
     "basis": "each",
     "stores": {
      "Al Aqsa Bangla Bazaar": {
-      "ppu": 5.99,
-      "pack": "End of the Year Sale, fish sale starting from $5.99 each (starting price, size not stated); free hilsa Fri-Sun with in-store purchase $100-$300",
+      "ppu": 0.0,
+      "pack": "Every Fri-Sun: free with $150+ in-store purchase; flyer seen Jan 1, no end date stated",
       "bulk": []
      }
     },
-    "best": 5.99,
-    "worst": 5.99,
+    "best": 0.0,
+    "worst": 0.0,
     "save": 0.0,
     "n": 1
    },
    {
-    "item": "opo squash",
-    "basis": "lb",
+    "item": "paneer chilli",
+    "basis": "each",
     "stores": {
-     "World Food Warehouse": {
-      "ppu": 0.59,
-      "pack": "Christmas Produce Specials Dec 22-28",
+     "Big Basket": {
+      "ppu": 8.99,
+      "pack": "Weekday Specials Thursday; seen Jan 1",
       "bulk": []
      }
     },
-    "best": 0.59,
-    "worst": 0.59,
+    "best": 8.99,
+    "worst": 8.99,
     "save": 0.0,
     "n": 1
    },
@@ -8036,17 +7162,17 @@
     "n": 1
    },
    {
-    "item": "personal watermelon",
+    "item": "potatoes, russet, 5 lb bag",
     "basis": "each",
     "stores": {
-     "World Food Warehouse": {
-      "ppu": 2.99,
-      "pack": "Christmas Produce Specials Dec 22-28",
+     "Walmart": {
+      "ppu": 2.47,
+      "pack": "Walmart online Dec 18 ZIP 77477; 5 lb bag, rollback. UNVERIFIED online price; Sugar Land Hwy 6 shelf price may vary.",
       "bulk": []
      }
     },
-    "best": 2.99,
-    "worst": 2.99,
+    "best": 2.47,
+    "worst": 2.47,
     "save": 0.0,
     "n": 1
    },
@@ -8066,62 +7192,17 @@
     "n": 1
    },
    {
-    "item": "red potatoes, 2 lb bag",
-    "basis": "each",
-    "stores": {
-     "H-E-B": {
-      "ppu": 2.97,
-      "pack": "Ad Dec 25-31 (closed Dec 25);  UNVERIFIED transcription",
-      "bulk": []
-     }
-    },
-    "best": 2.97,
-    "worst": 2.97,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "red potatoes, loose, each",
-    "basis": "each",
-    "stores": {
-     "Kroger": {
-      "ppu": 3.99,
-      "pack": "Ad Dec 16-29; red or gold potatoes 5 lb bag. UNVERIFIED transcription.",
-      "bulk": []
-     }
-    },
-    "best": 3.99,
-    "worst": 3.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "rohu fish",
+    "item": "rohu fish 1.5 kg, free with purchase",
     "basis": "each",
     "stores": {
      "Al Aqsa Bangla Bazaar": {
-      "ppu": 5.99,
-      "pack": "End of the Year Sale, fish sale starting from $5.99 each (starting price, size not stated); free hilsa Fri-Sun with in-store purchase $100-$300",
+      "ppu": 0.0,
+      "pack": "Every Fri-Sun: free with $250+ in-store purchase; flyer seen Jan 1, no end date stated",
       "bulk": []
      }
     },
-    "best": 5.99,
-    "worst": 5.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "serrano peppers",
-    "basis": "lb",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 1.49,
-      "pack": "Christmas Produce Specials Dec 22-28",
-      "bulk": []
-     }
-    },
-    "best": 1.49,
-    "worst": 1.49,
+    "best": 0.0,
+    "worst": 0.0,
     "save": 0.0,
     "n": 1
    },
@@ -8137,36 +7218,6 @@
     },
     "best": 0.99,
     "worst": 0.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "squash, butternut or spaghetti",
-    "basis": "lb",
-    "stores": {
-     "Aldi": {
-      "ppu": 0.79,
-      "pack": "Ad Dec 23-29 (closed Dec 25);  UNVERIFIED transcription",
-      "bulk": []
-     }
-    },
-    "best": 0.79,
-    "worst": 0.79,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "tilapia fish",
-    "basis": "each",
-    "stores": {
-     "Al Aqsa Bangla Bazaar": {
-      "ppu": 5.99,
-      "pack": "End of the Year Sale, fish sale starting from $5.99 each (starting price, size not stated); free hilsa Fri-Sun with in-store purchase $100-$300",
-      "bulk": []
-     }
-    },
-    "best": 5.99,
-    "worst": 5.99,
     "save": 0.0,
     "n": 1
    },
@@ -8229,36 +7280,6 @@
     "worst": 0.49,
     "save": 0.0,
     "n": 1
-   },
-   {
-    "item": "yellow onion",
-    "basis": "lb",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 0.39,
-      "pack": "Christmas Produce Specials Dec 22-28",
-      "bulk": []
-     }
-    },
-    "best": 0.39,
-    "worst": 0.39,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "yellow potatoes, bite-size, 24 oz",
-    "basis": "each",
-    "stores": {
-     "Aldi": {
-      "ppu": 2.49,
-      "pack": "Ad Dec 23-29 (closed Dec 25);  UNVERIFIED transcription",
-      "bulk": []
-     }
-    },
-    "best": 2.49,
-    "worst": 2.49,
-    "save": 0.0,
-    "n": 1
    }
   ],
   "Spices & masalas": [
@@ -8319,36 +7340,6 @@
     },
     "best": 4.99,
     "worst": 4.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "coffee, Najjar plain or cardamom 450 g",
-    "basis": "each",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 7.99,
-      "pack": "450 g; Christmas Grocery Specials Dec 21-27",
-      "bulk": []
-     }
-    },
-    "best": 7.99,
-    "worst": 7.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "mustard greens",
-    "basis": "each",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 0.99,
-      "pack": "Christmas Produce Specials Dec 22-28",
-      "bulk": []
-     }
-    },
-    "best": 0.99,
-    "worst": 0.99,
     "save": 0.0,
     "n": 1
    },
@@ -8516,66 +7507,6 @@
     "worst": 0.99,
     "save": 0.0,
     "n": 1
-   },
-   {
-    "item": "spice mix, Malka recipe, all flavors",
-    "basis": "each",
-    "stores": {
-     "World Food Warehouse": {
-      "ppu": 0.99,
-      "pack": "all flavors; Christmas Grocery Specials Dec 21-27",
-      "bulk": []
-     }
-    },
-    "best": 0.99,
-    "worst": 0.99,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "spice, MDH all spice 100 g",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 2.0,
-      "pack": "100 gm, 2 for $4; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 2.0,
-    "worst": 2.0,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "sugar, brown or powdered, Kroger, 2 lb",
-    "basis": "each",
-    "stores": {
-     "Kroger": {
-      "ppu": 2.0,
-      "pack": "Ad Dec 16-29; 2 lb. UNVERIFIED transcription.",
-      "bulk": []
-     }
-    },
-    "best": 2.0,
-    "worst": 2.0,
-    "save": 0.0,
-    "n": 1
-   },
-   {
-    "item": "tamarind slab, Aeroplane 500 g",
-    "basis": "each",
-    "stores": {
-     "Big Basket": {
-      "ppu": 3.99,
-      "pack": "500 g; Christmas Sale Dec 18-28",
-      "bulk": []
-     }
-    },
-    "best": 3.99,
-    "worst": 3.99,
-    "save": 0.0,
-    "n": 1
    }
   ]
  },
@@ -8606,7 +7537,7 @@
    }
   },
   {
-   "item": "chicken leg quarters, cut up",
+   "item": "chicken leg quarters cut up",
    "basis": "lb",
    "qty": 3,
    "stores": {
@@ -8637,22 +7568,6 @@
    "stores": {
     "World Food Warehouse": 32.64
    }
-  },
-  {
-   "item": "yellow onion",
-   "basis": "lb",
-   "qty": 5,
-   "stores": {
-    "World Food Warehouse": 1.95
-   }
-  },
-  {
-   "item": "ginger garlic paste, Malka 750 g",
-   "basis": "each",
-   "qty": 1,
-   "stores": {
-    "World Food Warehouse": 2.99
-   }
   }
  ],
  "basket_per_store": {
@@ -8673,11 +7588,11 @@
    "n": 1
   },
   "World Food Warehouse": {
-   "total": 39.95,
-   "n": 4
+   "total": 35.01,
+   "n": 2
   }
  },
- "basket_split_total": 88.03,
- "basket_items_found": 9,
+ "basket_split_total": 83.09,
+ "basket_items_found": 7,
  "basket_items": 12
 }

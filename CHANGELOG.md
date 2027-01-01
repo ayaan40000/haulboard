@@ -2,6 +2,11 @@
 
 All notable deployments of the public HaulBoard page. Weekly content refreshes (new prices and deals) happen every Friday and are summarised in the commit message; this log tracks structural and feature changes.
 
+## 2027-01-01 — Weekly refresh (Friday, New Year's Day)
+- Pi sweep Jan 1 morning: most halal weekend flyers not yet posted; Papa Mart Holiday Sale and Meat Grinder brisket $2.99/lb ended Dec 31 (filed as history). Al Aqsa free-fish tiers every Fri-Sun, Big Basket Swad yogurt $2.79/2 lb, Hala open New Year regular hours. Prime Bazaar counter re-verified Jan 1 (leg quarters 40 lb box $34.99 as-is, goat/lamb $10.99/lb). H-E-B/Kroger/Aldi ads to Jan 5 (Aldi closed Jan 1), UNVERIFIED transcriptions labelled. DB 2949 prices.
+- Coupons: 18-deal shortlist, Top 5 (CVS true roll net $4.45, Target Circle basket, DG owner $10/$40 SIDFM UNVERIFIED, CVS Eucerin+Ibotta, Walgreens RR roll); public DG $5/$25 live Jan 2 — do not clip, it blocks the owner $10/$40. Events Jan 1-22 (21 rows). January budgets reset ($0 food / $0 household, receipt-only).
+- OWNER CALL still pending: Kroger pork shoulder $1.99/lb in Top Picks, now labelled NON-HALAL in the pick itself until the owner rules keep/remove. Initial validate FAIL (2 data-item formats) fixed same run; final validate/lean/tracks PASS, tests 31/31.
+
 ## 2026-12-30 — E1001 data refresh (manual seed)
 - `data/e1001.json` regenerated locally via `tools/update_e1001.py --seed-local` (TickTick + Google Calendar, titles/dates only): generatedAt 2026-12-30 16:17 CT, 55 tasks, 26 events. Previous seed was Dec 20; the Actions workflow still needs its repo secrets (`TICKTICK_TOKEN`, `GCAL_ICAL_URL`) for automatic 15-minute refresh.
 

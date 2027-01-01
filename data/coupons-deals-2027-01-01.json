@@ -1,0 +1,1051 @@
+{
+ "week": "2027-01-01",
+ "store_tips": {
+  "Dollar General": "Your account coupon is $10 off $40 (SIDFM: Sales -> Instant savings -> DG store coupons -> F-slot basket coupon -> Manufacturer coupons last; threshold base is after S+I+D). Public $5 off $25 for Sat Jan 2 is confirmed live - do NOT clip it when running a $10/$40 basket, the smallest clipped basket coupon fires first and blocks it. Verify $10/$40 presence/expiry and digital types in myDG; identical items, exact size/SKU for multi-buys.",
+  "CVS": "Clip ExtraCare digitals before checkout; ExtraBucks from one transaction spend in the next, never the same one - run roll sequences as separate transactions in order. Deals end Sat Jan 2. Activate Ibotta offers BEFORE purchase where named; checked-none evidenced for Colgate/Crest/Burt's Bees this week.",
+  "Walgreens": "Clip myWalgreens digitals first; Register Rewards earned in one transaction roll into the next. Booster $5/$10/$25 WCash expired Dec 31 - booster scenarios excluded. Deals end Sat Jan 2.",
+  "Kroger": "Digital coupons are aggregator transcriptions (UNVERIFIED) - clip and confirm in the Kroger app for the Stafford store. Ad Dec 30-Jan 5; 3-day sale ends Fri Jan 1. Meat is not halal-sourced unless stated; pork is non-halal, price context only.",
+  "H-E-B": "Clip Combo Loco / digital coupons in the My H-E-B app before checkout; identical items for multi-buys. Combo Locos mostly expire Jan 5; P&G basket coupons expire Jan 12. Shelf prices marked prep screenshot were not re-retrieved Jan 1 - verify in store/app. Pork sausage/bacon combos skipped (halal).",
+  "Target": "Save Target Circle coupons in the Target app before checkout and verify each loaded. Spend $50 home care, get $15 GiftCard (later purchase) through Jan 2; household budget check before buying.",
+  "Walmart": "Walmart Cash / Ibotta offers are in-app and account-specific - activate BEFORE purchase, never both on an Ibotta-powered offer. No coupon gallery exists.",
+  "Aldi": "Aldi has no coupons - shelf prices only, no clipping. Aldi closed New Year's Day Jan 1 (chain-level, UNVERIFIED), reopening Jan 2; verify Stafford hours."
+ },
+ "deals": [
+  {
+   "id": "cvs-true-roll-colgate-crest-burts",
+   "store": "CVS",
+   "title": "True roll: 2x Colgate Optic White Advanced 3.2 oz identical; 3x Crest 3D White 2.4 oz identical; 2x Burt's Bees Hydrating Sheet Mask identical",
+   "kind": "scenario",
+   "items": [
+    {
+     "qty": 2,
+     "name": "Colgate Optic White Advanced 3.2 oz identical",
+     "price_each": 6.0
+    },
+    {
+     "qty": 3,
+     "name": "Crest 3D White 2.4 oz identical",
+     "price_each": 3.99
+    },
+    {
+     "qty": 2,
+     "name": "Burt's Bees Hydrating Sheet Mask identical",
+     "price_each": 3.49
+    }
+   ],
+   "coupons": [
+    {
+     "id": "cvs-true-roll-colgate-crest-burts-c1",
+     "label": "$6 off 2 Colgate Optic White Advanced 3.2 oz (exp 1/2)",
+     "type": "digital manufacturer",
+     "clip_before": true,
+     "where": "CVS app"
+    },
+    {
+     "id": "cvs-true-roll-colgate-crest-burts-c2",
+     "label": "$5 off 3 Crest 3D White 2.4 oz",
+     "type": "digital manufacturer",
+     "clip_before": true,
+     "where": "CVS app"
+    },
+    {
+     "id": "cvs-true-roll-colgate-crest-burts-c3",
+     "label": "$1.50 off 2 Burt's Bees Hydrating Sheet Mask",
+     "type": "digital manufacturer",
+     "clip_before": true,
+     "where": "CVS app"
+    }
+   ],
+   "pay": 8.45,
+   "get_back": 4.0,
+   "get_back_label": "ExtraBucks remaining after txn 3 ($5 txn1 and $5 txn2 rolled in)",
+   "net": 4.45,
+   "verified": true,
+   "conditions": "Identical items each multi-buy; limits 1 each; substitutions: Crest Pro-Health Advanced Mouthwash 16.9 oz $3.99 in txn2 (same $5/3 + $5 ECB). Ibotta/Fetch/C51/Shopkick: checked-none evidenced for these items. Clips: CVS app digitals before shopping: $6/2 Colgate (exp 1/2), $5/3 Crest, $1.50/2 Burt's Bees; ExtraCare required. Shelf: $12.00 + $11.97 + $6.98 = $30.95. Final: OOP $8.45, net $4.45 for 7 items ($0.64 ea) before tax, $4 ECB remaining. Rewards: $5 ExtraBucks txn1, $5 ECB txn2, $4 ECB left after txn3 (later purchase, not off same txn). Validity: 2026-12-27 to 2027-01-02. VERIFIED. Identical items for every multi-buy, exact size/SKU as listed.",
+   "credit": "DealMama",
+   "source_url": "https://dealmama.com/2026/12/cvs-best-deals-12-27-1-2/",
+   "activate": [],
+   "transactions": [
+    {
+     "label": "Transaction 1",
+     "items": [
+      {
+       "qty": 2,
+       "name": "Colgate Optic White Advanced 3.2 oz identical",
+       "price_each": 6.0
+      }
+     ],
+     "coupons": [
+      {
+       "id": "cvs-true-roll-colgate-crest-burts-1-c1",
+       "label": "$6 off 2 Colgate (exp 1/2)",
+       "type": "digital manufacturer",
+       "clip_before": true,
+       "where": "CVS app"
+      }
+     ],
+     "shelf_total": 12.0,
+     "pay": 6.0,
+     "get_back": 5.0,
+     "get_back_label": "ExtraBucks",
+     "net": 1.0
+    },
+    {
+     "label": "Transaction 2",
+     "items": [
+      {
+       "qty": 3,
+       "name": "Crest 3D White 2.4 oz identical",
+       "price_each": 3.99
+      }
+     ],
+     "coupons": [
+      {
+       "id": "cvs-true-roll-colgate-crest-burts-2-c1",
+       "label": "$5 off 3 Crest",
+       "type": "digital manufacturer",
+       "clip_before": true,
+       "where": "CVS app"
+      }
+     ],
+     "shelf_total": 11.97,
+     "pay": 1.97,
+     "get_back": 5.0,
+     "get_back_label": "ExtraBucks",
+     "net": -3.03,
+     "roll_in": 5.0,
+     "roll_in_label": "ExtraBucks from Transaction 1"
+    },
+    {
+     "label": "Transaction 3",
+     "items": [
+      {
+       "qty": 2,
+       "name": "Burt's Bees Hydrating Sheet Mask identical",
+       "price_each": 3.49
+      }
+     ],
+     "coupons": [
+      {
+       "id": "cvs-true-roll-colgate-crest-burts-3-c1",
+       "label": "$1.50 off 2 Burt's Bees",
+       "type": "digital manufacturer",
+       "clip_before": true,
+       "where": "CVS app"
+      }
+     ],
+     "shelf_total": 6.98,
+     "pay": 0.48,
+     "get_back": 4.0,
+     "get_back_label": "ExtraBucks (remaining)",
+     "net": -3.52,
+     "roll_in": 5.0,
+     "roll_in_label": "ExtraBucks from Transaction 2"
+    }
+   ],
+   "subs": [],
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-02",
+   "creator": "DealMama",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "cvs-true-roll-colgate-crest-burts",
+   "shelf_total": 30.95,
+   "rank": 1,
+   "pick": 1,
+   "pick_reason": "Top 5 #1: OOP $8.45, net $4.45 for 7 items ($0.64 ea) before tax, $4 ECB remaining; valid to 2027-01-02; VERIFIED."
+  },
+  {
+   "id": "target-home-care-50-15gc",
+   "store": "Target",
+   "title": "Home-care basket 8 items: Febreze Scent Booster Plug; Snuggle Fabric Softener 66 oz; Febreze Bathroom 2 ct; Febreze Car Vent Clip 2 ct; Mr. Clean Multi-Surface 41 oz; Dawn Platinum EZ-Squeeze 24 oz; Mr. Clean Magic Eraser 2 ct; Downy Unstopables Beads 4.8 oz",
+   "kind": "scenario",
+   "items": [
+    {
+     "qty": 1,
+     "name": "Febreze Scent Booster Plug",
+     "price_each": 10.19
+    },
+    {
+     "qty": 1,
+     "name": "Snuggle Fabric Softener 66 oz",
+     "price_each": 7.19
+    },
+    {
+     "qty": 1,
+     "name": "Febreze Bathroom 2 ct",
+     "price_each": 5.99
+    },
+    {
+     "qty": 1,
+     "name": "Febreze Car Vent Clip 2 ct",
+     "price_each": 5.99
+    },
+    {
+     "qty": 1,
+     "name": "Mr. Clean Multi-Surface 41 oz",
+     "price_each": 5.99
+    },
+    {
+     "qty": 1,
+     "name": "Dawn Platinum EZ-Squeeze 24 oz",
+     "price_each": 4.99
+    },
+    {
+     "qty": 1,
+     "name": "Mr. Clean Magic Eraser 2 ct",
+     "price_each": 4.99
+    },
+    {
+     "qty": 1,
+     "name": "Downy Unstopables Beads 4.8 oz",
+     "price_each": 4.99
+    }
+   ],
+   "coupons": [
+    {
+     "id": "target-home-care-50-15gc-c1",
+     "label": "$5 Febreze Air Care Circle coupon",
+     "type": "store",
+     "clip_before": true,
+     "where": "Target app"
+    },
+    {
+     "id": "target-home-care-50-15gc-c2",
+     "label": "$2 Snuggle Circle coupon",
+     "type": "manufacturer",
+     "clip_before": true,
+     "where": "Target app"
+    },
+    {
+     "id": "target-home-care-50-15gc-c3",
+     "label": "$3 Febreze Small Spaces/Bathroom Circle coupon",
+     "type": "manufacturer",
+     "clip_before": true,
+     "where": "Target app"
+    },
+    {
+     "id": "target-home-care-50-15gc-c4",
+     "label": "$3 Febreze Air Care Circle coupon (second, must also be in account)",
+     "type": "manufacturer",
+     "clip_before": true,
+     "where": "Target app"
+    },
+    {
+     "id": "target-home-care-50-15gc-c5",
+     "label": "$2 Mr. Clean Circle coupon",
+     "type": "manufacturer",
+     "clip_before": true,
+     "where": "Target app"
+    },
+    {
+     "id": "target-home-care-50-15gc-c6",
+     "label": "$2 Dawn Circle coupon",
+     "type": "manufacturer",
+     "clip_before": true,
+     "where": "Target app"
+    },
+    {
+     "id": "target-home-care-50-15gc-c7",
+     "label": "$2 Magic Eraser Circle coupon",
+     "type": "manufacturer",
+     "clip_before": true,
+     "where": "Target app"
+    },
+    {
+     "id": "target-home-care-50-15gc-c8",
+     "label": "$2 Downy Circle coupon",
+     "type": "manufacturer",
+     "clip_before": true,
+     "where": "Target app"
+    }
+   ],
+   "pay": 29.32,
+   "get_back": 15.0,
+   "get_back_label": "Target GiftCard (spend $50 home care, later purchase)",
+   "net": 14.32,
+   "verified": true,
+   "conditions": "$50 counted before coupons per source; confirm GiftCard triggers in cart/register; household budget check before buying. Update vs prep: Circle stack IS evidenced Dec 31, contrary to Dec 29 no-stack note. Clips: Target app Circle coupons before shopping: $5 Febreze Air Care, $2 Snuggle, $3 Febreze Small Spaces/Bathroom, $3 Febreze Air Care, $2 Mr. Clean, $2 Dawn, $2 Magic Eraser, $2 Downy (verify each loaded; two Febreze Air Care coupons must both be in account). Shelf: $50.32 subtotal ($10.19+$7.19+$5.99+$5.99+$5.99+$4.99+$4.99+$4.99). Final: Pay $29.32, net $14.32 after GiftCard ($13.60 only with Target Circle Card 5%, not assumed). Rewards: $15 Target GiftCard for spend $50 home care (later purchase). Validity: through 2027-01-02. VERIFIED. Identical items for every multi-buy, exact size/SKU as listed.",
+   "credit": "DealMama",
+   "source_url": "https://dealmama.com/2026/12/50-32-worth-of-febreze-snuggle-mr-clean-dawn-downy-for-13-60-at-target/",
+   "activate": [],
+   "transactions": [],
+   "subs": [],
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-02",
+   "creator": "DealMama",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "target-home-care-50-15gc",
+   "shelf_total": 50.32,
+   "rank": 2,
+   "pick": 2,
+   "pick_reason": "Top 5 #2: Pay $29.32, net $14.32 after GiftCard ($13.60 only with Target Circle Card 5%, not assumed); valid to 2027-01-02; VERIFIED."
+  },
+  {
+   "id": "dg-owner-10off40-sidfm-basket",
+   "store": "Dollar General",
+   "title": "Owner $10/$40 SIDFM basket: 4x General Mills cereal same variety/size 8.9-12.5 oz identical (must-buy-4); 2x Tide PODS 14 ct identical; 1x Gain Flings 60 ct (or Gain liquid 99-152 oz); 1x Scott Comfort Plus 12 Family Rolls; 3x 2-liter soda must-buy-3",
+   "kind": "scenario",
+   "items": [
+    {
+     "qty": 4,
+     "name": "General Mills cereal same variety/size 8.9-12.5 oz identical (must-buy-4, 4 for $8.00)",
+     "price_each": 2.0
+    },
+    {
+     "qty": 2,
+     "name": "Tide PODS 14 ct identical",
+     "price_each": 5.0
+    },
+    {
+     "qty": 1,
+     "name": "Gain Flings 60 ct (or Gain liquid 99-152 oz)",
+     "price_each": 15.95
+    },
+    {
+     "qty": 1,
+     "name": "Scott Comfort Plus 12 Family Rolls",
+     "price_each": 4.75
+    },
+    {
+     "qty": 3,
+     "name": "2-liter soda, must-buy-3 (3 for $6.00) - padding item",
+     "price_each": 2.0
+    }
+   ],
+   "coupons": [
+    {
+     "id": "dg-owner-10off40-sidfm-basket-c1",
+     "label": "Owner $10 off $40 ONLY - do NOT clip public $5/$25 (clipping it blocks $10/$40)",
+     "type": "store basket",
+     "clip_before": true,
+     "where": "myDG"
+    },
+    {
+     "id": "dg-owner-10off40-sidfm-basket-c2",
+     "label": "$3 buy-2 Tide/Downy/Bounce digital",
+     "type": "digital (type to verify in myDG)",
+     "clip_before": true,
+     "where": "myDG"
+    },
+    {
+     "id": "dg-owner-10off40-sidfm-basket-c3",
+     "label": "$3 Gain digital",
+     "type": "digital (type to verify in myDG)",
+     "clip_before": true,
+     "where": "myDG"
+    }
+   ],
+   "pay": 28.7,
+   "get_back": 0,
+   "get_back_label": "none evidenced",
+   "net": 28.7,
+   "verified": false,
+   "conditions": "SIDFM: Sales $44.70, Instant $0 evidenced, DG store $0 evidenced, threshold base $44.70 >= $40, F-slot -$10, manufacturer last -$6. If either $3 digital is DG store type it moves before F; worst-case base still >=$40 with soda, OOP unchanged. Soda is padding (without it $38.70 fails). Verify $10/$40 presence/expiry, digital types, identical-SKU cereal pricing at Stafford store. Ibotta/Fetch: checked-none evidenced. Clips: myDG: owner $10/$40 ONLY - do NOT clip public $5/$25 (confirmed live for Sat Jan 2 by Freebie Guy/KCL; clipping it blocks $10/$40); $3 buy-2 Tide/Downy/Bounce digital; $3 Gain digital. Shelf: $44.70 sale prices ($8.00+$10.00+$15.95+$4.75+$6.00). Final: OOP $28.70 before tax for 11 items if digital types as assumed. Rewards: none evidenced. Validity: ad 2026-12-27 to 2027-01-02; $10/$40 expiry to confirm in myDG. UNVERIFIED - confirm in app/at register before buying. Identical items for every multi-buy, exact size/SKU as listed.",
+   "credit": "HaulBoard prep (owner $10/$40); Freebie Guy/Krazy Coupon Lady confirm public $5/$25",
+   "source_url": "https://thefreebieguy.com/dollar-general-saturday-scenarios-list/",
+   "activate": [],
+   "transactions": [],
+   "subs": [],
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-02",
+   "creator": "HaulBoard prep (owner $10/$40); Freebie Guy/Krazy Coupon Lady confirm public $5/$25",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "dg-owner-10off40-sidfm-basket",
+   "shelf_total": 44.7,
+   "rank": 3,
+   "pick": 3,
+   "pick_reason": "Top 5 #3: OOP $28.70 before tax for 11 items if digital types as assumed; valid to 2027-01-02; UNVERIFIED."
+  },
+  {
+   "id": "cvs-eucerin-lotion-5oz",
+   "store": "CVS",
+   "title": "Eucerin Intensive Repair Lotion 5 oz x1",
+   "kind": "deal",
+   "items": [
+    {
+     "qty": 1,
+     "name": "Eucerin Intensive Repair Lotion 5 oz",
+     "price_each": 6.99
+    }
+   ],
+   "coupons": [
+    {
+     "id": "cvs-eucerin-lotion-5oz-c1",
+     "label": "$5 off 1 Select Skincare Brands digital (expires 1/2)",
+     "type": "digital manufacturer",
+     "clip_before": true,
+     "where": "CVS app"
+    }
+   ],
+   "pay": 1.99,
+   "get_back": 3.0,
+   "get_back_label": "Ibotta after receipt",
+   "net": -1.01,
+   "verified": true,
+   "conditions": "Ibotta amount/availability varies by account; check app first. Do not also count same $5 skincare digital in another basket. Clips: CVS app $5/1 Select Skincare Brands digital (expires 1/2); activate $3/1 Eucerin Ibotta BEFORE purchase (name-only, no creator link extracted). Shelf: $6.99. Final: Pay $1.99, net free + $1.01 moneymaker if Ibotta credits. Rewards: $3 Ibotta after receipt. Validity: through 2027-01-02 (digital expiry). VERIFIED. Identical items for every multi-buy, exact size/SKU as listed.",
+   "credit": "DealMama",
+   "source_url": "https://dealmama.com/2026/12/cvs-best-deals-12-27-1-2/",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "$3/1 Eucerin - activate BEFORE purchase (name-only, no creator link extracted; varies by account)"
+    }
+   ],
+   "transactions": [],
+   "subs": [],
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-02",
+   "creator": "DealMama",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "cvs-eucerin-lotion-5oz",
+   "shelf_total": 6.99,
+   "rank": 4,
+   "pick": 4,
+   "pick_reason": "Top 5 #4: Pay $1.99, net free + $1.01 moneymaker if Ibotta credits; valid to 2027-01-02; VERIFIED."
+  },
+  {
+   "id": "walgreens-colgate-crest-scope-roll",
+   "store": "Walgreens",
+   "title": "Friday fallback (booster expired 2026-12-31): 2x Colgate Optic White Advanced 3.2 oz identical; then 3x Crest Scope Outlast Mouthwash 1 L identical",
+   "kind": "scenario",
+   "items": [
+    {
+     "qty": 2,
+     "name": "Colgate Optic White Advanced 3.2 oz identical",
+     "price_each": 6.0
+    },
+    {
+     "qty": 3,
+     "name": "Crest Scope Outlast Mouthwash 1 L identical",
+     "price_each": 5.0
+    }
+   ],
+   "coupons": [
+    {
+     "id": "walgreens-colgate-crest-scope-roll-c1",
+     "label": "$6 off 2 Colgate digital",
+     "type": "digital manufacturer",
+     "clip_before": true,
+     "where": "Walgreens app"
+    }
+   ],
+   "pay": 16.0,
+   "get_back": 7.0,
+   "get_back_label": "Register Rewards earned txn2 ($5 RR txn1 rolled into txn2)",
+   "net": 9.0,
+   "verified": true,
+   "conditions": "Identical items; check RR terms at register before rolling into Crest txn; if RR cannot apply, pay txns separately (net unchanged, OOP $21). Ibotta/Fetch: checked-none evidenced. Clips: Walgreens app $6/2 Colgate digital before shopping; myWalgreens required. Shelf: $12.00 + $15.00 = $27.00. Final: OOP $16.00 total, net $9.00 for 5 items ($1.80 ea) after $7 RR, before tax. Rewards: $5 Register Rewards txn1 rolled into txn2; $7 RR earned txn2 (later purchase). Validity: 2026-12-27 to 2027-01-02; booster scenarios excluded (expired Dec 31). VERIFIED. Identical items for every multi-buy, exact size/SKU as listed.",
+   "credit": "DealMama",
+   "source_url": "https://dealmama.com/2026/12/walgreens-best-deals-12-27-1-2/",
+   "activate": [],
+   "transactions": [
+    {
+     "label": "Transaction 1",
+     "items": [
+      {
+       "qty": 2,
+       "name": "Colgate Optic White Advanced 3.2 oz identical",
+       "price_each": 6.0
+      }
+     ],
+     "coupons": [
+      {
+       "id": "walgreens-colgate-crest-scope-roll-1-c1",
+       "label": "$6 off 2 Colgate digital",
+       "type": "digital manufacturer",
+       "clip_before": true,
+       "where": "Walgreens app"
+      }
+     ],
+     "shelf_total": 12.0,
+     "pay": 6.0,
+     "get_back": 5.0,
+     "get_back_label": "Register Rewards",
+     "net": 1.0
+    },
+    {
+     "label": "Transaction 2",
+     "items": [
+      {
+       "qty": 3,
+       "name": "Crest Scope Outlast Mouthwash 1 L identical",
+       "price_each": 5.0
+      }
+     ],
+     "coupons": [],
+     "shelf_total": 15.0,
+     "pay": 10.0,
+     "get_back": 7.0,
+     "get_back_label": "Register Rewards",
+     "net": 3.0,
+     "roll_in": 5.0,
+     "roll_in_label": "Register Rewards from Transaction 1"
+    }
+   ],
+   "subs": [],
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-02",
+   "creator": "DealMama",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "walgreens-colgate-crest-scope-roll",
+   "shelf_total": 27.0,
+   "rank": 5,
+   "pick": 5,
+   "pick_reason": "Top 5 #5: OOP $16.00 total, net $9.00 for 5 items ($1.80 ea) after $7 RR, before tax; valid to 2027-01-02; VERIFIED."
+  },
+  {
+   "id": "cvs-covergirl-blush-bogo50",
+   "store": "CVS",
+   "title": "CoverGirl Cheek Blush x2 identical (BOGO 50% off)",
+   "kind": "deal",
+   "items": [
+    {
+     "qty": 2,
+     "name": "CoverGirl Cheek Blush identical (BOGO 50% off; pay $10.19 for 2)",
+     "price_each": 6.79
+    }
+   ],
+   "coupons": [],
+   "pay": 10.19,
+   "get_back": 11.0,
+   "get_back_label": "$3 ExtraBucks wyb 2 + $8 Ibotta if credited",
+   "net": -0.81,
+   "verified": true,
+   "conditions": "Ibotta varies by account, verify limit 2 in app before buying. Clips: Activate 2x $4/1 CoverGirl Ibotta BEFORE purchase (name-only); ExtraCare. Shelf: $6.79 ea, pay $10.19 for 2. Final: Net free + $0.81 total moneymaker per source math if both Ibotta credit. Rewards: $3 ExtraBucks wyb 2 limit 1 + $8 Ibotta if credited. Validity: 2026-12-27 to 2027-01-02. VERIFIED. Identical items for every multi-buy, exact size/SKU as listed.",
+   "credit": "DealMama",
+   "source_url": "https://dealmama.com/2026/12/cvs-best-deals-12-27-1-2/",
+   "activate": [
+    {
+     "app": "Ibotta",
+     "label": "2x $4/1 CoverGirl - activate BEFORE purchase (name-only; verify limit 2)"
+    }
+   ],
+   "transactions": [],
+   "subs": [],
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-02",
+   "creator": "DealMama",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "cvs-covergirl-blush-bogo50",
+   "shelf_total": 13.58,
+   "rank": 6
+  },
+  {
+   "id": "kroger-eggs-18ct-digital",
+   "store": "Kroger",
+   "title": "Kroger Large Grade A Eggs 18 ct",
+   "kind": "deal",
+   "items": [
+    {
+     "qty": 1,
+     "name": "Kroger Large Grade A Eggs 18 ct",
+     "price_each": 2.29
+    }
+   ],
+   "coupons": [
+    {
+     "id": "kroger-eggs-18ct-digital-c1",
+     "label": "Weekly digital price $2.29, limit 5 per transaction",
+     "type": "digital",
+     "clip_before": true,
+     "where": "Kroger app"
+    }
+   ],
+   "pay": 2.29,
+   "get_back": 0,
+   "get_back_label": "none",
+   "net": 2.29,
+   "verified": false,
+   "conditions": "Aggregator UNVERIFIED per LITE; confirm in Kroger app for Stafford store. Clips: Kroger app weekly digital, limit 5 per transaction; clip in app. Shelf: digital price $2.29 (shelf not retrieved). Final: $2.29. Rewards: none. Validity: 2026-12-30 to 2027-01-05. UNVERIFIED - confirm in app/at register before buying. Identical items for every multi-buy, exact size/SKU as listed.",
+   "credit": "Southern Savers",
+   "source_url": "https://www.southernsavers.com/kroger-weekly-ad-12-30-1-5/",
+   "activate": [],
+   "transactions": [],
+   "subs": [],
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-01-05",
+   "creator": "Southern Savers",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "kroger-eggs-18ct-digital",
+   "shelf_total": 2.29,
+   "rank": 7
+  },
+  {
+   "id": "kroger-sargento-shredded-3day",
+   "store": "Kroger",
+   "title": "Sargento Shredded Cheese 5-8 oz (Southern Savers lists 6-8 oz) or Mighty Bites 2.8 oz; also 3-day: Coca-Cola/Pepsi/7UP 2 L $0.99, green cabbage $0.69/lb",
+   "kind": "deal",
+   "items": [
+    {
+     "qty": 1,
+     "name": "Sargento Shredded Cheese 5-8 oz (Southern Savers lists 6-8 oz) or Mighty Bites 2.8 oz",
+     "price_each": 1.99
+    }
+   ],
+   "coupons": [
+    {
+     "id": "kroger-sargento-shredded-3day-c1",
+     "label": "3-day sale price, limit 5; also Coca-Cola/Pepsi/7UP 2 L $0.99 and green cabbage $0.69/lb",
+     "type": "sale",
+     "clip_before": true,
+     "where": "Kroger card/app"
+    }
+   ],
+   "pay": 1.99,
+   "get_back": 0,
+   "get_back_label": "none",
+   "net": 1.99,
+   "verified": false,
+   "conditions": "Aggregator UNVERIFIED; size range discrepancy noted, verify exact SKU in app. Nathan's franks skipped (halal unverified). Clips: Kroger card/app; 3-day sale Wed-Fri only. Shelf: $1.99 cheese, limit 5. Final: $1.99. Rewards: none. Validity: 3-day sale ends Fri 2027-01-01. UNVERIFIED - confirm in app/at register before buying. Identical items for every multi-buy, exact size/SKU as listed.",
+   "credit": "iHeartKroger",
+   "source_url": "https://www.iheartkroger.com/kroger-ad-coupons-week-of-12-30-to-1-5/",
+   "activate": [],
+   "transactions": [],
+   "subs": [],
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-01-01",
+   "creator": "iHeartKroger",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "kroger-sargento-shredded-3day",
+   "shelf_total": 1.99,
+   "rank": 8
+  },
+  {
+   "id": "kroger-cottonelle-viva-digital",
+   "store": "Kroger",
+   "title": "Cottonelle Bath Tissue 12 mega rolls or Viva Paper Towels 8 double rolls",
+   "kind": "deal",
+   "items": [
+    {
+     "qty": 1,
+     "name": "Cottonelle Bath Tissue 12 mega rolls or Viva Paper Towels 8 double rolls",
+     "price_each": 8.99
+    }
+   ],
+   "coupons": [
+    {
+     "id": "kroger-cottonelle-viva-digital-c1",
+     "label": "eCoupon digital price $8.99, limit 5 per transaction",
+     "type": "digital",
+     "clip_before": true,
+     "where": "Kroger app"
+    }
+   ],
+   "pay": 8.99,
+   "get_back": 0,
+   "get_back_label": "none",
+   "net": 8.99,
+   "verified": false,
+   "conditions": "Aggregator UNVERIFIED; clip in app, household budget check. Clips: Kroger app eCoupon, limit 5 per transaction. Shelf: digital price $8.99 (shelf not retrieved). Final: $8.99. Rewards: none. Validity: 2026-12-30 to 2027-01-05. UNVERIFIED - confirm in app/at register before buying. Identical items for every multi-buy, exact size/SKU as listed.",
+   "credit": "Southern Savers",
+   "source_url": "https://www.southernsavers.com/kroger-weekly-ad-12-30-1-5/",
+   "activate": [],
+   "transactions": [],
+   "subs": [],
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-01-05",
+   "creator": "Southern Savers",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "kroger-cottonelle-viva-digital",
+   "shelf_total": 8.99,
+   "rank": 9
+  },
+  {
+   "id": "kroger-kettle-chips-digital",
+   "store": "Kroger",
+   "title": "Kettle Brand Potato Chips 6-7.5 oz (alt: Planters Peanuts 16 oz $3.49 - $1.50 digital = $1.99)",
+   "kind": "deal",
+   "items": [
+    {
+     "qty": 1,
+     "name": "Kettle Brand Potato Chips 6-7.5 oz",
+     "price_each": 2.99
+    }
+   ],
+   "coupons": [
+    {
+     "id": "kroger-kettle-chips-digital-c1",
+     "label": "$1/1 Super Saver digital, use up to 5x in a single transaction",
+     "type": "digital manufacturer",
+     "clip_before": true,
+     "where": "Kroger app"
+    }
+   ],
+   "pay": 1.99,
+   "get_back": 0,
+   "get_back_label": "none",
+   "net": 1.99,
+   "verified": false,
+   "conditions": "Aggregator UNVERIFIED; clip in app. Clips: Kroger app $1/1 Super Saver digital, use up to 5x single transaction. Shelf: $2.99 (reg $4.19). Final: $1.99. Rewards: none. Validity: through 2027-01-05. UNVERIFIED - confirm in app/at register before buying. Identical items for every multi-buy, exact size/SKU as listed.",
+   "credit": "iHeartKroger",
+   "source_url": "https://www.iheartkroger.com/kettle-brand-potato-chips-are-just-1-99-at-kroger-17/",
+   "activate": [],
+   "transactions": [],
+   "subs": [],
+   "valid_from": "2026-12-30",
+   "valid_to": "2027-01-05",
+   "creator": "iHeartKroger",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "kroger-kettle-chips-digital",
+   "shelf_total": 2.99,
+   "rank": 10
+  },
+  {
+   "id": "heb-blackeye-peas-cornbread-combo",
+   "store": "H-E-B",
+   "title": "Buy 2 H-E-B Canned Blackeye Peas 15.5 oz identical, get FREE Hill Country Fare Cornbread Mix 6 oz",
+   "kind": "deal",
+   "items": [
+    {
+     "qty": 2,
+     "name": "H-E-B Canned Blackeye Peas 15.5 oz identical (prep screenshot $1.15 ea, not re-retrieved Jan 1)",
+     "price_each": 1.15
+    },
+    {
+     "qty": 1,
+     "name": "Hill Country Fare Cornbread Mix 6 oz - FREE with Combo Loco",
+     "price_each": 0
+    }
+   ],
+   "coupons": [
+    {
+     "id": "heb-blackeye-peas-cornbread-combo-c1",
+     "label": "Combo Loco: buy 2 blackeye peas 15.5 oz identical, get free cornbread mix 6 oz",
+     "type": "store",
+     "clip_before": true,
+     "where": "heb.com / My H-E-B"
+    }
+   ],
+   "pay": 2.3,
+   "get_back": 0,
+   "get_back_label": "free cornbread mix in same txn",
+   "net": 2.3,
+   "verified": true,
+   "conditions": "Coupon verified on heb.com; shelf price verify in store/app. Clips: heb.com / My H-E-B Combo Loco coupon, clip before shopping. Shelf: prep screenshot $1.15 ea (not re-retrieved Jan 1). Final: ~$2.30 for peas + free mix if screenshot price holds. Rewards: free cornbread mix in same txn. Validity: expires 2027-01-05, unlimited use per heb.com. VERIFIED. Identical items for every multi-buy, exact size/SKU as listed.",
+   "credit": "heb.com",
+   "source_url": "https://www.heb.com/weekly-ad/coupons",
+   "activate": [],
+   "transactions": [],
+   "subs": [],
+   "valid_from": "2026-12-25",
+   "valid_to": "2027-01-05",
+   "creator": "heb.com",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "heb-blackeye-peas-cornbread-combo",
+   "shelf_total": 2.3,
+   "rank": 11
+  },
+  {
+   "id": "heb-topo-chico-cheezit-combo",
+   "store": "H-E-B",
+   "title": "Buy Topo Chico Coleccion/Sabores Sparkling Water 8 pk/12 oz cans, get FREE Cheez-It Crackers/Snack Mix 9-12.4 oz",
+   "kind": "deal",
+   "items": [
+    {
+     "qty": 1,
+     "name": "Topo Chico Coleccion/Sabores Sparkling Water 8 pk/12 oz cans (prep screenshot $8.57, not re-retrieved Jan 1)",
+     "price_each": 8.57
+    },
+    {
+     "qty": 1,
+     "name": "Cheez-It Crackers/Snack Mix 9-12.4 oz - FREE with Combo Loco",
+     "price_each": 0
+    }
+   ],
+   "coupons": [
+    {
+     "id": "heb-topo-chico-cheezit-combo-c1",
+     "label": "Combo Loco: buy Topo Chico 8 pk, get free Cheez-It 9-12.4 oz",
+     "type": "store",
+     "clip_before": true,
+     "where": "heb.com / My H-E-B"
+    }
+   ],
+   "pay": 8.57,
+   "get_back": 0,
+   "get_back_label": "free Cheez-It in same txn",
+   "net": 8.57,
+   "verified": true,
+   "conditions": "Verify shelf price; identical free-item size range as listed. Clips: heb.com / My H-E-B Combo Loco, clip first. Shelf: prep screenshot $8.57 (not re-retrieved Jan 1). Final: pay Topo Chico price only. Rewards: free Cheez-It in same txn. Validity: expires 2027-01-05, unlimited use. VERIFIED. Identical items for every multi-buy, exact size/SKU as listed.",
+   "credit": "heb.com",
+   "source_url": "https://www.heb.com/weekly-ad/coupons",
+   "activate": [],
+   "transactions": [],
+   "subs": [],
+   "valid_from": "2026-12-25",
+   "valid_to": "2027-01-05",
+   "creator": "heb.com",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "heb-topo-chico-cheezit-combo",
+   "shelf_total": 8.57,
+   "rank": 12
+  },
+  {
+   "id": "heb-pg-basket-5off30-5off25",
+   "store": "H-E-B",
+   "title": "$5 off $30 P&G household basket (Bounce/Cascade/Cheer/Dawn/Downy/Dreft/Febreze/Gain/Ivory/Mr. Clean/Tide/Spruce/Swiffer/Zevo, excl Tide Simply); also $5 off $25 P&G beauty basket (Align/Always/Aussie/Crest/Gillette/Olay/Oral-B/Pantene/Secret/Tampax/Venus/Vicks etc)",
+   "kind": "deal",
+   "items": [
+    {
+     "qty": null,
+     "name": "$5 off $30 P&G household basket (excl Tide Simply) or $5 off $25 P&G beauty basket - build from items already needed",
+     "price_each": null
+    }
+   ],
+   "coupons": [
+    {
+     "id": "heb-pg-basket-5off30-5off25-c1",
+     "label": "$5 off $30 P&G household basket (limit 1 per customer)",
+     "type": "store basket",
+     "clip_before": true,
+     "where": "heb.com / My H-E-B"
+    },
+    {
+     "id": "heb-pg-basket-5off30-5off25-c2",
+     "label": "$5 off $25 P&G beauty basket",
+     "type": "store basket",
+     "clip_before": true,
+     "where": "heb.com / My H-E-B"
+    }
+   ],
+   "pay": null,
+   "get_back": 5.0,
+   "get_back_label": "$5 off basket at register",
+   "net": null,
+   "verified": true,
+   "conditions": "RetailShout scenario not retrieved, no sample basket verified; build only from items already needed, household budget check. Clips: heb.com / My H-E-B digital basket coupons, clip first. Shelf: $30 / $25 qualifying basket thresholds. Final: threshold minus $5. Rewards: $5 off basket at register. Validity: both expire 2027-01-12 per heb.com (updated from prep); $5/$30 limit 1 per customer. VERIFIED. Identical items for every multi-buy, exact size/SKU as listed.",
+   "credit": "heb.com",
+   "source_url": "https://www.heb.com/weekly-ad/coupons",
+   "activate": [],
+   "transactions": [],
+   "subs": [],
+   "valid_from": "2026-12-25",
+   "valid_to": "2027-01-12",
+   "creator": "heb.com",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "heb-pg-basket-5off30-5off25",
+   "shelf_total": null,
+   "rank": 13
+  },
+  {
+   "id": "heb-plates-cutlery-combo",
+   "store": "H-E-B",
+   "title": "Buy H-E-B Paper Plates 10 in/50 ct, get FREE H-E-B Cutlery 24 ct; alt: buy 2 borracho/charro beans 15-16 oz identical, get FREE yellow corn tortillas 20 ct",
+   "kind": "deal",
+   "items": [
+    {
+     "qty": 1,
+     "name": "H-E-B Paper Plates 10 in/50 ct (prep screenshot $5.68, not re-retrieved Jan 1)",
+     "price_each": 5.68
+    },
+    {
+     "qty": 1,
+     "name": "H-E-B Cutlery 24 ct - FREE with Combo Loco",
+     "price_each": 0
+    }
+   ],
+   "coupons": [
+    {
+     "id": "heb-plates-cutlery-combo-c1",
+     "label": "Combo Loco: buy paper plates 10 in/50 ct, get free cutlery 24 ct; alt buy 2 borracho/charro beans 15-16 oz identical, get free yellow corn tortillas 20 ct",
+     "type": "store",
+     "clip_before": true,
+     "where": "heb.com / My H-E-B"
+    }
+   ],
+   "pay": 5.68,
+   "get_back": 0,
+   "get_back_label": "free cutlery / tortillas in same txn",
+   "net": 5.68,
+   "verified": true,
+   "conditions": "Pork sausage/bacon Combo Locos skipped (halal). Verify shelf prices. Clips: heb.com / My H-E-B Combo Loco, clip first. Shelf: prep screenshot plates $5.68 (not re-retrieved Jan 1). Final: pay plates (or beans) price only. Rewards: free cutlery / tortillas in same txn. Validity: plates expires 2027-01-05. VERIFIED. Identical items for every multi-buy, exact size/SKU as listed.",
+   "credit": "heb.com",
+   "source_url": "https://www.heb.com/weekly-ad/coupons",
+   "activate": [],
+   "transactions": [],
+   "subs": [],
+   "valid_from": "2026-12-25",
+   "valid_to": "2027-01-05",
+   "creator": "heb.com",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "heb-plates-cutlery-combo",
+   "shelf_total": 5.68,
+   "rank": 14
+  },
+  {
+   "id": "walgreens-bounce-buy4-rr",
+   "store": "Walgreens",
+   "title": "Bounce Dryer Sheets 105 ct x4 identical (laundry buy-4; Downy/Gain/Tide $4.99 variants in ad)",
+   "kind": "deal",
+   "items": [
+    {
+     "qty": 4,
+     "name": "Bounce Dryer Sheets 105 ct identical (Downy/Gain/Tide $4.99 laundry variants in ad)",
+     "price_each": 4.99
+    }
+   ],
+   "coupons": [
+    {
+     "id": "walgreens-bounce-buy4-rr-c1",
+     "label": "Buy 4 laundry at $4.99, earn $5 Register Rewards; $1/1 Bounce eCoupon not re-verified Jan 1, not counted",
+     "type": "store promo",
+     "clip_before": true,
+     "where": "myWalgreens"
+    }
+   ],
+   "pay": 19.96,
+   "get_back": 5.0,
+   "get_back_label": "Register Rewards wyb 4 (later purchase)",
+   "net": 14.96,
+   "verified": true,
+   "conditions": "Identical items; verify exact SKU/size qualifies in app. Clips: myWalgreens; check for $1/1 Bounce eCoupon in app (prep noted exp Jan 30, not re-verified Jan 1, not counted). Shelf: $4.99 ea = $19.96. Final: Pay $19.96, net $14.96 ($3.74 ea) after RR. Rewards: $5 Register Rewards wyb 4 (later purchase). Validity: 2026-12-27 to 2027-01-02; booster expired Dec 31, not counted. VERIFIED. Identical items for every multi-buy, exact size/SKU as listed.",
+   "credit": "DealMama",
+   "source_url": "https://dealmama.com/2026/12/walgreens-best-deals-12-27-1-2/",
+   "activate": [],
+   "transactions": [],
+   "subs": [],
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-02",
+   "creator": "DealMama",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "walgreens-bounce-buy4-rr",
+   "shelf_total": 19.96,
+   "rank": 15
+  },
+  {
+   "id": "cvs-kelloggs-cereal-199",
+   "store": "CVS",
+   "title": "Select Kellogg's Cereal 7.8-14.5 oz or Special K 9.6-13.3 oz; alt Garnier Fructis 11.3-13 oz 2x identical $4.49 ea earn $3 ECB = $2.99 ea net; Irish Spring 3 pk/Softsoap 11.25 oz 2x $2.99 earn $3 ECB",
+   "kind": "deal",
+   "items": [
+    {
+     "qty": 1,
+     "name": "Select Kellogg's Cereal 7.8-14.5 oz or Special K 9.6-13.3 oz",
+     "price_each": 1.99
+    }
+   ],
+   "coupons": [
+    {
+     "id": "cvs-kelloggs-cereal-199-c1",
+     "label": "No coupon needed for cereal per sources; alt Garnier Fructis 11.3-13 oz 2x identical $4.49 ea earn $3 ECB; Irish Spring 3 pk/Softsoap 11.25 oz 2x $2.99 earn $3 ECB",
+     "type": "sale",
+     "clip_before": true,
+     "where": "ExtraCare"
+    }
+   ],
+   "pay": 1.99,
+   "get_back": 0,
+   "get_back_label": "none on cereal; ECB on alternates as listed",
+   "net": 1.99,
+   "verified": true,
+   "conditions": "Some transcriptions list $2.99 for a few sizes; check app/shelf tag. Clips: ExtraCare, no coupon needed for cereal per sources. Shelf: $1.99 cereal. Final: $1.99. Rewards: none on cereal; ECB on alternates as listed. Validity: 2026-12-27 to 2027-01-02. VERIFIED. Identical items for every multi-buy, exact size/SKU as listed.",
+   "credit": "PrettyFrugalDiva",
+   "source_url": "https://prettyfrugaldiva.com/cvs-coupon-matchups-december-27-2026-january-2-2027/",
+   "activate": [],
+   "transactions": [],
+   "subs": [],
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-02",
+   "creator": "PrettyFrugalDiva",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "cvs-kelloggs-cereal-199",
+   "shelf_total": 1.99,
+   "rank": 16
+  },
+  {
+   "id": "walmart-kinder-chocolate-cashback",
+   "store": "Walmart",
+   "title": "Kinder Chocolate 4 bars, 1.8 oz pack",
+   "kind": "deal",
+   "items": [
+    {
+     "qty": 1,
+     "name": "Kinder Chocolate 4 bars, 1.8 oz pack",
+     "price_each": 1.27
+    }
+   ],
+   "coupons": [],
+   "pay": 1.27,
+   "get_back": 1.27,
+   "get_back_label": "$1.27 Walmart Cash / Ibotta, limit 1",
+   "net": 0,
+   "verified": false,
+   "conditions": "Check app first; price/offer vary by store/account. Clips: Activate BEFORE purchase: $1.27 Walmart Cash in Walmart app OR $1.27 Ibotta (name-only; not both, offers powered by Ibotta cannot double-redeem). Shelf: $1.27. Final: Free after cash back if offer in account. Rewards: $1.27 Walmart Cash / Ibotta, limit 1. Validity: listed in Walmart ad deals 12/28-1/3 (Southern Savers); exact expiry not retrieved. UNVERIFIED - confirm in app/at register before buying. Identical items for every multi-buy, exact size/SKU as listed.",
+   "credit": "Southern Savers",
+   "source_url": "https://www.southernsavers.com/walmart-ad-deals-12-28-1-3/",
+   "activate": [
+    {
+     "app": "Ibotta / Walmart Cash",
+     "label": "$1.27 Walmart Cash in Walmart app OR $1.27 Ibotta - activate BEFORE purchase (name-only; not both, Ibotta-powered offers cannot double-redeem)"
+    }
+   ],
+   "transactions": [],
+   "subs": [],
+   "valid_from": "2026-12-28",
+   "valid_to": "2027-01-03",
+   "creator": "Southern Savers",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "walmart-kinder-chocolate-cashback",
+   "shelf_total": 1.27,
+   "rank": 17
+  },
+  {
+   "id": "walmart-glade-soft-mist-claimed",
+   "store": "Walmart",
+   "title": "Glade Soft Mist Air Freshener holiday scents 7.3 oz x2 identical",
+   "kind": "deal",
+   "items": [
+    {
+     "qty": 2,
+     "name": "Glade Soft Mist Air Freshener holiday scents 7.3 oz identical",
+     "price_each": 1.48
+    }
+   ],
+   "coupons": [
+    {
+     "id": "walmart-glade-soft-mist-claimed-c1",
+     "label": "$3 Glade digital barcode from offer signup, store-specific, limit 1 - claim by 2026-12-31 (passed), redeem by 2027-01-15, only if already claimed",
+     "type": "digital manufacturer",
+     "clip_before": true,
+     "where": "offer signup barcode"
+    }
+   ],
+   "pay": 0,
+   "get_back": 0,
+   "get_back_label": "none",
+   "net": 0,
+   "verified": false,
+   "conditions": "Do not board as live for new claimants; qualifying holiday scents only, while supplies last. Clips: $3 Glade digital barcode from offer signup, store-specific, limit 1 per person. Shelf: $1.48 ea = $2.96. Final: Free before tax, no overage promised, IF barcode already claimed. Rewards: none. Validity: claim by 2026-12-31 (passed), redeem by 2027-01-15; only usable Jan 1 if already claimed. UNVERIFIED - confirm in app/at register before buying. Identical items for every multi-buy, exact size/SKU as listed.",
+   "credit": "DealMama",
+   "source_url": "https://dealmama.com/2026/12/2-free-glade-soft-mist-air-freshener-sprays-at-walmart-holiday-scents/",
+   "activate": [],
+   "transactions": [],
+   "subs": [],
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-15",
+   "creator": "DealMama",
+   "creator_url": null,
+   "also_posted_by": [],
+   "dedupe_key": "walmart-glade-soft-mist-claimed",
+   "shelf_total": 2.96,
+   "rank": 18
+  }
+ ]
+}

@@ -25,7 +25,7 @@ The data behind the board, published with it every week. All files are plain tex
 
 ## Why there is no `prices.db` file here
 
-The live database is SQLite (binary). The publishing flow for this repo accepts validated text snapshots only, so the database is published as a SQL dump plus a JSON export instead — both rebuild the exact same database (2836 prices, 1448 canonical items, 29 stores as of 2026-12-25), and text diffs make weekly changes reviewable in git history.
+The live database is SQLite (binary). The publishing flow for this repo accepts validated text snapshots only, so the database is published as a SQL dump plus a JSON export instead — both rebuild the exact same database (2949 prices, 1532 canonical items, 29 stores as of 2027-01-01), and text diffs make weekly changes reviewable in git history.
 
 ## Schema (summary)
 
