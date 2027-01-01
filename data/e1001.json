@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T00:04:55.948102-06:00",
+ "generatedAt": "2027-01-01T09:00:30.395444-06:00",
  "tasks": [
   {
    "title": "FedEx parcel pickup: Silverbrooke Box L 110 (by Dec 28)",
@@ -23,7 +23,7 @@
    ]
   },
   {
-   "title": "ICICI Forex excess >$2,000 deadline",
+   "title": "ICICI Forex excess: Dec 31 deadline passed, outcome unknown",
    "due": "2026-12-31",
    "dueTime": null,
    "priority": 5,
@@ -35,7 +35,7 @@
   },
   {
    "title": "Back exercise regimen (BackForge)",
-   "due": "2026-12-31",
+   "due": "2027-01-01",
    "dueTime": null,
    "priority": 3,
    "tags": [
@@ -45,19 +45,8 @@
    ]
   },
   {
-   "title": "Outlook sales-ops: Stage-2 ship decision Dec 31",
-   "due": "2026-12-31",
-   "dueTime": null,
-   "priority": 3,
-   "tags": [
-    "sampson",
-    "work",
-    "waiting-on-ayaan"
-   ]
-  },
-  {
    "title": "Parents' B1/B2 visa slot watch (Mumbai priority)",
-   "due": "2026-12-31",
+   "due": "2027-01-01",
    "dueTime": null,
    "priority": 3,
    "tags": [
@@ -65,48 +54,6 @@
     "sampson",
     "family",
     "waiting-on-ayaan"
-   ]
-  },
-  {
-   "title": "Outlook email/sales system (duplicate tracker of v1.0)",
-   "due": "2026-12-31",
-   "dueTime": null,
-   "priority": 1,
-   "tags": [
-    "sampson",
-    "work"
-   ]
-  },
-  {
-   "title": "Daily weigh-in 9 AM (habit, until TickTick habit set)",
-   "due": "2026-12-31",
-   "dueTime": "09:00",
-   "priority": 1,
-   "tags": [
-    "system",
-    "sampson",
-    "health"
-   ]
-  },
-  {
-   "title": "CarHunt: reliable car under $15K (Thu publish)",
-   "due": "2026-12-31",
-   "dueTime": "09:37",
-   "priority": 3,
-   "tags": [
-    "system",
-    "sampson"
-   ]
-  },
-  {
-   "title": "$1,000 stock challenge: daily 2:40 PM decision",
-   "due": "2026-12-31",
-   "dueTime": "14:40",
-   "priority": 3,
-   "tags": [
-    "system",
-    "money",
-    "sampson"
    ]
   },
   {
@@ -121,13 +68,14 @@
    ]
   },
   {
-   "title": "TickTick maintenance + daily sync + E1001 dashboard",
+   "title": "Daily weigh-in 9 AM (habit, until TickTick habit set)",
    "due": "2027-01-01",
-   "dueTime": "08:00",
-   "priority": 3,
+   "dueTime": "09:00",
+   "priority": 1,
    "tags": [
     "system",
-    "sampson"
+    "sampson",
+    "health"
    ]
   },
   {
@@ -139,6 +87,16 @@
     "system",
     "sampson",
     "family"
+   ]
+  },
+  {
+   "title": "TickTick maintenance + daily sync + E1001 dashboard",
+   "due": "2027-01-02",
+   "dueTime": "08:00",
+   "priority": 3,
+   "tags": [
+    "system",
+    "sampson"
    ]
   },
   {
@@ -159,6 +117,17 @@
    "priority": 1,
    "tags": [
     "system",
+    "sampson"
+   ]
+  },
+  {
+   "title": "$1,000 stock challenge: daily 2:40 PM decision",
+   "due": "2027-01-04",
+   "dueTime": "14:40",
+   "priority": 3,
+   "tags": [
+    "system",
+    "money",
     "sampson"
    ]
   },
@@ -214,6 +183,16 @@
    "tags": [
     "sampson",
     "deadline"
+   ]
+  },
+  {
+   "title": "CarHunt: reliable car under $15K (Thu publish)",
+   "due": "2027-01-07",
+   "dueTime": "09:37",
+   "priority": 3,
+   "tags": [
+    "system",
+    "sampson"
    ]
   },
   {
@@ -433,6 +412,17 @@
    ]
   },
   {
+   "title": "Outlook sales-ops: Stage-2 rulings awaited (Dec 31 target passed)",
+   "due": null,
+   "dueTime": null,
+   "priority": 3,
+   "tags": [
+    "sampson",
+    "work",
+    "waiting-on-ayaan"
+   ]
+  },
+  {
    "title": "Project Scent Intelligence: fragrance collection (v3 verdict + sample flights)",
    "due": null,
    "dueTime": null,
@@ -566,6 +556,16 @@
    "tags": [
     "money",
     "sampson"
+   ]
+  },
+  {
+   "title": "Outlook email/sales system (duplicate tracker of v1.0)",
+   "due": null,
+   "dueTime": null,
+   "priority": 1,
+   "tags": [
+    "sampson",
+    "work"
    ]
   },
   {
