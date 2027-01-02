@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T03:30:08.638278-06:00",
+ "generatedAt": "2027-01-02T10:32:50.291341-06:00",
  "tasks": [
   {
    "title": "FedEx parcel pickup: Silverbrooke Box L 110 (by Dec 28)",
@@ -35,7 +35,7 @@
   },
   {
    "title": "Back exercise regimen (BackForge)",
-   "due": "2027-01-01",
+   "due": "2027-01-02",
    "dueTime": null,
    "priority": 3,
    "tags": [
@@ -46,7 +46,7 @@
   },
   {
    "title": "Parents' B1/B2 visa slot watch (Mumbai priority)",
-   "due": "2027-01-01",
+   "due": "2027-01-02",
    "dueTime": null,
    "priority": 3,
    "tags": [
@@ -57,19 +57,8 @@
    ]
   },
   {
-   "title": "Muse plan ~$10/month watch",
-   "due": "2027-01-01",
-   "dueTime": null,
-   "priority": 1,
-   "tags": [
-    "system",
-    "money",
-    "sampson"
-   ]
-  },
-  {
    "title": "Daily weigh-in 9 AM (habit, until TickTick habit set)",
-   "due": "2027-01-01",
+   "due": "2027-01-02",
    "dueTime": "09:00",
    "priority": 1,
    "tags": [
@@ -79,19 +68,8 @@
    ]
   },
   {
-   "title": "HaulBoard weekly grocery/meat deals (Fri)",
-   "due": "2027-01-01",
-   "dueTime": "09:37",
-   "priority": 3,
-   "tags": [
-    "system",
-    "sampson",
-    "family"
-   ]
-  },
-  {
    "title": "TickTick maintenance + daily sync + E1001 dashboard",
-   "due": "2027-01-02",
+   "due": "2027-01-03",
    "dueTime": "08:00",
    "priority": 3,
    "tags": [
@@ -196,6 +174,17 @@
    ]
   },
   {
+   "title": "HaulBoard weekly grocery/meat deals (Fri)",
+   "due": "2027-01-08",
+   "dueTime": "09:37",
+   "priority": 3,
+   "tags": [
+    "system",
+    "sampson",
+    "family"
+   ]
+  },
+  {
    "title": "Reconnect TickTick before token expiry (~Jan 10-13)",
    "due": "2027-01-10",
    "dueTime": null,
@@ -288,6 +277,17 @@
    "priority": 3,
    "tags": [
     "system",
+    "sampson"
+   ]
+  },
+  {
+   "title": "Muse plan ~$10/month watch",
+   "due": "2027-02-01",
+   "dueTime": null,
+   "priority": 1,
+   "tags": [
+    "system",
+    "money",
     "sampson"
    ]
   },
@@ -463,6 +463,17 @@
    "tags": [
     "sampson",
     "family",
+    "waiting-on-ayaan"
+   ]
+  },
+  {
+   "title": "WazirX tax residency declaration (CARF, gated until done)",
+   "due": null,
+   "dueTime": null,
+   "priority": 3,
+   "tags": [
+    "money",
+    "sampson",
     "waiting-on-ayaan"
    ]
   },
